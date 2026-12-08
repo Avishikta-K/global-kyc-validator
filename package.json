@@ -1,6 +1,6 @@
 {
   "name": "global-kyc-validator",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "All 249 ISO countries with country-specific KYC document definitions, regex patterns, and checksum validators.",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
