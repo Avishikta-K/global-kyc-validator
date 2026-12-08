@@ -1,41 +1,66 @@
 {
   "name": "global-kyc-validator",
-  "version": "1.0.2",
-  "description": "All 249 ISO countries with country-specific KYC document definitions, regex patterns, and checksum validators.",
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
+  "version": "1.1.0",
+  "description": "Zero-dependency offline KYC document validator for all 250 ISO 3166-1 countries with 1,057 document rules, regex patterns, and 33 official checksum algorithms.",
+  "author": {
+    "name": "Avishikta-K",
+    "url": "https://github.com/Avishikta-K"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Avishikta-K/global-kyc-validator.git"
+  },
+  "homepage": "https://github.com/Avishikta-K/global-kyc-validator#readme",
+  "bugs": {
+    "url": "https://github.com/Avishikta-K/global-kyc-validator/issues"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "import": {
-        "types": "./dist/index.d.ts",
-        "default": "./dist/index.js"
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
       },
       "require": {
-        "types": "./dist/index.d.cts",
-        "default": "./dist/index.cjs"
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
       }
     },
     "./data": "./src/data/kyc-rules.json"
   },
   "files": [
     "dist",
-    "src/data/kyc-rules.json"
+    "src/data/kyc-rules.json",
+    "README.md",
+    "LICENSE"
   ],
+  "engines": {
+    "node": ">=18"
+  },
   "sideEffects": false,
   "scripts": {
     "generate": "tsx scripts/generate-countries.ts",
     "verify": "tsx scripts/verify-rules.ts",
     "test": "tsx scripts/test-checksums.ts && tsx scripts/verify-rules.ts",
     "build": "npm run generate && tsup",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run test && npm run build"
   },
   "keywords": [
     "kyc",
+    "kyc-validator",
+    "identity-verification",
     "countries",
     "validation",
     "iso-3166",
     "passport",
+    "national-id",
+    "tax-id",
+    "checksum",
+    "verhoeff",
+    "luhn",
+    "typescript",
     "nextjs",
     "react-native"
   ],
