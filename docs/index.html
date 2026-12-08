@@ -3,150 +3,334 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>global-kyc-validator — Offline KYC Document Validation for All 250 Countries</title>
-  <meta name="description" content="Zero-dependency offline KYC document validator covering all 250 ISO 3166-1 countries with 1,057 document rules, regex patterns, and 33 official checksum algorithms." />
+  <title>global-kyc-validator — Offline KYC Validation for All 250 Countries</title>
+  <meta name="description" content="Zero-dependency offline KYC document validator for all 250 ISO 3166-1 countries with 1,057 document rules, regex patterns, and 33 official checksum algorithms." />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="#">
-        <span class="brand-badge">KYC</span>
-        <span>global-kyc-validator</span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#playground">Playground</a>
-        <a href="#explorer">250 Countries</a>
-        <a href="#api">API &amp; Usage</a>
-        <a href="#checksums">Checksums</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="btn btn-sm" href="https://www.npmjs.com/package/global-kyc-validator" target="_blank" rel="noreferrer">npm</a>
-        <a class="btn btn-sm btn-primary" href="https://github.com/Avishikta-K/global-kyc-validator" target="_blank" rel="noreferrer">GitHub</a>
-        <button id="theme-toggle" class="btn icon-btn" type="button" title="Toggle theme" aria-label="Toggle color theme">☀️</button>
+  <!-- Volumetric Radial Aura + Dot Grid -->
+  <div class="aura-bg" aria-hidden="true">
+    <div class="aura-top"></div>
+    <div class="aura-right"></div>
+    <div class="aura-left"></div>
+    <div class="aura-dots"></div>
+  </div>
+
+  <!-- Desktop Floating Left Pill Sidebar -->
+  <aside class="sidebar" aria-label="Section navigation">
+    <div class="dock">
+      <div class="dock-item">
+        <button id="theme-toggle" class="dock-btn swoop" type="button" aria-label="Toggle Theme">
+          <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+        <div id="theme-tip" class="dock-tip">Switch to Light Mode</div>
       </div>
     </div>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero-pill">v1.1.0 &middot; Zero Dependencies &middot; 100% Offline &middot; ESM + CJS + TypeScript</div>
-        <h1>KYC document validation for every country on Earth.</h1>
-        <p class="lead">
-          Validate national IDs, tax IDs, driver's licences, residence permits, and passports across all
-          <strong>250 ISO 3166-1 countries &amp; territories</strong> with anchored Hermes-safe regexes and
-          <strong>33 official checksum algorithms</strong>.
-        </p>
+    <div class="dock">
+      <div class="dock-item">
+        <button class="dock-btn swoop active" data-nav="hero" type="button" aria-label="Overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </button>
+        <div class="dock-tip">Overview</div>
+      </div>
+      <div class="dock-item">
+        <button class="dock-btn swoop" data-nav="deck" type="button" aria-label="Architecture Deck">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+        </button>
+        <div class="dock-tip">Architecture Deck</div>
+      </div>
+      <div class="dock-item">
+        <button class="dock-btn swoop" data-nav="playground" type="button" aria-label="Live Validator">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </button>
+        <div class="dock-tip">Live Validator</div>
+      </div>
+      <div class="dock-item">
+        <button class="dock-btn swoop" data-nav="explorer" type="button" aria-label="250 Countries">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        </button>
+        <div class="dock-tip">250 Countries</div>
+      </div>
+      <div class="dock-item">
+        <button class="dock-btn swoop" data-nav="api" type="button" aria-label="API &amp; Usage">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </button>
+        <div class="dock-tip">API &amp; Usage</div>
+      </div>
+      <div class="dock-item">
+        <button class="dock-btn swoop" data-nav="checksums" type="button" aria-label="33 Checksums">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </button>
+        <div class="dock-tip">33 Checksums</div>
+      </div>
+      <div class="dock-item">
+        <button class="dock-btn swoop" data-nav="faqs" type="button" aria-label="Knowledge Base">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        </button>
+        <div class="dock-tip">Knowledge Base</div>
+      </div>
+    </div>
 
-        <div class="install-box">
-          <div class="install-tabs" role="tablist" aria-label="Package manager">
-            <button type="button" class="install-tab active" data-pm="npm">npm</button>
-            <button type="button" class="install-tab" data-pm="pnpm">pnpm</button>
-            <button type="button" class="install-tab" data-pm="yarn">yarn</button>
-            <button type="button" class="install-tab" data-pm="bun">bun</button>
+    <div class="dock">
+      <div class="dock-item">
+        <a class="dock-btn swoop" href="https://github.com/Avishikta-K/global-kyc-validator" target="_blank" rel="noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+        <div class="dock-tip">GitHub Repository</div>
+      </div>
+      <div class="dock-item">
+        <a class="dock-btn swoop" href="https://www.npmjs.com/package/global-kyc-validator" target="_blank" rel="noreferrer" aria-label="npm Registry">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+        </a>
+        <div class="dock-tip">npm Package</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile EXPLORE Bookmark Tab + Glass Drawer -->
+  <button id="mobile-open" class="mobile-tab" type="button" aria-label="Open Navigation Drawer">
+    <span>EXPLORE</span>
+  </button>
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="mobile-drawer" class="drawer" hidden aria-label="Mobile Navigation">
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--border-subtle);">
+        <div class="logo-mark">
+          <div class="logo-cube">KYC</div>
+          <div class="logo-text">
+            <strong>Global KYC</strong>
+            <span>Index Directory</span>
           </div>
-          <div class="install-cmd">
-            <code id="install-code">npm install global-kyc-validator</code>
-            <button type="button" class="btn btn-sm" data-copy="install-code">Copy</button>
+        </div>
+        <button id="mobile-close" class="btn-pill btn-pill-sm" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <button id="mobile-theme" class="drawer-link" type="button">
+        <span>Switch Color Theme</span>
+        <span id="mobile-theme-label" style="color:var(--sky-light);">DARK</span>
+      </button>
+
+      <button class="drawer-link active" data-nav="hero" type="button"><span>Overview</span><span>01</span></button>
+      <button class="drawer-link" data-nav="deck" type="button"><span>Architecture Deck</span><span>02</span></button>
+      <button class="drawer-link" data-nav="playground" type="button"><span>Live Validator</span><span>03</span></button>
+      <button class="drawer-link" data-nav="explorer" type="button"><span>250 Countries</span><span>04</span></button>
+      <button class="drawer-link" data-nav="api" type="button"><span>API &amp; Usage</span><span>05</span></button>
+      <button class="drawer-link" data-nav="checksums" type="button"><span>33 Checksums</span><span>06</span></button>
+      <button class="drawer-link" data-nav="faqs" type="button"><span>Knowledge Base</span><span>07</span></button>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:14px;border-top:1px solid var(--border-subtle);">
+      <a class="btn-pill btn-pill-primary btn-pill-sm swoop" href="https://github.com/Avishikta-K/global-kyc-validator" target="_blank" rel="noreferrer"><span>GitHub</span></a>
+      <a class="btn-pill btn-pill-sm swoop" href="https://www.npmjs.com/package/global-kyc-validator" target="_blank" rel="noreferrer"><span>npm</span></a>
+    </div>
+  </aside>
+
+  <!-- Main Content Shell -->
+  <div class="shell">
+    <!-- Top Brand Row -->
+    <div class="top-brand-bar">
+      <a href="#hero" class="logo-mark">
+        <div class="logo-cube">KYC</div>
+        <div class="logo-text">
+          <strong>global-kyc-validator</strong>
+          <span>ISO 3166-1 &middot; v1.1.0</span>
+        </div>
+      </a>
+      <div class="top-actions">
+        <a class="btn-pill btn-pill-sm swoop" href="https://www.npmjs.com/package/global-kyc-validator" target="_blank" rel="noreferrer">
+          <span>npm v1.1.0</span>
+        </a>
+        <a class="btn-pill btn-pill-primary btn-pill-sm swoop" href="https://github.com/Avishikta-K/global-kyc-validator" target="_blank" rel="noreferrer">
+          <span>GitHub Repo ↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-grid">
+        <div>
+          <div class="pill-badge" style="margin-bottom:18px;">Zero Dependencies &middot; 100% Offline &middot; Hermes-Safe</div>
+          <h1 class="hero-h1">
+            Validate <br />
+            <span class="gradient-text">Global.</span>
+          </h1>
+          <p class="hero-sub">One Sovereign KYC Engine. Every Country on Earth.</p>
+          <p class="hero-desc">
+            Zero-dependency TypeScript library aggregating real identity document patterns,
+            33 official mathematical checksums, and territory inheritance across all 250 ISO 3166-1
+            countries for Node.js, Next.js, React, and React Native.
+          </p>
+
+          <!-- Package Manager Switcher -->
+          <div class="install-dock">
+            <div class="install-tabs">
+              <div class="install-tab-group" role="tablist">
+                <button type="button" class="install-tab active" data-pm="npm">npm</button>
+                <button type="button" class="install-tab" data-pm="pnpm">pnpm</button>
+                <button type="button" class="install-tab" data-pm="yarn">yarn</button>
+                <button type="button" class="install-tab" data-pm="bun">bun</button>
+              </div>
+              <span class="mono" style="font-size:10px;color:var(--text-dim);font-weight:700;">ESM + CJS + DTS</span>
+            </div>
+            <div class="install-body">
+              <code id="install-code">npm install global-kyc-validator</code>
+              <button type="button" class="btn-pill btn-pill-sm swoop" data-copy="install-code"><span>Copy</span></button>
+            </div>
+          </div>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn-pill btn-pill-primary swoop" data-nav="playground">
+              <span>Launch Live Validator →</span>
+            </button>
+            <button type="button" class="btn-pill swoop" data-nav="explorer">
+              <span>Explore 250 Countries</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong id="stat-countries">250</strong>
+              <span>ISO Countries</span>
+            </div>
+            <div class="hero-metric">
+              <strong id="stat-rules" class="accent">1,057</strong>
+              <span>KYC Doc Rules</span>
+            </div>
+            <div class="hero-metric">
+              <strong id="stat-checksums" class="accent">33</strong>
+              <span>Checksums</span>
+            </div>
           </div>
         </div>
 
-        <div class="stats-grid">
-          <div class="stat-card">
-            <div class="stat-value" id="stat-countries">250</div>
-            <div class="stat-label">ISO 3166-1 Countries</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value" id="stat-rules">1,057</div>
-            <div class="stat-label">Total KYC Document Rules</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value" id="stat-checksums">33</div>
-            <div class="stat-label">Official Checksum Algorithms</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value" id="stat-verified">69</div>
-            <div class="stat-label">Checksum-Verified Rules</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-value">0</div>
-            <div class="stat-label">Runtime Dependencies</div>
+        <!-- Right Column: Liquid Dual-Orbit Orb -->
+        <div class="orb-wrap">
+          <div class="orb-stage">
+            <div class="orbit-outer"></div>
+            <div class="orbit-inner"></div>
+            <div class="orb-core">
+              <div class="orb-content">
+                <span class="orb-kicker">Global Registry</span>
+                <div class="orb-num">250</div>
+                <span class="orb-sub">1,057 Verified Rules</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="playground">
-      <div class="container">
-        <div class="section-head">
-          <h2>Live KYC Validator Playground</h2>
-          <p>Runs the actual compiled <code>global-kyc-validator</code> bundle locally in your browser — nothing is sent over the network.</p>
+    <!-- 2. INTERACTIVE SHUFFLING ARCHITECTURE DECK -->
+    <section id="deck" class="section">
+      <div class="deck-grid">
+        <div>
+          <div class="pill-badge">Core Tranches</div>
+          <h2 class="section-h2">
+            Modular Rules &amp; <br />
+            <span class="gradient-text">Zero-Latency Engine</span>
+          </h2>
+          <p class="section-p" style="margin-top:10px;">
+            Every country profile pairs anchored uppercase regexes with official check-digit
+            verification and synthetic examples. Click any card or press shuffle to inspect
+            each architectural layer.
+          </p>
+          <div style="display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap;">
+            <button id="shuffle-btn" type="button" class="btn-pill btn-pill-primary swoop">
+              <span>↻ Shuffle Deck</span>
+            </button>
+            <span class="mono" style="font-size:11.5px;color:var(--text-muted);font-weight:700;">Tap card to swap &gt;</span>
+          </div>
         </div>
 
-        <div class="playground-grid">
-          <div class="panel">
+        <div id="deck-stage" class="deck-stage"></div>
+      </div>
+    </section>
+
+    <!-- 3. LIVE BENTO KYC VALIDATOR PLAYGROUND -->
+    <section id="playground" class="section">
+      <div class="section-head">
+        <div class="pill-badge">Live Terminal</div>
+        <h2 class="section-h2">Interactive KYC Validator</h2>
+        <p class="section-p">
+          Executes the real compiled <code>dist/index.mjs</code> bundle directly in your browser.
+          Zero API calls, zero PII transmitted.
+        </p>
+      </div>
+
+      <div class="bento-deep">
+        <div class="playground-bento">
+          <div class="bento-card">
             <div class="field">
-              <label for="pg-country">Country</label>
-              <select id="pg-country" class="select"></select>
+              <label for="pg-country">Country (ISO 3166-1)</label>
+              <select id="pg-country" class="control"></select>
             </div>
             <div class="field">
               <label for="pg-doc">Document Type</label>
-              <select id="pg-doc" class="select"></select>
+              <select id="pg-doc" class="control"></select>
             </div>
             <div class="field">
-              <label for="pg-input">Document Number</label>
-              <input id="pg-input" class="input input-mono" type="text" autocomplete="off" spellcheck="false" />
-              <div class="pg-actions">
-                <button id="pg-fill-valid" class="btn btn-sm btn-primary" type="button">Fill Valid Example</button>
-                <button id="pg-fill-invalid" class="btn btn-sm" type="button">Mutate / Test Invalid</button>
+              <label for="pg-input">Document Number (Separators Normalized Automatically)</label>
+              <input id="pg-input" class="control" type="text" autocomplete="off" spellcheck="false" />
+              <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
+                <button id="pg-fill-valid" class="btn-pill btn-pill-primary btn-pill-sm swoop" type="button"><span>Fill Valid Example</span></button>
+                <button id="pg-fill-invalid" class="btn-pill btn-pill-sm swoop" type="button"><span>Mutate / Test Invalid</span></button>
               </div>
             </div>
-            <div id="pg-result" class="result-box" aria-live="polite"></div>
+            <div id="pg-result" class="result-banner" aria-live="polite"></div>
           </div>
 
-          <div class="panel">
-            <h3 style="margin:0 0 14px;font-size:1rem;">Selected Rule Metadata</h3>
-            <dl id="pg-rule-details" class="rule-kv"></dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="explorer">
-      <div class="container">
-        <div class="section-head">
-          <h2>Explore All 250 Countries</h2>
-          <p>Search by country name, ISO2/ISO3 code, dial code, or document name. Click any country to inspect its rules and test them in the playground.</p>
-        </div>
-
-        <div class="explorer-controls">
-          <input id="explorer-search" class="input" type="search" placeholder="Search country, ISO code (e.g. IN, DE, BR), or document (e.g. CPF, PESEL, SSN)..." />
-          <div id="region-pills" class="region-pills"></div>
-        </div>
-
-        <div id="explorer-count" class="explorer-count"></div>
-        <div id="country-grid" class="country-grid"></div>
-        <div style="margin-top:20px;text-align:center;">
-          <button id="load-more" class="btn" type="button">Load more countries</button>
-        </div>
-      </div>
-    </section>
-
-    <section id="api">
-      <div class="container">
-        <div class="section-head">
-          <h2>Quick Start &amp; API Reference</h2>
-          <p>Works out of the box in TypeScript, ESM, CommonJS, Next.js, React, and React Native (Hermes).</p>
-        </div>
-
-        <div class="code-grid">
-          <div class="code-card">
-            <div class="code-head">
-              <span>TypeScript / ESM</span>
-              <button type="button" class="btn btn-sm" data-copy="code-esm">Copy</button>
+          <div class="bento-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+              <span class="mono" style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;">Rule Telemetry</span>
+              <span id="pg-checksum-pill" class="chip">none</span>
             </div>
-            <pre><code id="code-esm">import {
+            <dl id="pg-rule-details" class="kv-grid"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SEARCHABLE 250-COUNTRY EXPLORER -->
+    <section id="explorer" class="section">
+      <div class="section-head">
+        <div class="pill-badge">Global Index</div>
+        <h2 class="section-h2">Explore All 250 Countries</h2>
+        <p class="section-p">
+          Search by country name, ISO2/ISO3 code, dial code, or document name (e.g. <code>CPF</code>, <code>PESEL</code>, <code>PAN</code>, <code>SSN</code>).
+        </p>
+      </div>
+
+      <div class="explorer-bar">
+        <input id="explorer-search" class="control" type="search" placeholder="Search country, ISO code (IN, DE, BR, US), dial code, or document..." />
+        <div id="region-pills" class="region-pills"></div>
+      </div>
+
+      <div id="explorer-count" class="mono" style="font-size:12px;color:var(--text-muted);margin-bottom:14px;"></div>
+      <div id="country-grid" class="country-grid"></div>
+      <div style="margin-top:22px;text-align:center;">
+        <button id="load-more" class="btn-pill swoop" type="button"><span>Load More Countries</span></button>
+      </div>
+    </section>
+
+    <!-- 5. API & USAGE -->
+    <section id="api" class="section">
+      <div class="section-head">
+        <div class="pill-badge">Developer SDK</div>
+        <h2 class="section-h2">Quick Start &amp; API Reference</h2>
+        <p class="section-p">Dual ESM + CommonJS exports with strict TypeScript definitions and direct JSON dataset import.</p>
+      </div>
+
+      <div class="code-grid">
+        <div class="code-card">
+          <div class="code-head">
+            <span>TypeScript / ESM</span>
+            <button type="button" class="btn-pill btn-pill-sm swoop" data-copy="code-esm"><span>Copy</span></button>
+          </div>
+          <pre><code id="code-esm">import {
   getCountryByCode,
   getKycDocumentsForCountry,
   validateKycDocument,
@@ -157,79 +341,91 @@ const docs = getKycDocumentsForCountry("BR");
 
 const res = validateKycDocument("BR", "br_cpf", "529.982.247-25");
 // { valid: true, countryCode: "BR", documentId: "br_cpf", normalizedValue: "52998224725" }</code></pre>
-          </div>
+        </div>
 
-          <div class="code-card">
-            <div class="code-head">
-              <span>CommonJS &amp; Direct JSON Import</span>
-              <button type="button" class="btn btn-sm" data-copy="code-cjs">Copy</button>
-            </div>
-            <pre><code id="code-cjs">// CommonJS (Node.js)
+        <div class="code-card">
+          <div class="code-head">
+            <span>CommonJS &amp; Direct JSON Import</span>
+            <button type="button" class="btn-pill btn-pill-sm swoop" data-copy="code-cjs"><span>Copy</span></button>
+          </div>
+          <pre><code id="code-cjs">// CommonJS (Node.js)
 const { validateKycDocument } = require("global-kyc-validator");
 console.log(validateKycDocument("US", "us_ssn", "123-45-6789"));
 
-// Direct JSON dataset export
+// Direct JSON dataset export for UI country pickers
 import kycRules from "global-kyc-validator/data";
 console.log(kycRules.length); // 250</code></pre>
-          </div>
         </div>
+      </div>
 
-        <div class="table-wrap" style="margin-top:24px;">
+      <div class="table-card" style="margin-top:20px;">
+        <div class="table-scroll">
           <table>
             <thead>
-              <tr>
-                <th>Function</th>
-                <th>Description</th>
-              </tr>
+              <tr><th>Exported Function</th><th>Behavior</th></tr>
             </thead>
             <tbody>
-              <tr><td><code>getAllCountries()</code></td><td>Returns all 250 <code>CountryKycProfile</code> entries sorted alphabetically.</td></tr>
-              <tr><td><code>getCountryByCode(codeOrName)</code></td><td>Lookup by ISO2 (<code>"IN"</code>), ISO3 (<code>"IND"</code>), numeric ID (<code>"356"</code>), or name.</td></tr>
-              <tr><td><code>getKycDocumentsForCountry(code)</code></td><td>Returns the array of <code>KycDocumentRule</code> objects for a country.</td></tr>
-              <tr><td><code>findKycDocument(code, idOrName)</code></td><td>Finds a document by ID or display name (with legacy <code>&lt;iso2&gt;_national_id</code> fallback).</td></tr>
-              <tr><td><code>validateKycDocument(code, doc, value)</code></td><td>Normalizes input, checks length + regex + checksum, returns <code>KycValidationResult</code>.</td></tr>
+              <tr><td><code>getAllCountries()</code></td><td>Returns all 250 <code>CountryKycProfile</code> objects sorted alphabetically.</td></tr>
+              <tr><td><code>getCountryByCode(codeOrName)</code></td><td>Lookup by ISO2 (<code>"IN"</code>), ISO3 (<code>"IND"</code>), numeric ID (<code>"356"</code>), or country name.</td></tr>
+              <tr><td><code>getKycDocumentsForCountry(code)</code></td><td>Returns all configured <code>KycDocumentRule</code> objects for a country.</td></tr>
+              <tr><td><code>findKycDocument(code, idOrName)</code></td><td>Finds a rule by ID or display name (with legacy <code>&lt;iso2&gt;_national_id</code> fallback).</td></tr>
+              <tr><td><code>validateKycDocument(code, doc, val)</code></td><td>Normalizes input, checks length + regex + checksum, returns <code>KycValidationResult</code>.</td></tr>
               <tr><td><code>normalizeKycValue(rawValue)</code></td><td>Uppercases and strips spaces, hyphens, dots, slashes, and parentheses.</td></tr>
-              <tr><td><code>runChecksum(type, value)</code></td><td>Runs any of the 33 built-in official checksum algorithms directly.</td></tr>
+              <tr><td><code>runChecksum(type, value)</code></td><td>Executes any of the 33 built-in official checksum algorithms directly.</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <section id="checksums">
-      <div class="container">
-        <div class="section-head">
-          <h2>Built-in Official Checksum Algorithms</h2>
-          <p>Mathematical check-digit verification implemented with zero external dependencies.</p>
-        </div>
+    <!-- 6. 33 CHECKSUMS -->
+    <section id="checksums" class="section">
+      <div class="section-head">
+        <div class="pill-badge">Cryptographic &amp; Mod Integrity</div>
+        <h2 class="section-h2">33 Official Checksum Engines</h2>
+        <p class="section-p">Pure, zero-dependency mathematical check-digit validators built right into the package.</p>
+      </div>
 
-        <div class="table-wrap">
+      <div class="table-card">
+        <div class="table-scroll">
           <table>
             <thead>
-              <tr><th>Algorithm</th><th>Countries / Documents</th></tr>
+              <tr><th>Checksum Key</th><th>Countries &amp; Official Documents</th></tr>
             </thead>
             <tbody>
               <tr><td><code>verhoeff</code></td><td>India UID (Verhoeff dihedral group check digit)</td></tr>
               <tr><td><code>luhn</code></td><td>UAE Emirates ID, Canada SIN, Israel Teudat Zehut, Saudi National ID / Iqama, South Africa ID, Sweden Personnummer, Greece AMKA</td></tr>
-              <tr><td><code>mod11_cpf</code></td><td>Brazil CPF</td></tr>
+              <tr><td><code>mod11_cpf</code></td><td>Brazil CPF (two-digit mod-11)</td></tr>
               <tr><td><code>ar_cuit</code>, <code>cl_rut</code>, <code>ec_cedula</code>, <code>mx_curp</code>, <code>uy_ci</code></td><td>Argentina CUIT/CUIL, Chile RUT/RUN, Ecuador Cédula, Mexico CURP, Uruguay Cédula</td></tr>
               <tr><td><code>cn_resident_id</code>, <code>hk_hkid</code>, <code>tw_national_id</code>, <code>jp_my_number</code>, <code>sg_nric</code>, <code>th_national_id</code>, <code>tr_tckn</code></td><td>China, Hong Kong, Taiwan, Japan, Singapore, Thailand, Türkiye</td></tr>
               <tr><td><code>be_national_number</code>, <code>bg_egn</code>, <code>ch_ahv</code>, <code>cz_birth_number</code>, <code>ee_personal_code</code>, <code>es_dni</code>, <code>fi_hetu</code>, <code>fr_nir</code>, <code>hr_oib</code>, <code>ie_pps</code>, <code>is_kennitala</code>, <code>it_codice_fiscale</code>, <code>jmbg</code>, <code>nl_bsn</code>, <code>no_fnr</code>, <code>pl_pesel</code>, <code>pt_nif</code>, <code>ro_cnp</code></td><td>Belgium, Bulgaria, Switzerland, Czechia/Slovakia, Estonia/Lithuania, Spain, Finland, France, Croatia, Ireland, Iceland, Italy, Former Yugoslavia (RS/BA/ME/MK/SI), Netherlands, Norway, Poland, Portugal, Romania</td></tr>
-              <tr><td><code>icao_mrz</code></td><td>Universal passport format (all 250 countries)</td></tr>
+              <tr><td><code>icao_mrz</code></td><td>Universal passport number validation (all 250 countries)</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
-  </main>
 
-  <footer>
-    <div class="container">
-      MIT Licensed &middot; Built by <a href="https://github.com/Avishikta-K" target="_blank" rel="noreferrer">Avishikta-K</a> &middot;
-      <a href="https://github.com/Avishikta-K/global-kyc-validator" target="_blank" rel="noreferrer">GitHub</a> &middot;
-      <a href="https://www.npmjs.com/package/global-kyc-validator" target="_blank" rel="noreferrer">npm</a>
-    </div>
-  </footer>
+    <!-- 7. FAQ ACCORDION -->
+    <section id="faqs" class="section">
+      <div class="section-head">
+        <div class="pill-badge">Knowledge Base</div>
+        <h2 class="section-h2">Frequently Asked Questions</h2>
+      </div>
+      <div id="faq-list" class="faq-list"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div>global-kyc-validator &bull; MIT License &copy; 2026 Avishikta-K</div>
+      <div class="footer-links">
+        <a href="https://github.com/Avishikta-K/global-kyc-validator" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.npmjs.com/package/global-kyc-validator" target="_blank" rel="noreferrer">npm</a>
+        <a href="https://github.com/Avishikta-K/global-kyc-validator/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer">Contributing</a>
+        <a href="https://github.com/Avishikta-K/global-kyc-validator/blob/main/SECURITY.md" target="_blank" rel="noreferrer">Security</a>
+      </div>
+    </footer>
+  </div>
 
   <script type="module" src="./app.js"></script>
 </body>
