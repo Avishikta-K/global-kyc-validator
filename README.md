@@ -10,7 +10,7 @@
 
 Built for **Node.js, TypeScript, Next.js, React, and React Native (Hermes-safe)**.
 
-**[Live Documentation & Interactive 250-Country Playground →](https://avishikta-k.github.io/global-kyc-validator/)**
+**[Live Documentation & Interactive 250-Country Playground →](https://avishikta-k.github.io/global-kyc-validator/)** &nbsp;|&nbsp; **[Browse Full 250-Country Table on GitHub (`COUNTRIES.md`) →](./COUNTRIES.md)** &nbsp;|&nbsp; **[AI / LLM Reference (`llms.txt`) →](https://avishikta-k.github.io/global-kyc-validator/llms.txt)**
 
 ---
 
