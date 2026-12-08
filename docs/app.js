@@ -15,68 +15,15 @@ function escapeHtml(str) {
 }
 
 /* ==================== Theme Toggle ==================== */
-const themeToggle = document.getElementById("theme-toggle");
-const themeIcon = document.getElementById("theme-icon");
-const themeTip = document.getElementById("theme-tip");
-const mobileTheme = document.getElementById("mobile-theme");
-const mobileThemeLabel = document.getElementById("mobile-theme-label");
-
-const SUN_SVG = `<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>`;
-const MOON_SVG = `<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>`;
-
-function applyTheme(theme) {
+const themeBtn = document.getElementById("theme-toggle");
+function setTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   localStorage.setItem("kyc-docs-theme", theme);
-  const isLight = theme === "light";
-  themeIcon.innerHTML = isLight ? MOON_SVG : SUN_SVG;
-  themeTip.textContent = isLight ? "Switch to Dark Mode" : "Switch to Light Mode";
-  mobileThemeLabel.textContent = isLight ? "LIGHT" : "DARK";
+  themeBtn.textContent = theme === "dark" ? "☀️" : "🌙";
 }
-
-applyTheme(localStorage.getItem("kyc-docs-theme") || "dark");
-const toggleTheme = () =>
-  applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
-
-themeToggle.addEventListener("click", toggleTheme);
-mobileTheme.addEventListener("click", toggleTheme);
-
-/* ==================== Sidebar Scroll-Spy & Mobile Drawer ==================== */
-const drawer = document.getElementById("mobile-drawer");
-const backdrop = document.getElementById("drawer-backdrop");
-const openDrawer = () => { drawer.hidden = false; backdrop.hidden = false; };
-const closeDrawer = () => { drawer.hidden = true; backdrop.hidden = true; };
-
-document.getElementById("mobile-open").addEventListener("click", openDrawer);
-document.getElementById("mobile-close").addEventListener("click", closeDrawer);
-backdrop.addEventListener("click", closeDrawer);
-
-function setActiveNav(id) {
-  document.querySelectorAll("[data-nav]").forEach((el) => {
-    el.classList.toggle("active", el.dataset.nav === id);
-  });
-}
-
-document.querySelectorAll("[data-nav]").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const id = btn.dataset.nav;
-    setActiveNav(id);
-    closeDrawer();
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  });
-});
-
-const sectionIds = ["hero", "deck", "playground", "explorer", "api", "checksums", "faqs"];
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) setActiveNav(entry.target.id);
-    });
-  },
-  { rootMargin: "-25% 0px -45% 0px", threshold: 0.1 }
-);
-sectionIds.forEach((id) => {
-  const el = document.getElementById(id);
-  if (el) observer.observe(el);
+setTheme(localStorage.getItem("kyc-docs-theme") || "dark");
+themeBtn.addEventListener("click", () => {
+  setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
 });
 
 /* ==================== Install Switcher & Copy ==================== */
@@ -87,9 +34,9 @@ const INSTALL_CMDS = {
   bun: "bun add global-kyc-validator",
 };
 const installCodeEl = document.getElementById("install-code");
-document.querySelectorAll(".install-tab").forEach((btn) => {
+document.querySelectorAll(".pm-tab").forEach((btn) => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".install-tab").forEach((b) => b.classList.remove("active"));
+    document.querySelectorAll(".pm-tab").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     installCodeEl.textContent = INSTALL_CMDS[btn.dataset.pm];
   });
@@ -100,14 +47,51 @@ document.querySelectorAll("[data-copy]").forEach((btn) => {
     const target = document.getElementById(btn.dataset.copy);
     if (!target) return;
     await navigator.clipboard.writeText(target.textContent.trim());
-    const label = btn.querySelector("span") || btn;
-    const prev = label.textContent;
-    label.textContent = "Copied!";
-    setTimeout(() => { label.textContent = prev; }, 1400);
+    const prev = btn.textContent;
+    btn.textContent = "Copied!";
+    setTimeout(() => { btn.textContent = prev; }, 1400);
   });
 });
 
-/* ==================== Live Telemetry Counts ==================== */
+/* ==================== Hero Live Preview Card ==================== */
+const HERO_DEMOS = [
+  { label: "🇮🇳 India UID", iso: "IN", doc: "in_national_uid", raw: "2341 2341 2346" },
+  { label: "🇧🇷 Brazil CPF", iso: "BR", doc: "br_cpf", raw: "529.982.247-25" },
+  { label: "🇪🇸 Spain DNI", iso: "ES", doc: "es_national_id", raw: "12345678-Z" },
+  { label: "🇺🇸 US SSN", iso: "US", doc: "us_ssn", raw: "123-45-6789" },
+  { label: "🇵🇱 Poland PESEL", iso: "PL", doc: "pl_national_id", raw: "44051401359" },
+];
+
+const previewTabs = document.getElementById("hero-preview-tabs");
+const previewCode = document.getElementById("hero-preview-code");
+const previewOut = document.getElementById("hero-preview-out");
+
+function renderHeroDemo(idx) {
+  const demo = HERO_DEMOS[idx];
+  previewTabs.querySelectorAll(".preview-tab").forEach((t, i) => t.classList.toggle("active", i === idx));
+  previewCode.textContent =
+`import { validateKycDocument } from "global-kyc-validator";
+
+const result = validateKycDocument(
+  "${demo.iso}",
+  "${demo.doc}",
+  "${demo.raw}"
+);`;
+  const res = validateKycDocument(demo.iso, demo.doc, demo.raw);
+  previewOut.textContent = JSON.stringify(res, null, 2);
+}
+
+HERO_DEMOS.forEach((d, idx) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = `preview-tab${idx === 0 ? " active" : ""}`;
+  b.textContent = d.label;
+  b.addEventListener("click", () => renderHeroDemo(idx));
+  previewTabs.appendChild(b);
+});
+renderHeroDemo(0);
+
+/* ==================== Live Stats ==================== */
 let totalRules = 0;
 let checksumRules = 0;
 const checksumSet = new Set();
@@ -122,117 +106,10 @@ for (const c of countries) {
 }
 document.getElementById("stat-countries").textContent = String(countries.length);
 document.getElementById("stat-rules").textContent = totalRules.toLocaleString();
-document.getElementById("stat-checksums").textContent = String(checksumSet.size + 1);
+document.getElementById("stat-checksums").textContent = String(checksumSet.size);
+document.getElementById("stat-verified-sub").textContent = `${checksumRules} checksum-verified rules`;
 
-/* ==================== Shuffling Architecture Deck ==================== */
-const DECK_CARDS = [
-  {
-    tag: "LAYER 01",
-    badge: "ISO 3166-1",
-    title: "Complete Country Matrix",
-    amount: String(countries.length),
-    unit: "COUNTRIES",
-    desc: "Every sovereign state and dependent territory mapped with ISO2, ISO3, numeric ID, dial code, flag, and region.",
-    stat1Label: "Territories",
-    stat1Val: "Auto-Inherited",
-    stat2Label: "Sort Order",
-    stat2Val: "A → Z Indexed",
-  },
-  {
-    tag: "LAYER 02",
-    badge: "Hermes Safe",
-    title: "Country-Specific Rules",
-    amount: totalRules.toLocaleString(),
-    unit: "DOC RULES",
-    desc: "National IDs, tax IDs, driver's licences, residence permits, and universal passports with anchored uppercase regexes.",
-    stat1Label: "Lookbehinds",
-    stat1Val: "0 (RN Safe)",
-    stat2Label: "Examples",
-    stat2Val: "100% Verified",
-  },
-  {
-    tag: "LAYER 03",
-    badge: "Mathematical",
-    title: "Official Checksums",
-    amount: String(checksumSet.size + 1),
-    unit: "ALGORITHMS",
-    desc: "Pure JS implementations of Verhoeff, Luhn, CPF, CURP, PESEL, DNI/NIE, Codice Fiscale, BSN, NIR, TCKN, NRIC, and more.",
-    stat1Label: "Verified Docs",
-    stat1Val: `${checksumRules} Rules`,
-    stat2Label: "Unit Tests",
-    stat2Val: "44/44 Passing",
-  },
-  {
-    tag: "LAYER 04",
-    badge: "Privacy First",
-    title: "Zero-Network Runtime",
-    amount: "0",
-    unit: "DEPENDENCIES",
-    desc: "Executes 100% locally in Node.js, Edge, Browser, or React Native. Sensitive identity numbers never leave your infrastructure.",
-    stat1Label: "Formats",
-    stat1Val: "ESM + CJS + DTS",
-    stat2Label: "Telemetry",
-    stat2Val: "None",
-  },
-];
-
-let deckOrder = [0, 1, 2, 3];
-let deckBusy = false;
-const deckStage = document.getElementById("deck-stage");
-
-function renderDeck() {
-  deckStage.innerHTML = "";
-  deckOrder.forEach((cardIdx, pos) => {
-    const c = DECK_CARDS[cardIdx];
-    const el = document.createElement("div");
-    el.className = "deck-card";
-    el.style.transform = `translate3d(0, ${-pos * 12}px, 0) scale(${1 - pos * 0.04})`;
-    el.style.zIndex = String(100 - pos * 10);
-    el.innerHTML = `
-      <div class="deck-top">
-        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
-          <div class="deck-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
-            </svg>
-          </div>
-          <div style="min-width:0;">
-            <span class="deck-tag">${c.tag}</span>
-            <h3 class="deck-title">${c.title}</h3>
-          </div>
-        </div>
-        <span class="chip">${c.badge}</span>
-      </div>
-      <div>
-        <div><span class="deck-amount">${c.amount}</span><span class="deck-unit">${c.unit}</span></div>
-        <p class="deck-desc">${c.desc}</p>
-      </div>
-      <div class="deck-foot">
-        <div><span>${c.stat1Label}</span><strong>${c.stat1Val}</strong></div>
-        <div style="text-align:right;"><span>${c.stat2Label}</span><strong style="color:var(--sky-light);">${c.stat2Val}</strong></div>
-      </div>
-    `;
-    el.addEventListener("click", shuffleDeck);
-    deckStage.appendChild(el);
-  });
-}
-
-function shuffleDeck() {
-  if (deckBusy) return;
-  deckBusy = true;
-  const topCard = deckStage.querySelector(".deck-card");
-  if (topCard) topCard.classList.add("dropping");
-  setTimeout(() => {
-    deckOrder = [...deckOrder.slice(1), deckOrder[0]];
-    renderDeck();
-    deckBusy = false;
-  }, 260);
-}
-
-document.getElementById("shuffle-btn").addEventListener("click", shuffleDeck);
-renderDeck();
-
-/* ==================== Live KYC Validator Playground ==================== */
+/* ==================== Interactive KYC Playground ==================== */
 const pgCountry = document.getElementById("pg-country");
 const pgDoc = document.getElementById("pg-doc");
 const pgInput = document.getElementById("pg-input");
@@ -243,7 +120,7 @@ const pgChecksumPill = document.getElementById("pg-checksum-pill");
 for (const c of countries) {
   const opt = document.createElement("option");
   opt.value = c.iso2;
-  opt.textContent = `${c.flag} ${c.name} (${c.iso2} · ${c.dialCode || "—"})`;
+  opt.textContent = `${c.flag} ${c.name} (${c.iso2}${c.dialCode ? ` · ${c.dialCode}` : ""})`;
   pgCountry.appendChild(opt);
 }
 pgCountry.value = "IN";
@@ -259,7 +136,7 @@ function populateDocs(preferredId) {
   for (const d of country.documents) {
     const opt = document.createElement("option");
     opt.value = d.id;
-    const cs = d.checksum && d.checksum !== "none" ? ` [${d.checksum}]` : "";
+    const cs = d.checksum && d.checksum !== "none" ? ` (${d.checksum})` : "";
     opt.textContent = `${d.name}${cs}`;
     pgDoc.appendChild(opt);
   }
@@ -277,17 +154,17 @@ function updateRuleCard() {
   if (!rule) return;
   pgInput.placeholder = rule.placeholder;
   const hasCs = rule.checksum && rule.checksum !== "none";
-  pgChecksumPill.textContent = hasCs ? `checksum: ${rule.checksum}` : "format only";
-  pgChecksumPill.className = hasCs ? "chip chip-emerald" : "chip";
+  pgChecksumPill.textContent = hasCs ? `checksum: ${rule.checksum}` : "regex only";
+  pgChecksumPill.className = hasCs ? "tag tag-green" : "tag";
 
   pgRuleDetails.innerHTML = `
-    <dt>Document ID</dt><dd>${rule.id}</dd>
-    <dt>Category</dt><dd><span class="chip">${rule.category}</span></dd>
-    <dt>Length</dt><dd>${rule.minLength === rule.maxLength ? rule.minLength : `${rule.minLength}–${rule.maxLength}`} chars</dd>
-    <dt>Front &amp; Back</dt><dd>${rule.requiresFrontAndBack ? "Required (2 sides)" : "Single side / Number"}</dd>
-    <dt>Regex</dt><dd>${escapeHtml(rule.pattern)}</dd>
-    <dt>Placeholder</dt><dd>${escapeHtml(rule.placeholder)}</dd>
-    ${rule.example ? `<dt>Example</dt><dd>${escapeHtml(rule.example)}</dd>` : ""}
+    <dt>Document ID</dt><dd><code>${rule.id}</code></dd>
+    <dt>Category</dt><dd><span class="tag">${rule.category}</span></dd>
+    <dt>Length</dt><dd>${rule.minLength === rule.maxLength ? rule.minLength : `${rule.minLength}–${rule.maxLength}`} characters</dd>
+    <dt>Front &amp; Back</dt><dd>${rule.requiresFrontAndBack ? "Required (both sides)" : "Single side / Number only"}</dd>
+    <dt>Regex Pattern</dt><dd><code>${escapeHtml(rule.pattern)}</code></dd>
+    <dt>Placeholder</dt><dd><code>${escapeHtml(rule.placeholder)}</code></dd>
+    ${rule.example ? `<dt>Valid Example</dt><dd><code>${escapeHtml(rule.example)}</code></dd>` : ""}
     ${rule.issuer ? `<dt>Issuer</dt><dd>${escapeHtml(rule.issuer)}</dd>` : ""}
   `;
 }
@@ -296,20 +173,20 @@ function runPlayground() {
   const raw = pgInput.value.trim();
   const rule = getActiveRule();
   if (!raw) {
-    pgResult.className = "result-banner";
+    pgResult.className = "result-box";
     pgResult.innerHTML = `
-      <div class="result-status">Awaiting Document Input</div>
-      <div class="result-sub">Type a value above or click "Fill Valid Example" to test locally.</div>
+      <div class="result-title">Enter a document number or click "Fill Valid Example"</div>
+      <div class="result-meta">Runs 100% locally in your browser.</div>
     `;
     return;
   }
   const res = validateKycDocument(pgCountry.value, rule.id, raw);
-  pgResult.className = `result-banner ${res.valid ? "valid" : "invalid"}`;
+  pgResult.className = `result-box ${res.valid ? "valid" : "invalid"}`;
   pgResult.innerHTML = `
-    <div class="result-status">${res.valid ? "✓ Valid KYC Document" : "✕ Validation Failed"}</div>
-    <div class="result-sub">
+    <div class="result-title">${res.valid ? "✓ Valid KYC Document" : "✕ Validation Failed"}</div>
+    <div class="result-meta">
       ${res.error ? `${escapeHtml(res.error)}<br/>` : ""}
-      normalized: <strong>${escapeHtml(res.normalizedValue || "(empty)")}</strong> &middot; iso2: ${res.countryCode} &middot; id: ${res.documentId}
+      normalizedValue: "${escapeHtml(res.normalizedValue)}" &middot; countryCode: "${res.countryCode}" &middot; documentId: "${res.documentId}"
     </div>
   `;
 }
@@ -338,7 +215,7 @@ runPlayground();
 
 /* ==================== 250-Country Explorer ==================== */
 const searchInput = document.getElementById("explorer-search");
-const regionPills = document.getElementById("region-pills");
+const regionTabs = document.getElementById("region-tabs");
 const explorerCount = document.getElementById("explorer-count");
 const countryGrid = document.getElementById("country-grid");
 const loadMoreBtn = document.getElementById("load-more");
@@ -350,16 +227,16 @@ let visibleLimit = 24;
 for (const r of REGIONS) {
   const b = document.createElement("button");
   b.type = "button";
-  b.className = `region-pill${r === "All" ? " active" : ""}`;
+  b.className = `region-tab${r === "All" ? " active" : ""}`;
   b.textContent = r;
   b.addEventListener("click", () => {
     activeRegion = r;
     visibleLimit = 24;
-    regionPills.querySelectorAll(".region-pill").forEach((p) => p.classList.remove("active"));
+    regionTabs.querySelectorAll(".region-tab").forEach((p) => p.classList.remove("active"));
     b.classList.add("active");
     renderExplorer();
   });
-  regionPills.appendChild(b);
+  regionTabs.appendChild(b);
 }
 
 function renderExplorer() {
@@ -376,7 +253,7 @@ function renderExplorer() {
     );
   });
 
-  explorerCount.textContent = `Showing ${Math.min(visibleLimit, filtered.length)} of ${filtered.length} matching countries (${countries.length} total)`;
+  explorerCount.textContent = `Showing ${Math.min(visibleLimit, filtered.length)} of ${filtered.length} countries (${countries.length} total)`;
   countryGrid.innerHTML = "";
 
   for (const c of filtered.slice(0, visibleLimit)) {
@@ -388,30 +265,30 @@ function renderExplorer() {
       <div class="country-head" role="button" tabindex="0" aria-expanded="false">
         <div>
           <div class="country-name">
-            <span style="font-size:1.3rem;">${c.flag}</span>
+            <span style="font-size:1.25rem;">${c.flag}</span>
             <span>${escapeHtml(c.name)}</span>
           </div>
           <div class="country-sub">${c.iso2} &middot; ${c.iso3} &middot; ${c.dialCode || "—"} &middot; ${c.region}</div>
         </div>
         <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
-          ${csCount ? `<span class="chip chip-emerald">${csCount} cs</span>` : ""}
-          <span class="chip">${c.documents.length} docs</span>
+          ${csCount ? `<span class="tag tag-green">${csCount} checksum</span>` : ""}
+          <span class="tag">${c.documents.length} docs</span>
         </div>
       </div>
       <div class="country-docs" hidden>
         ${c.documents.map((d) => `
-          <div class="doc-row">
-            <div class="doc-row-top">
-              <span class="doc-row-name">${escapeHtml(d.name)}</span>
-              <button type="button" class="btn-pill btn-pill-sm swoop try-btn" data-iso="${c.iso2}" data-doc="${d.id}"><span>Try</span></button>
+          <div class="doc-item">
+            <div class="doc-top">
+              <span class="doc-name">${escapeHtml(d.name)}</span>
+              <button type="button" class="btn btn-sm try-btn" data-iso="${c.iso2}" data-doc="${d.id}">Test</button>
             </div>
-            <div class="doc-row-meta">
-              <span>id: ${d.id}</span>
-              <span>cat: ${d.category}</span>
-              ${d.checksum && d.checksum !== "none" ? `<span class="chip chip-emerald">${d.checksum}</span>` : ""}
+            <div class="doc-meta">
+              <span>ID: <code>${d.id}</code></span>
+              <span>Category: ${d.category}</span>
+              ${d.checksum && d.checksum !== "none" ? `<span class="tag tag-green">${d.checksum}</span>` : ""}
             </div>
-            <div class="doc-row-meta"><span>regex: ${escapeHtml(d.pattern)}</span></div>
-            ${d.issuer ? `<div class="doc-row-meta"><span>issuer: ${escapeHtml(d.issuer)}</span></div>` : ""}
+            <div class="doc-meta"><span>Regex: <code>${escapeHtml(d.pattern)}</code></span></div>
+            ${d.issuer ? `<div class="doc-meta"><span>Issuer: ${escapeHtml(d.issuer)}</span></div>` : ""}
           </div>
         `).join("")}
       </div>
@@ -449,19 +326,19 @@ searchInput.addEventListener("input", () => { visibleLimit = 24; renderExplorer(
 loadMoreBtn.addEventListener("click", () => { visibleLimit += 36; renderExplorer(); });
 renderExplorer();
 
-/* ==================== Knowledge Base FAQs ==================== */
+/* ==================== FAQ ==================== */
 const FAQS = [
   {
     q: "Does global-kyc-validator send any identity numbers over the network?",
-    a: "Never. The library has zero runtime dependencies and performs 100% local, offline validation — in Node.js, Edge runtimes, browsers, and React Native.",
+    a: "Never. The library has zero runtime dependencies and runs 100% locally offline in Node.js, Edge runtimes, browsers, and React Native.",
   },
   {
-    q: "Does it work with React Native / Hermes and Next.js?",
-    a: "Yes. Every single regex across all 1,057 rules is automatically verified in CI to avoid lookbehinds and named capture groups for full Hermes compatibility, and the package ships dual ESM + CommonJS builds with TypeScript declarations.",
+    q: "Does it work with React Native (Hermes) and Next.js?",
+    a: "Yes. Every regex across all 1,057 rules is verified in CI to avoid lookbehinds and named capture groups for full Hermes compatibility, and the package ships dual ESM + CJS builds with TypeScript types.",
   },
   {
     q: "How are spaces, hyphens, and slashes in user input handled?",
-    a: "validateKycDocument() automatically runs normalizeKycValue(), which uppercases input and strips spaces plus '-', '.', '/', '(', and ')' before length, regex, and checksum verification.",
+    a: "validateKycDocument() automatically calls normalizeKycValue(), which uppercases input and removes spaces, hyphens, dots, slashes, and parentheses before checking length, regex, and checksum.",
   },
   {
     q: "Is v1.1.0 backward compatible with v1.0.x document IDs?",
@@ -476,13 +353,13 @@ FAQS.forEach((f) => {
   item.innerHTML = `
     <button type="button" class="faq-q" aria-expanded="false">
       <span>${escapeHtml(f.q)}</span>
-      <span class="faq-chevron" style="color:var(--sky-light);transition:transform 0.2s;">▾</span>
+      <span class="chev" style="color:var(--sky);transition:transform 0.2s;">▾</span>
     </button>
     <div class="faq-a" hidden>${escapeHtml(f.a)}</div>
   `;
   const btn = item.querySelector(".faq-q");
   const ans = item.querySelector(".faq-a");
-  const chev = item.querySelector(".faq-chevron");
+  const chev = item.querySelector(".chev");
   btn.addEventListener("click", () => {
     const open = ans.hidden;
     ans.hidden = !open;
