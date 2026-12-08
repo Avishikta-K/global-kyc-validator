@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
-
 :root {
   --bg: #030611;
   --bg-elev: #070d20;
@@ -86,9 +84,12 @@ code, pre { font-family: var(--font-mono); }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  background: rgba(3, 6, 17, 0.84);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
+}
+[data-theme="light"] .navbar {
+  background: rgba(255, 255, 255, 0.86);
 }
 .nav-inner {
   display: flex;

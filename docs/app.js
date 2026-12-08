@@ -2,7 +2,7 @@ import {
   getAllCountries,
   getCountryByCode,
   validateKycDocument,
-} from "./kyc-bundle.mjs";
+} from "./kyc-bundle.mjs?v=2";
 
 const countries = getAllCountries();
 
