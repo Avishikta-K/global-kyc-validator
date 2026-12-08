@@ -45,6 +45,7 @@
     "verify": "tsx scripts/verify-rules.ts",
     "test": "tsx scripts/test-checksums.ts && tsx scripts/verify-rules.ts",
     "build": "npm run generate && tsup",
+    "build:docs": "npm run build && node -e \"require('fs').copyFileSync('dist/index.mjs', 'docs/kyc-bundle.mjs')\"",
     "prepublishOnly": "npm run test && npm run build"
   },
   "keywords": [

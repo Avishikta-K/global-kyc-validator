@@ -3,6 +3,7 @@ node_modules/
 
 # Build output (published to npm, generated via `npm run build`)
 dist/
+docs/kyc-bundle.mjs
 
 # Logs
 *.log
@@ -26,3 +27,4 @@ Thumbs.db
 
 # Temporary scripts
 scripts/_tmp*
+
