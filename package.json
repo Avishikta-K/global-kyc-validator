@@ -1,0 +1,51 @@
+{
+  "name": "global-kyc-validator",
+  "version": "1.0.1",
+  "description": "All 249 ISO countries with country-specific KYC document definitions, regex patterns, and checksum validators.",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./data": "./src/data/kyc-rules.json"
+  },
+  "files": [
+    "dist",
+    "src/data/kyc-rules.json"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "generate": "tsx scripts/generate-countries.ts",
+    "verify": "tsx scripts/verify-rules.ts",
+    "test": "tsx scripts/test-checksums.ts && tsx scripts/verify-rules.ts",
+    "build": "npm run generate && tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "kyc",
+    "countries",
+    "validation",
+    "iso-3166",
+    "passport",
+    "nextjs",
+    "react-native"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "country-telephone-data": "^0.6.3",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "world-countries": "^5.1.0"
+  }
+}
