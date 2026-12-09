@@ -29,8 +29,8 @@ const lines: string[] = [
   "- **Live Interactive Validator & Search:** https://avishikta-k.github.io/global-kyc-validator/",
   "- **npm Package:** https://www.npmjs.com/package/global-kyc-validator",
   "",
-  "| Country | ISO2 | ISO3 | Dial | Region | Supported KYC Documents (`id` · category · checksum) |",
-  "| --- | --- | --- | --- | --- | --- |",
+  "| Country | ISO Codes | Calling Codes | Region | Supported KYC Documents (`id` · category · checksum) |",
+  "| --- | --- | --- | --- | --- |",
 ];
 
 for (const c of dataset) {
@@ -43,8 +43,14 @@ for (const c of dataset) {
       return `${d.name} (\`${d.id}\` · ${d.category}${csBadge})`;
     })
     .join("<br/>");
+  const isoDisplay = [
+    `\`${c.iso2}\``,
+    `\`${c.iso3}\``,
+    ...(c.altCodes?.map((a) => `\`${a}\``) ?? []),
+  ].join(" / ");
+  const dialDisplay = c.dialCodes.join(", ");
   lines.push(
-    `| ${c.flag} **${c.name}** | \`${c.iso2}\` | \`${c.iso3}\` | ${c.dialCode || "—"} | ${c.region} | ${docSummary} |`
+    `| ${c.flag} **${c.name}** | ${isoDisplay} | ${dialDisplay} | ${c.region} | ${docSummary} |`
   );
 }
 

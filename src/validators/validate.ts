@@ -12,15 +12,53 @@ export function getAllCountries(): CountryKycProfile[] {
   return COUNTRIES;
 }
 
+/**
+ * Find a country by ISO2 ("IN"), ISO3 ("IND"), alternate country code ("UK", "EL", "RKS"),
+ * numeric ISO 3166-1 code ("356" or "036"), common/official name ("India", "Republic of India"),
+ * or unique international calling code ("+91").
+ */
 export function getCountryByCode(codeOrName: string): CountryKycProfile | undefined {
   const q = codeOrName.trim().toLowerCase();
   if (!q) return undefined;
-  return COUNTRIES.find(
+
+  const numericQuery = /^[0-9]{1,3}$/.test(q) ? String(Number(q)) : null;
+
+  // 1. Exact primary ISO2 / ISO3 / numeric ID / common name / official name match
+  const primary = COUNTRIES.find(
     (c) =>
       c.iso2.toLowerCase() === q ||
       c.iso3.toLowerCase() === q ||
+      (numericQuery !== null && String(c.id) === numericQuery) ||
       c.name.toLowerCase() === q ||
-      String(c.id) === q
+      c.officialName.toLowerCase() === q
+  );
+  if (primary) return primary;
+
+  // 2. Alternate country code match (e.g. "UK" -> GB, "EL" -> GR, "RKS" -> XK)
+  const byAlt = COUNTRIES.find((c) => c.altCodes?.some((a) => a.toLowerCase() === q));
+  if (byAlt) return byAlt;
+
+  // 3. International dial code match (primary dialCode first, then secondary dialCodes)
+  if (q.startsWith("+")) {
+    const cleanDial = q.replace(/[\s-]/g, "");
+    return (
+      COUNTRIES.find((c) => c.dialCode === cleanDial) ??
+      COUNTRIES.find((c) => c.dialCodes.includes(cleanDial))
+    );
+  }
+
+  return undefined;
+}
+
+/**
+ * Return all countries/territories assigned a given international calling code
+ * (useful for shared codes such as "+1", "+7", "+44", "+39", "+972").
+ */
+export function getCountriesByDialCode(dialCode: string): CountryKycProfile[] {
+  const clean = dialCode.replace(/[\s-]/g, "");
+  const normalized = clean.startsWith("+") ? clean : `+${clean}`;
+  return COUNTRIES.filter(
+    (c) => c.dialCode === normalized || c.dialCodes.includes(normalized)
   );
 }
 
@@ -28,10 +66,14 @@ export function getKycDocumentsForCountry(countryCode: string): KycDocumentRule[
   return getCountryByCode(countryCode)?.documents ?? [];
 }
 
-const LEGACY_NATIONAL_ID_NAME = "national identity card";
+const LEGACY_NATIONAL_ID_NAMES = new Set([
+  "national identity card",
+  "national id",
+  "national_id",
+]);
 
 /**
- * Find a document rule by id or display name.
+ * Find a document rule by id, display name, or configured alias (e.g. "in_aadhaar", "Aadhaar Card").
  * Backward compatible with v1.0.x generic ids (`<iso2>_national_id` / "National Identity Card"),
  * which resolve to the country's primary national ID document.
  */
@@ -42,11 +84,20 @@ export function findKycDocument(
   const country = getCountryByCode(countryCode);
   if (!country) return undefined;
   const query = documentIdOrName.trim().toLowerCase();
+  if (!query) return undefined;
+
   const direct = country.documents.find(
-    (d) => d.id.toLowerCase() === query || d.name.toLowerCase() === query
+    (d) =>
+      d.id.toLowerCase() === query ||
+      d.name.toLowerCase() === query ||
+      d.aliases?.some((a) => a.toLowerCase() === query)
   );
   if (direct) return direct;
-  if (query === `${country.iso2.toLowerCase()}_national_id` || query === LEGACY_NATIONAL_ID_NAME) {
+
+  if (
+    query === `${country.iso2.toLowerCase()}_national_id` ||
+    LEGACY_NATIONAL_ID_NAMES.has(query)
+  ) {
     return country.documents.find((d) => d.category === "national_id");
   }
   return undefined;

@@ -1603,7 +1603,7 @@ export const AFRICA_RULES: Record<string, KycDocumentRule[]> = {
   MW: [
     {
       id: "mw_national_id",
-      name: "National Identity Card",
+      name: "Malawi National Identity Card (Chiphaso cha Nzika)",
       category: "national_id",
       pattern: "^[A-Z0-9]{8}$",
       placeholder: "AB12CD34",
@@ -1702,7 +1702,7 @@ export const AFRICA_RULES: Record<string, KycDocumentRule[]> = {
   NA: [
     {
       id: "na_national_id",
-      name: "National Identity Card",
+      name: "Namibian National Identity Card (ID)",
       category: "national_id",
       pattern: "^[0-9]{11}$",
       placeholder: "90010100123",
@@ -2653,7 +2653,7 @@ export const AFRICA_RULES: Record<string, KycDocumentRule[]> = {
   ZW: [
     {
       id: "zw_national_id",
-      name: "National Identity Card",
+      name: "Zimbabwe National Registration Card (Metal / Polycarbonate ID)",
       category: "national_id",
       pattern: "^[0-9]{2}[0-9]{6,7}[A-Z][0-9]{2}$",
       placeholder: "63-1234567-A-63",

@@ -5,13 +5,31 @@ import { normalizeKycValue } from "../src/validators/validate.js";
 import { buildDataset } from "./build-dataset.js";
 import { COUNTRY_SPECIFIC_RULES, INHERITED_DOCUMENTS, PASSPORT_ONLY } from "./rules/index.js";
 
+/** Complete official ISO 3166-1 alpha-2 standard (249 assigned codes) + XK (Kosovo) = 250. */
+const EXPECTED_250_ISO2 = [
+  "AD","AE","AF","AG","AI","AL","AM","AO","AQ","AR","AS","AT","AU","AW","AX","AZ",
+  "BA","BB","BD","BE","BF","BG","BH","BI","BJ","BL","BM","BN","BO","BQ","BR","BS","BT","BV","BW","BY","BZ",
+  "CA","CC","CD","CF","CG","CH","CI","CK","CL","CM","CN","CO","CR","CU","CV","CW","CX","CY","CZ",
+  "DE","DJ","DK","DM","DO","DZ","EC","EE","EG","EH","ER","ES","ET","FI","FJ","FK","FM","FO","FR",
+  "GA","GB","GD","GE","GF","GG","GH","GI","GL","GM","GN","GP","GQ","GR","GS","GT","GU","GW","GY",
+  "HK","HM","HN","HR","HT","HU","ID","IE","IL","IM","IN","IO","IQ","IR","IS","IT","JE","JM","JO","JP",
+  "KE","KG","KH","KI","KM","KN","KP","KR","KW","KY","KZ","LA","LB","LC","LI","LK","LR","LS","LT","LU","LV","LY",
+  "MA","MC","MD","ME","MF","MG","MH","MK","ML","MM","MN","MO","MP","MQ","MR","MS","MT","MU","MV","MW","MX","MY","MZ",
+  "NA","NC","NE","NF","NG","NI","NL","NO","NP","NR","NU","NZ","OM","PA","PE","PF","PG","PH","PK","PL","PM","PN","PR","PS","PT","PW","PY",
+  "QA","RE","RO","RS","RU","RW","SA","SB","SC","SD","SE","SG","SH","SI","SJ","SK","SL","SM","SN","SO","SR","SS","ST","SV","SX","SY","SZ",
+  "TC","TD","TF","TG","TH","TJ","TK","TL","TM","TN","TO","TR","TT","TV","TW","TZ","UA","UG","UM","US","UY","UZ",
+  "VA","VC","VE","VG","VI","VN","VU","WF","WS","XK","YE","YT","ZA","ZM","ZW",
+];
+
 const CATEGORIES = new Set(["national_id", "passport", "drivers_license", "tax_id", "residence_permit"]);
 const CHECKSUMS = new Set<ChecksumType>([
-  "none", "verhoeff", "luhn", "mod11_cpf", "icao_mrz", "ar_cuit", "be_national_number", "bg_egn",
-  "ch_ahv", "cl_rut", "cn_resident_id", "cz_birth_number", "ec_cedula", "ee_personal_code", "es_dni",
-  "fi_hetu", "fr_nir", "hk_hkid", "hr_oib", "ie_pps", "is_kennitala", "it_codice_fiscale", "jmbg",
-  "jp_my_number", "mx_curp", "nl_bsn", "no_fnr", "pl_pesel", "pt_nif", "ro_cnp", "sg_nric",
-  "th_national_id", "tr_tckn", "tw_national_id", "uy_ci",
+  "none", "verhoeff", "luhn", "mod11_cpf", "icao_mrz",
+  "ar_cuit", "au_medicare", "au_tfn", "be_national_number", "bg_egn", "br_cnh", "ch_ahv", "cl_rut",
+  "cn_resident_id", "cz_birth_number", "de_steuer_id", "ec_cedula", "ee_personal_code", "es_dni",
+  "fi_hetu", "fr_nir", "gr_afm", "hk_hkid", "hr_oib", "hu_tax_id", "ie_pps", "is_kennitala",
+  "it_codice_fiscale", "jmbg", "jp_my_number", "kz_iin", "mx_curp", "nl_bsn", "no_fnr", "nz_ird",
+  "pl_dowod", "pl_nip", "pl_pesel", "pt_nif", "ro_cnp", "ru_inn", "ru_snils", "sg_nric",
+  "th_national_id", "tr_tckn", "tw_national_id", "ua_rnokpp", "uy_ci",
 ]);
 
 export interface VerifyOptions {
@@ -22,6 +40,21 @@ export interface VerifyOptions {
 export function verifyDataset(dataset: CountryKycProfile[], opts: VerifyOptions = {}): string[] {
   const problems: string[] = [];
   const allIso = new Set(dataset.map((c) => c.iso2));
+  const allPrimaryCodes = new Set<string>();
+  for (const c of dataset) {
+    allPrimaryCodes.add(c.iso2.toUpperCase());
+    allPrimaryCodes.add(c.iso3.toUpperCase());
+  }
+
+  if (!opts.only) {
+    for (const expected of EXPECTED_250_ISO2) {
+      if (!allIso.has(expected)) problems.push(`Missing ISO 3166-1 country: ${expected}`);
+    }
+    if (dataset.length !== EXPECTED_250_ISO2.length) {
+      problems.push(`Expected ${EXPECTED_250_ISO2.length} countries, found ${dataset.length}`);
+    }
+  }
+
   const inScope = (iso: string) => !opts.only || opts.only.has(iso);
 
   for (const iso of Object.keys(COUNTRY_SPECIFIC_RULES)) {
@@ -32,9 +65,35 @@ export function verifyDataset(dataset: CountryKycProfile[], opts: VerifyOptions 
     if (!COUNTRY_SPECIFIC_RULES[parent]) problems.push(`${iso}: inherits from ${parent}, which has no rules`);
   }
 
+  const seenAltCodes = new Set<string>();
+
   for (const country of dataset) {
     const iso = country.iso2;
     if (!inScope(iso)) continue;
+
+    if (!country.officialName?.trim()) problems.push(`${iso}: missing officialName`);
+    if (!country.dialCode || !/^\+[0-9]+$/.test(country.dialCode)) {
+      problems.push(`${iso}: invalid primary dialCode "${country.dialCode}"`);
+    }
+    if (!Array.isArray(country.dialCodes) || country.dialCodes.length === 0) {
+      problems.push(`${iso}: dialCodes must be a non-empty array`);
+    } else {
+      for (const dc of country.dialCodes) {
+        if (!/^\+[0-9]+$/.test(dc)) problems.push(`${iso}: invalid dialCodes entry "${dc}"`);
+      }
+      if (!country.dialCodes.includes(country.dialCode)) {
+        problems.push(`${iso}: primary dialCode "${country.dialCode}" missing from dialCodes`);
+      }
+    }
+
+    if (country.altCodes) {
+      for (const alt of country.altCodes) {
+        const up = alt.toUpperCase();
+        if (allPrimaryCodes.has(up)) problems.push(`${iso}: altCode "${up}" collides with a primary ISO2/ISO3 code`);
+        if (seenAltCodes.has(up)) problems.push(`${iso}: duplicate altCode "${up}"`);
+        seenAltCodes.add(up);
+      }
+    }
 
     const nonPassport = country.documents.filter((d) => d.id !== "passport");
     if (nonPassport.length === 0 && !PASSPORT_ONLY.includes(iso)) {
@@ -92,7 +151,6 @@ export function verifyDataset(dataset: CountryKycProfile[], opts: VerifyOptions 
 }
 
 /* ------------------------------- CLI entry ------------------------------- */
-// Usage: tsx scripts/verify-rules.ts [--only=IN,US,...] [--region=Asia]
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const dataset = buildDataset();
   const onlyArg = process.argv.find((a) => a.startsWith("--only="))?.slice(7);
@@ -116,4 +174,3 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   }
   console.log("All checks passed.");
 }
-

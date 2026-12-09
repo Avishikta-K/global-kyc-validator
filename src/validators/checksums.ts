@@ -118,6 +118,21 @@ export function verifyArgentinaCuit(v: string): boolean {
   return check === d[10];
 }
 
+/** Australia Medicare Card (10 digits + optional 11th IRN digit). */
+export function verifyAustraliaMedicare(v: string): boolean {
+  if (!/^[2-6][0-9]{9}([1-9])?$/.test(v)) return false;
+  const d = toDigits(v);
+  return weightedSum(d, [1, 3, 7, 9, 1, 3, 7, 9]) % 10 === d[8];
+}
+
+/** Australia Tax File Number (8 or 9 digits, weighted mod 11). */
+export function verifyAustraliaTfn(v: string): boolean {
+  if (!/^[0-9]{8,9}$/.test(v) || /^0+$/.test(v)) return false;
+  const d = toDigits(v);
+  const weights = v.length === 8 ? [10, 7, 8, 4, 6, 3, 5, 1] : [1, 4, 3, 7, 5, 8, 6, 9, 10];
+  return weightedSum(d, weights) % 11 === 0;
+}
+
 /** Belgium National Register Number (11 digits, mod 97, handles post-2000 births). */
 export function verifyBelgiumNationalNumber(v: string): boolean {
   if (!isDigits(v, 11)) return false;
@@ -132,6 +147,19 @@ export function verifyBulgariaEgn(v: string): boolean {
   const d = toDigits(v);
   const r = weightedSum(d, [2, 4, 8, 5, 10, 9, 7, 3, 6]) % 11;
   return (r === 10 ? 0 : r) === d[9];
+}
+
+/** Brazil CNH — Carteira Nacional de Habilitação (11 digits, dual mod 11). */
+export function verifyBrazilCnh(v: string): boolean {
+  if (!isDigits(v, 11) || /^(\d)\1{10}$/.test(v)) return false;
+  const d = toDigits(v);
+  const r1 = weightedSum(d, [9, 8, 7, 6, 5, 4, 3, 2, 1]) % 11;
+  const dsc = r1 >= 10 ? 2 : 0;
+  const dv1 = r1 >= 10 ? 0 : r1;
+  const raw2 = (weightedSum(d, [1, 2, 3, 4, 5, 6, 7, 8, 9]) % 11) - dsc;
+  const r2 = raw2 < 0 ? raw2 + 11 : raw2;
+  const dv2 = r2 >= 10 ? 0 : r2;
+  return dv1 === d[9] && dv2 === d[10];
 }
 
 /** Switzerland AHV / AVS number (13 digits, EAN-13, prefix 756). */
@@ -171,8 +199,30 @@ export function verifyCzechBirthNumber(v: string): boolean {
   if (isDigits(v, 9)) return true;
   if (!isDigits(v, 10)) return false;
   if (Number(v) % 11 === 0) return true;
-  // Legacy exception: first 9 digits mod 11 == 10 and check digit is 0
   return Number(v.slice(0, 9)) % 11 === 10 && v[9] === "0";
+}
+
+/** Germany Tax ID / Steuerliche Identifikationsnummer (11 digits, ISO 7064 MOD 11,10 + frequency rule). */
+export function verifyGermanSteuerId(v: string): boolean {
+  if (!/^[1-9][0-9]{10}$/.test(v)) return false;
+  // Official rule on first 10 digits: exactly one digit appears 2 or 3 times, all others 0 or 1; no 3 equal consecutive digits.
+  if (/(\d)\1\1/.test(v.slice(0, 10))) return false;
+  const counts = new Array<number>(10).fill(0);
+  for (let i = 0; i < 10; i++) {
+    const idx = Number(v[i]);
+    counts[idx] = (counts[idx] ?? 0) + 1;
+  }
+  const multi = counts.filter((c) => c > 1);
+  if (multi.length !== 1 || (multi[0] !== 2 && multi[0] !== 3)) return false;
+
+  let a = 10;
+  for (let i = 0; i < 10; i++) {
+    a = (a + Number(v[i])) % 10;
+    if (a === 0) a = 10;
+    a = (a * 2) % 11;
+  }
+  const check = 11 - a === 10 ? 0 : 11 - a;
+  return check === Number(v[10]);
 }
 
 /** Ecuador cédula (10 digits, mod 10). */
@@ -230,12 +280,20 @@ export function verifyFrenchNir(v: string): boolean {
   return 97 - modString(body, 97) === key;
 }
 
+/** Greece Tax ID / AFM (9 digits, binary weights mod 11). */
+export function verifyGreekAfm(v: string): boolean {
+  if (!isDigits(v, 9) || /^0+$/.test(v)) return false;
+  const d = toDigits(v);
+  const sum = weightedSum(d, [256, 128, 64, 32, 16, 8, 4, 2]);
+  return (sum % 11) % 10 === d[8];
+}
+
 /** Hong Kong Identity Card (1-2 letters + 6 digits + check digit 0-9/A). */
 export function verifyHongKongId(v: string): boolean {
   const m = /^([A-Z]{1,2})([0-9]{6})([0-9A])$/.exec(v);
   if (!m) return false;
   const [, letters = "", digits = "", check] = m;
-  const charVal = (c: string) => c.charCodeAt(0) - 55; // A=10 … Z=35
+  const charVal = (c: string) => c.charCodeAt(0) - 55;
   const vals = [
     ...(letters.length === 1 ? [36] : []),
     ...letters.split("").map(charVal),
@@ -258,6 +316,14 @@ export function verifyCroatiaOib(v: string): boolean {
   }
   const check = 11 - a === 10 ? 0 : 11 - a;
   return check === Number(v[10]);
+}
+
+/** Hungary personal Tax ID / Adóazonosító jel (10 digits starting with 8, mod 11). */
+export function verifyHungaryTaxId(v: string): boolean {
+  if (!/^8[0-9]{9}$/.test(v)) return false;
+  const d = toDigits(v);
+  const r = weightedSum(d, [1, 2, 3, 4, 5, 6, 7, 8, 9]) % 11;
+  return r < 10 && r === d[9];
 }
 
 /** Ireland PPS number (7 digits + check letter + optional second letter). */
@@ -326,6 +392,17 @@ export function verifyJapanMyNumber(v: string): boolean {
   return (r <= 1 ? 0 : 11 - r) === d[11];
 }
 
+/** Kazakhstan IIN — Individual Identification Number (12 digits, two-stage mod 11). */
+export function verifyKazakhstanIin(v: string): boolean {
+  if (!isDigits(v, 12)) return false;
+  const d = toDigits(v);
+  let r = weightedSum(d, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) % 11;
+  if (r === 10) {
+    r = weightedSum(d, [3, 4, 5, 6, 7, 8, 9, 10, 11, 1, 2]) % 11;
+  }
+  return r < 10 && r === d[11];
+}
+
 /** Mexico CURP (18 chars). */
 export function verifyMexicoCurp(v: string): boolean {
   if (!/^[A-Z][AEIOUX][A-Z]{2}[0-9]{6}[HMX][A-Z]{5}[0-9A-Z][0-9]$/.test(v)) return false;
@@ -357,6 +434,39 @@ export function verifyNorwayFnr(v: string): boolean {
   return k2 !== 10 && k2 === d[10];
 }
 
+/** New Zealand IRD Number (8 or 9 digits, two-stage mod 11). */
+export function verifyNewZealandIrd(v: string): boolean {
+  if (!/^[0-9]{8,9}$/.test(v)) return false;
+  const num = Number(v);
+  if (num < 10_000_000 || num > 150_000_000) return false;
+  const d = toDigits(v.padStart(9, "0"));
+  const calc = (w: number[]) => {
+    const rem = weightedSum(d, w) % 11;
+    return rem === 0 ? 0 : 11 - rem;
+  };
+  let check = calc([3, 2, 7, 6, 5, 4, 3, 2]);
+  if (check === 10) check = calc([7, 4, 3, 2, 5, 2, 7, 6]);
+  return check < 10 && check === d[8];
+}
+
+/** Poland Identity Card / Dowód osobisty (3 letters + 6 digits, 4th char is check digit). */
+export function verifyPolandDowod(v: string): boolean {
+  if (!/^[A-Z]{3}[0-9]{6}$/.test(v)) return false;
+  const vals = v
+    .split("")
+    .map((c, i) => (i < 3 ? c.charCodeAt(0) - 55 : Number(c)));
+  const sum = weightedSum(vals, [7, 3, 1, 0, 7, 3, 1, 7, 3]);
+  return sum % 10 === vals[3];
+}
+
+/** Poland NIP — Tax Identification Number (10 digits, weighted mod 11). */
+export function verifyPolandNip(v: string): boolean {
+  if (!isDigits(v, 10)) return false;
+  const d = toDigits(v);
+  const r = weightedSum(d, [6, 5, 7, 2, 3, 4, 5, 6, 7]) % 11;
+  return r < 10 && r === d[9];
+}
+
 /** Poland PESEL (11 digits). */
 export function verifyPolandPesel(v: string): boolean {
   if (!isDigits(v, 11)) return false;
@@ -381,14 +491,38 @@ export function verifyRomaniaCnp(v: string): boolean {
   return (r === 10 ? 1 : r) === d[12];
 }
 
-/** Singapore NRIC / FIN. S/T/F/G prefixes are fully verified; M-series FINs are format-checked only. */
+/** Russia personal INN (12 digits, dual mod 11). */
+export function verifyRussiaInn(v: string): boolean {
+  if (!isDigits(v, 12)) return false;
+  const d = toDigits(v);
+  const d11 = (weightedSum(d, [7, 2, 4, 10, 3, 5, 9, 4, 6, 8]) % 11) % 10;
+  const d12 = (weightedSum(d, [3, 7, 2, 4, 10, 3, 5, 9, 4, 6, 8]) % 11) % 10;
+  return d11 === d[10] && d12 === d[11];
+}
+
+/** Russia SNILS (11 digits, weighted mod 101). */
+export function verifyRussiaSnils(v: string): boolean {
+  if (!isDigits(v, 11) || /(\d)\1\1/.test(v.slice(0, 9))) return false;
+  const d = toDigits(v);
+  const sum = weightedSum(d, [9, 8, 7, 6, 5, 4, 3, 2, 1]);
+  let check: number;
+  if (sum < 100) check = sum;
+  else if (sum === 100 || sum === 101) check = 0;
+  else {
+    const r = sum % 101;
+    check = r === 100 ? 0 : r;
+  }
+  return check === Number(v.slice(9, 11));
+}
+
+/** Singapore NRIC / FIN. S/T/F/G prefixes are fully verified; M-series FINs use XWUTRQPNMLK with offset 3. */
 export function verifySingaporeNric(v: string): boolean {
   const m = /^([STFGM])([0-9]{7})([A-Z])$/.exec(v);
   if (!m) return false;
   const [, prefix = "", digits = "", check] = m;
-  if (prefix === "M") return true;
   let sum = weightedSum(toDigits(digits), [2, 7, 6, 5, 4, 3, 2]);
   if (prefix === "T" || prefix === "G") sum += 4;
+  else if (prefix === "M") sum += 3;
   const table = prefix === "S" || prefix === "T" ? "JZIHGFEDCBA" : "XWUTRQPNMLK";
   return table[sum % 11] === check;
 }
@@ -429,6 +563,15 @@ export function verifyTaiwanNationalId(v: string): boolean {
   return sum % 10 === 0;
 }
 
+/** Ukraine Taxpayer ID / RNOKPP (10 digits, weighted mod 11). */
+export function verifyUkraineRnokpp(v: string): boolean {
+  if (!isDigits(v, 10)) return false;
+  const d = toDigits(v);
+  const sum = weightedSum(d, [-1, 5, 7, 9, 4, 6, 10, 5, 7]);
+  const r = (((sum % 11) + 11) % 11) % 10;
+  return r === d[9];
+}
+
 /** Uruguay Cédula de Identidad (6-7 digits + check digit). */
 export function verifyUruguayCi(v: string): boolean {
   if (!/^[0-9]{7,8}$/.test(v)) return false;
@@ -448,34 +591,47 @@ const CHECKSUMS: Record<Exclude<ChecksumType, "none">, (v: string) => boolean> =
   mod11_cpf: verifyBrazilianCpf,
   icao_mrz: (v) => /^[A-Z0-9]{6,9}$/.test(v.replace(/[\s-]/g, "").toUpperCase()),
   ar_cuit: verifyArgentinaCuit,
+  au_medicare: verifyAustraliaMedicare,
+  au_tfn: verifyAustraliaTfn,
   be_national_number: verifyBelgiumNationalNumber,
   bg_egn: verifyBulgariaEgn,
+  br_cnh: verifyBrazilCnh,
   ch_ahv: verifySwissAhv,
   cl_rut: verifyChileRut,
   cn_resident_id: verifyChinaResidentId,
   cz_birth_number: verifyCzechBirthNumber,
+  de_steuer_id: verifyGermanSteuerId,
   ec_cedula: verifyEcuadorCedula,
   ee_personal_code: verifyEstonianPersonalCode,
   es_dni: verifySpainDni,
   fi_hetu: verifyFinnishHetu,
   fr_nir: verifyFrenchNir,
+  gr_afm: verifyGreekAfm,
   hk_hkid: verifyHongKongId,
   hr_oib: verifyCroatiaOib,
+  hu_tax_id: verifyHungaryTaxId,
   ie_pps: verifyIrelandPps,
   is_kennitala: verifyIcelandKennitala,
   it_codice_fiscale: verifyItalianCodiceFiscale,
   jmbg: verifyJmbg,
   jp_my_number: verifyJapanMyNumber,
+  kz_iin: verifyKazakhstanIin,
   mx_curp: verifyMexicoCurp,
   nl_bsn: verifyNetherlandsBsn,
   no_fnr: verifyNorwayFnr,
+  nz_ird: verifyNewZealandIrd,
+  pl_dowod: verifyPolandDowod,
+  pl_nip: verifyPolandNip,
   pl_pesel: verifyPolandPesel,
   pt_nif: verifyPortugalNif,
   ro_cnp: verifyRomaniaCnp,
+  ru_inn: verifyRussiaInn,
+  ru_snils: verifyRussiaSnils,
   sg_nric: verifySingaporeNric,
   th_national_id: verifyThaiNationalId,
   tr_tckn: verifyTurkeyTckn,
   tw_national_id: verifyTaiwanNationalId,
+  ua_rnokpp: verifyUkraineRnokpp,
   uy_ci: verifyUruguayCi,
 };
 

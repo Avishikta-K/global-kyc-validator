@@ -2,7 +2,7 @@ import {
   getAllCountries,
   getCountryByCode,
   validateKycDocument,
-} from "./kyc-bundle.mjs?v=2";
+} from "./kyc-bundle.mjs?v=4";
 
 const countries = getAllCountries();
 
@@ -55,7 +55,7 @@ document.querySelectorAll("[data-copy]").forEach((btn) => {
 
 /* ==================== Hero Live Preview Card ==================== */
 const HERO_DEMOS = [
-  { label: "🇮🇳 India UID", iso: "IN", doc: "in_national_uid", raw: "2341 2341 2346" },
+  { label: "🇮🇳 India Aadhaar", iso: "IN", doc: "in_aadhaar", raw: "2345 6789 0124" },
   { label: "🇧🇷 Brazil CPF", iso: "BR", doc: "br_cpf", raw: "529.982.247-25" },
   { label: "🇪🇸 Spain DNI", iso: "ES", doc: "es_national_id", raw: "12345678-Z" },
   { label: "🇺🇸 US SSN", iso: "US", doc: "us_ssn", raw: "123-45-6789" },
@@ -246,10 +246,18 @@ function renderExplorer() {
     if (!q) return true;
     return (
       c.name.toLowerCase().includes(q) ||
+      (c.officialName && c.officialName.toLowerCase().includes(q)) ||
       c.iso2.toLowerCase().includes(q) ||
       c.iso3.toLowerCase().includes(q) ||
+      (c.altCodes && c.altCodes.some((a) => a.toLowerCase().includes(q))) ||
       c.dialCode.toLowerCase().includes(q) ||
-      c.documents.some((d) => d.name.toLowerCase().includes(q) || d.id.toLowerCase().includes(q))
+      (c.dialCodes && c.dialCodes.some((dc) => dc.toLowerCase().includes(q))) ||
+      c.documents.some(
+        (d) =>
+          d.name.toLowerCase().includes(q) ||
+          d.id.toLowerCase().includes(q) ||
+          (d.aliases && d.aliases.some((al) => al.toLowerCase().includes(q)))
+      )
     );
   });
 
@@ -268,7 +276,7 @@ function renderExplorer() {
             <span style="font-size:1.25rem;">${c.flag}</span>
             <span>${escapeHtml(c.name)}</span>
           </div>
-          <div class="country-sub">${c.iso2} &middot; ${c.iso3} &middot; ${c.dialCode || "—"} &middot; ${c.region}</div>
+          <div class="country-sub">${c.iso2} &middot; ${c.iso3}${c.altCodes?.length ? ` (${c.altCodes.join("/")})` : ""} &middot; ${(c.dialCodes || [c.dialCode]).join(", ")} &middot; ${c.region}</div>
         </div>
         <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
           ${csCount ? `<span class="tag tag-green">${csCount} checksum</span>` : ""}

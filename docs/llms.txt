@@ -57,3 +57,4 @@ const dni = validateKycDocument("ES", "es_national_id", "12345678-Z");
 const indiaDocs = getKycDocumentsForCountry("IN");
 // => Passport, PAN Card (in_pan), National Identity Card UID (in_national_uid), Voter ID (in_voter), Driving License (in_dl)
 ```
+

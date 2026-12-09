@@ -1,7 +1,7 @@
 {
   "name": "global-kyc-validator",
-  "version": "1.1.0",
-  "description": "Zero-dependency offline KYC document validator for all 250 ISO 3166-1 countries with 1,057 document rules, regex patterns, and 33 official checksum algorithms.",
+  "version": "1.2.0",
+  "description": "Zero-dependency offline KYC document validator for all 250 ISO 3166-1 countries with 1,060 document rules, multi-country codes, regex patterns, and 46 official checksum algorithms.",
   "author": {
     "name": "Avishikta-K",
     "url": "https://github.com/Avishikta-K"

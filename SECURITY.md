@@ -27,3 +27,4 @@ Please include:
 - Suggested fix, if available.
 
 We aim to acknowledge reports within 48 hours and release a patch promptly once confirmed.
+

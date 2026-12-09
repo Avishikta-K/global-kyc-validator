@@ -27,3 +27,4 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://avishikta-k.github.io/global-kyc-validator/sitemap.xml
+

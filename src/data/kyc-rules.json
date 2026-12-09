@@ -4,9 +4,14 @@
     "iso2": "AF",
     "iso3": "AFG",
     "name": "Afghanistan",
+    "officialName": "Islamic Republic of Afghanistan",
     "dialCode": "+93",
+    "dialCodes": [
+      "+93"
+    ],
     "flag": "🇦🇫",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -17,7 +22,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "af_national_id",
@@ -65,9 +72,15 @@
     "iso2": "AX",
     "iso3": "ALA",
     "name": "Åland Islands",
+    "officialName": "Åland Islands",
     "dialCode": "+358",
+    "dialCodes": [
+      "+358",
+      "+35818"
+    ],
     "flag": "🇦🇽",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -78,7 +91,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fi_national_id",
@@ -126,9 +141,14 @@
     "iso2": "AL",
     "iso3": "ALB",
     "name": "Albania",
+    "officialName": "Republic of Albania",
     "dialCode": "+355",
+    "dialCodes": [
+      "+355"
+    ],
     "flag": "🇦🇱",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -139,7 +159,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "al_national_id",
@@ -187,9 +209,14 @@
     "iso2": "DZ",
     "iso3": "DZA",
     "name": "Algeria",
+    "officialName": "People's Democratic Republic of Algeria",
     "dialCode": "+213",
+    "dialCodes": [
+      "+213"
+    ],
     "flag": "🇩🇿",
     "region": "Africa",
+    "subregion": "Northern Africa",
     "documents": [
       {
         "id": "passport",
@@ -200,7 +227,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "dz_national_id",
@@ -261,9 +290,14 @@
     "iso2": "AS",
     "iso3": "ASM",
     "name": "American Samoa",
+    "officialName": "American Samoa",
     "dialCode": "+1684",
+    "dialCodes": [
+      "+1684"
+    ],
     "flag": "🇦🇸",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -274,7 +308,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "as_drivers_license",
@@ -361,9 +397,14 @@
     "iso2": "AD",
     "iso3": "AND",
     "name": "Andorra",
+    "officialName": "Principality of Andorra",
     "dialCode": "+376",
+    "dialCodes": [
+      "+376"
+    ],
     "flag": "🇦🇩",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -374,7 +415,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ad_national_id",
@@ -422,9 +465,14 @@
     "iso2": "AO",
     "iso3": "AGO",
     "name": "Angola",
+    "officialName": "Republic of Angola",
     "dialCode": "+244",
+    "dialCodes": [
+      "+244"
+    ],
     "flag": "🇦🇴",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -435,7 +483,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ao_national_id",
@@ -496,9 +546,14 @@
     "iso2": "AI",
     "iso3": "AIA",
     "name": "Anguilla",
+    "officialName": "Anguilla",
     "dialCode": "+1264",
+    "dialCodes": [
+      "+1264"
+    ],
     "flag": "🇦🇮",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -509,7 +564,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ai_dl",
@@ -544,7 +601,11 @@
     "iso2": "AQ",
     "iso3": "ATA",
     "name": "Antarctica",
+    "officialName": "Antarctica",
     "dialCode": "+672",
+    "dialCodes": [
+      "+672"
+    ],
     "flag": "🇦🇶",
     "region": "Antarctic",
     "documents": [
@@ -557,7 +618,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       }
     ]
   },
@@ -566,9 +629,14 @@
     "iso2": "AG",
     "iso3": "ATG",
     "name": "Antigua and Barbuda",
+    "officialName": "Antigua and Barbuda",
     "dialCode": "+1268",
+    "dialCodes": [
+      "+1268"
+    ],
     "flag": "🇦🇬",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -579,7 +647,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ag_national_id",
@@ -627,9 +697,14 @@
     "iso2": "AR",
     "iso3": "ARG",
     "name": "Argentina",
+    "officialName": "Argentine Republic",
     "dialCode": "+54",
+    "dialCodes": [
+      "+54"
+    ],
     "flag": "🇦🇷",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -640,7 +715,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ar_national_id",
@@ -688,9 +765,14 @@
     "iso2": "AM",
     "iso3": "ARM",
     "name": "Armenia",
+    "officialName": "Republic of Armenia",
     "dialCode": "+374",
+    "dialCodes": [
+      "+374"
+    ],
     "flag": "🇦🇲",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -701,7 +783,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "am_national_id",
@@ -762,9 +846,14 @@
     "iso2": "AW",
     "iso3": "ABW",
     "name": "Aruba",
+    "officialName": "Aruba",
     "dialCode": "+297",
+    "dialCodes": [
+      "+297"
+    ],
     "flag": "🇦🇼",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -775,7 +864,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "aw_national_id",
@@ -823,9 +914,14 @@
     "iso2": "AU",
     "iso3": "AUS",
     "name": "Australia",
+    "officialName": "Commonwealth of Australia",
     "dialCode": "+61",
+    "dialCodes": [
+      "+61"
+    ],
     "flag": "🇦🇺",
     "region": "Oceania",
+    "subregion": "Australia and New Zealand",
     "documents": [
       {
         "id": "passport",
@@ -836,7 +932,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "au_drivers_license",
@@ -855,13 +953,13 @@
         "id": "au_medicare",
         "name": "Medicare Card",
         "category": "national_id",
-        "pattern": "^[2-6][0-9]{9,10}$",
-        "placeholder": "2123 45678 1",
+        "pattern": "^[2-6][0-9]{9}([1-9])?$",
+        "placeholder": "2123 45670 1",
         "minLength": 10,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "au_medicare",
         "requiresFrontAndBack": false,
-        "example": "2123456781",
+        "example": "2123456701",
         "issuer": "Services Australia"
       },
       {
@@ -869,12 +967,12 @@
         "name": "Tax File Number (TFN)",
         "category": "tax_id",
         "pattern": "^[0-9]{8,9}$",
-        "placeholder": "123 456 789",
+        "placeholder": "123 456 782",
         "minLength": 8,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "au_tfn",
         "requiresFrontAndBack": false,
-        "example": "123456789",
+        "example": "123456782",
         "issuer": "Australian Taxation Office (ATO)"
       },
       {
@@ -897,9 +995,14 @@
     "iso2": "AT",
     "iso3": "AUT",
     "name": "Austria",
+    "officialName": "Republic of Austria",
     "dialCode": "+43",
+    "dialCodes": [
+      "+43"
+    ],
     "flag": "🇦🇹",
     "region": "Europe",
+    "subregion": "Central Europe",
     "documents": [
       {
         "id": "passport",
@@ -910,7 +1013,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "at_national_id",
@@ -971,9 +1076,14 @@
     "iso2": "AZ",
     "iso3": "AZE",
     "name": "Azerbaijan",
+    "officialName": "Republic of Azerbaijan",
     "dialCode": "+994",
+    "dialCodes": [
+      "+994"
+    ],
     "flag": "🇦🇿",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -984,7 +1094,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "az_national_id",
@@ -1045,9 +1157,14 @@
     "iso2": "BS",
     "iso3": "BHS",
     "name": "Bahamas",
+    "officialName": "Commonwealth of the Bahamas",
     "dialCode": "+1242",
+    "dialCodes": [
+      "+1242"
+    ],
     "flag": "🇧🇸",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -1058,7 +1175,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bs_national_id",
@@ -1093,9 +1212,14 @@
     "iso2": "BH",
     "iso3": "BHR",
     "name": "Bahrain",
+    "officialName": "Kingdom of Bahrain",
     "dialCode": "+973",
+    "dialCodes": [
+      "+973"
+    ],
     "flag": "🇧🇭",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -1106,7 +1230,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bh_national_id",
@@ -1141,9 +1267,14 @@
     "iso2": "BD",
     "iso3": "BGD",
     "name": "Bangladesh",
+    "officialName": "People's Republic of Bangladesh",
     "dialCode": "+880",
+    "dialCodes": [
+      "+880"
+    ],
     "flag": "🇧🇩",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -1154,7 +1285,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bd_nid",
@@ -1202,9 +1335,14 @@
     "iso2": "BB",
     "iso3": "BRB",
     "name": "Barbados",
+    "officialName": "Barbados",
     "dialCode": "+1246",
+    "dialCodes": [
+      "+1246"
+    ],
     "flag": "🇧🇧",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -1215,7 +1353,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bb_national_id",
@@ -1263,9 +1403,14 @@
     "iso2": "BY",
     "iso3": "BLR",
     "name": "Belarus",
+    "officialName": "Republic of Belarus",
     "dialCode": "+375",
+    "dialCodes": [
+      "+375"
+    ],
     "flag": "🇧🇾",
     "region": "Europe",
+    "subregion": "Eastern Europe",
     "documents": [
       {
         "id": "passport",
@@ -1276,7 +1421,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "by_national_id",
@@ -1324,9 +1471,14 @@
     "iso2": "BE",
     "iso3": "BEL",
     "name": "Belgium",
+    "officialName": "Kingdom of Belgium",
     "dialCode": "+32",
+    "dialCodes": [
+      "+32"
+    ],
     "flag": "🇧🇪",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -1337,7 +1489,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "be_national_id",
@@ -1385,9 +1539,14 @@
     "iso2": "BZ",
     "iso3": "BLZ",
     "name": "Belize",
+    "officialName": "Belize",
     "dialCode": "+501",
+    "dialCodes": [
+      "+501"
+    ],
     "flag": "🇧🇿",
     "region": "Americas",
+    "subregion": "Central America",
     "documents": [
       {
         "id": "passport",
@@ -1398,7 +1557,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bz_national_id",
@@ -1446,9 +1607,14 @@
     "iso2": "BJ",
     "iso3": "BEN",
     "name": "Benin",
+    "officialName": "Republic of Benin",
     "dialCode": "+229",
+    "dialCodes": [
+      "+229"
+    ],
     "flag": "🇧🇯",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -1459,7 +1625,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bj_national_id",
@@ -1507,9 +1675,14 @@
     "iso2": "BM",
     "iso3": "BMU",
     "name": "Bermuda",
+    "officialName": "Bermuda",
     "dialCode": "+1441",
+    "dialCodes": [
+      "+1441"
+    ],
     "flag": "🇧🇲",
     "region": "Americas",
+    "subregion": "North America",
     "documents": [
       {
         "id": "passport",
@@ -1520,7 +1693,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bm_dl",
@@ -1555,9 +1730,14 @@
     "iso2": "BT",
     "iso3": "BTN",
     "name": "Bhutan",
+    "officialName": "Kingdom of Bhutan",
     "dialCode": "+975",
+    "dialCodes": [
+      "+975"
+    ],
     "flag": "🇧🇹",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -1568,7 +1748,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bt_national_id",
@@ -1616,9 +1798,14 @@
     "iso2": "BO",
     "iso3": "BOL",
     "name": "Bolivia",
+    "officialName": "Plurinational State of Bolivia",
     "dialCode": "+591",
+    "dialCodes": [
+      "+591"
+    ],
     "flag": "🇧🇴",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -1629,7 +1816,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bo_national_id",
@@ -1677,9 +1866,14 @@
     "iso2": "BA",
     "iso3": "BIH",
     "name": "Bosnia and Herzegovina",
+    "officialName": "Bosnia and Herzegovina",
     "dialCode": "+387",
+    "dialCodes": [
+      "+387"
+    ],
     "flag": "🇧🇦",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -1690,7 +1884,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ba_national_id",
@@ -1738,9 +1934,14 @@
     "iso2": "BW",
     "iso3": "BWA",
     "name": "Botswana",
+    "officialName": "Republic of Botswana",
     "dialCode": "+267",
+    "dialCodes": [
+      "+267"
+    ],
     "flag": "🇧🇼",
     "region": "Africa",
+    "subregion": "Southern Africa",
     "documents": [
       {
         "id": "passport",
@@ -1751,7 +1952,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bw_national_id",
@@ -1812,7 +2015,11 @@
     "iso2": "BV",
     "iso3": "BVT",
     "name": "Bouvet Island",
+    "officialName": "Bouvet Island",
     "dialCode": "+47",
+    "dialCodes": [
+      "+47"
+    ],
     "flag": "🇧🇻",
     "region": "Antarctic",
     "documents": [
@@ -1825,7 +2032,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "no_national_id",
@@ -1873,9 +2082,14 @@
     "iso2": "BR",
     "iso3": "BRA",
     "name": "Brazil",
+    "officialName": "Federative Republic of Brazil",
     "dialCode": "+55",
+    "dialCodes": [
+      "+55"
+    ],
     "flag": "🇧🇷",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -1886,7 +2100,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "br_cpf",
@@ -1919,12 +2135,12 @@
         "name": "Carteira Nacional de Habilitação (CNH)",
         "category": "drivers_license",
         "pattern": "^[0-9]{11}$",
-        "placeholder": "12345678901",
+        "placeholder": "12345678900",
         "minLength": 11,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "br_cnh",
         "requiresFrontAndBack": true,
-        "example": "12345678901",
+        "example": "12345678900",
         "issuer": "Secretaria Nacional de Trânsito (SENATRAN)"
       },
       {
@@ -1946,10 +2162,18 @@
     "id": 86,
     "iso2": "IO",
     "iso3": "IOT",
+    "altCodes": [
+      "DG"
+    ],
     "name": "British Indian Ocean Territory",
+    "officialName": "British Indian Ocean Territory",
     "dialCode": "+246",
+    "dialCodes": [
+      "+246"
+    ],
     "flag": "🇮🇴",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -1960,7 +2184,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "io_drivers_license",
@@ -1995,9 +2221,14 @@
     "iso2": "VG",
     "iso3": "VGB",
     "name": "British Virgin Islands",
+    "officialName": "Virgin Islands",
     "dialCode": "+1284",
+    "dialCodes": [
+      "+1284"
+    ],
     "flag": "🇻🇬",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -2008,7 +2239,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "vg_national_id",
@@ -2056,9 +2289,14 @@
     "iso2": "BN",
     "iso3": "BRN",
     "name": "Brunei",
+    "officialName": "Nation of Brunei, Abode of Peace",
     "dialCode": "+673",
+    "dialCodes": [
+      "+673"
+    ],
     "flag": "🇧🇳",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -2069,7 +2307,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bn_national_id",
@@ -2104,9 +2344,14 @@
     "iso2": "BG",
     "iso3": "BGR",
     "name": "Bulgaria",
+    "officialName": "Republic of Bulgaria",
     "dialCode": "+359",
+    "dialCodes": [
+      "+359"
+    ],
     "flag": "🇧🇬",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -2117,7 +2362,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bg_national_id",
@@ -2178,9 +2425,14 @@
     "iso2": "BF",
     "iso3": "BFA",
     "name": "Burkina Faso",
+    "officialName": "Burkina Faso",
     "dialCode": "+226",
+    "dialCodes": [
+      "+226"
+    ],
     "flag": "🇧🇫",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -2191,7 +2443,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bf_national_id",
@@ -2239,9 +2493,14 @@
     "iso2": "BI",
     "iso3": "BDI",
     "name": "Burundi",
+    "officialName": "Republic of Burundi",
     "dialCode": "+257",
+    "dialCodes": [
+      "+257"
+    ],
     "flag": "🇧🇮",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -2252,7 +2511,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bi_national_id",
@@ -2300,9 +2561,14 @@
     "iso2": "KH",
     "iso3": "KHM",
     "name": "Cambodia",
+    "officialName": "Kingdom of Cambodia",
     "dialCode": "+855",
+    "dialCodes": [
+      "+855"
+    ],
     "flag": "🇰🇭",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -2313,7 +2579,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "kh_national_id",
@@ -2361,9 +2629,14 @@
     "iso2": "CM",
     "iso3": "CMR",
     "name": "Cameroon",
+    "officialName": "Republic of Cameroon",
     "dialCode": "+237",
+    "dialCodes": [
+      "+237"
+    ],
     "flag": "🇨🇲",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -2374,7 +2647,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cm_national_id",
@@ -2435,9 +2710,14 @@
     "iso2": "CA",
     "iso3": "CAN",
     "name": "Canada",
+    "officialName": "Canada",
     "dialCode": "+1",
+    "dialCodes": [
+      "+1"
+    ],
     "flag": "🇨🇦",
     "region": "Americas",
+    "subregion": "North America",
     "documents": [
       {
         "id": "passport",
@@ -2448,7 +2728,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ca_sin",
@@ -2496,9 +2778,14 @@
     "iso2": "CV",
     "iso3": "CPV",
     "name": "Cape Verde",
+    "officialName": "Republic of Cabo Verde",
     "dialCode": "+238",
+    "dialCodes": [
+      "+238"
+    ],
     "flag": "🇨🇻",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -2509,7 +2796,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cv_national_id",
@@ -2557,9 +2846,17 @@
     "iso2": "BQ",
     "iso3": "BES",
     "name": "Caribbean Netherlands",
+    "officialName": "Bonaire, Sint Eustatius and Saba",
     "dialCode": "+599",
+    "dialCodes": [
+      "+599",
+      "+5997",
+      "+5993",
+      "+5994"
+    ],
     "flag": "🇧🇶",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -2570,7 +2867,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "bq_national_id",
@@ -2657,9 +2956,14 @@
     "iso2": "KY",
     "iso3": "CYM",
     "name": "Cayman Islands",
+    "officialName": "Cayman Islands",
     "dialCode": "+1345",
+    "dialCodes": [
+      "+1345"
+    ],
     "flag": "🇰🇾",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -2670,7 +2974,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ky_dl",
@@ -2705,9 +3011,14 @@
     "iso2": "CF",
     "iso3": "CAF",
     "name": "Central African Republic",
+    "officialName": "Central African Republic",
     "dialCode": "+236",
+    "dialCodes": [
+      "+236"
+    ],
     "flag": "🇨🇫",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -2718,7 +3029,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cf_national_id",
@@ -2766,9 +3079,14 @@
     "iso2": "TD",
     "iso3": "TCD",
     "name": "Chad",
+    "officialName": "Republic of Chad",
     "dialCode": "+235",
+    "dialCodes": [
+      "+235"
+    ],
     "flag": "🇹🇩",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -2779,7 +3097,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "td_national_id",
@@ -2827,9 +3147,14 @@
     "iso2": "CL",
     "iso3": "CHL",
     "name": "Chile",
+    "officialName": "Republic of Chile",
     "dialCode": "+56",
+    "dialCodes": [
+      "+56"
+    ],
     "flag": "🇨🇱",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -2840,7 +3165,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cl_national_id",
@@ -2875,9 +3202,14 @@
     "iso2": "CN",
     "iso3": "CHN",
     "name": "China",
+    "officialName": "People's Republic of China",
     "dialCode": "+86",
+    "dialCodes": [
+      "+86"
+    ],
     "flag": "🇨🇳",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -2888,7 +3220,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cn_national_id",
@@ -2936,9 +3270,15 @@
     "iso2": "CX",
     "iso3": "CXR",
     "name": "Christmas Island",
+    "officialName": "Territory of Christmas Island",
     "dialCode": "+61",
+    "dialCodes": [
+      "+61",
+      "+6189164"
+    ],
     "flag": "🇨🇽",
     "region": "Oceania",
+    "subregion": "Australia and New Zealand",
     "documents": [
       {
         "id": "passport",
@@ -2949,7 +3289,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "au_drivers_license",
@@ -2968,13 +3310,13 @@
         "id": "au_medicare",
         "name": "Medicare Card",
         "category": "national_id",
-        "pattern": "^[2-6][0-9]{9,10}$",
-        "placeholder": "2123 45678 1",
+        "pattern": "^[2-6][0-9]{9}([1-9])?$",
+        "placeholder": "2123 45670 1",
         "minLength": 10,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "au_medicare",
         "requiresFrontAndBack": false,
-        "example": "2123456781",
+        "example": "2123456701",
         "issuer": "Services Australia"
       },
       {
@@ -2982,12 +3324,12 @@
         "name": "Tax File Number (TFN)",
         "category": "tax_id",
         "pattern": "^[0-9]{8,9}$",
-        "placeholder": "123 456 789",
+        "placeholder": "123 456 782",
         "minLength": 8,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "au_tfn",
         "requiresFrontAndBack": false,
-        "example": "123456789",
+        "example": "123456782",
         "issuer": "Australian Taxation Office (ATO)"
       },
       {
@@ -3010,9 +3352,15 @@
     "iso2": "CC",
     "iso3": "CCK",
     "name": "Cocos (Keeling) Islands",
+    "officialName": "Territory of the Cocos (Keeling) Islands",
     "dialCode": "+61",
+    "dialCodes": [
+      "+61",
+      "+6189162"
+    ],
     "flag": "🇨🇨",
     "region": "Oceania",
+    "subregion": "Australia and New Zealand",
     "documents": [
       {
         "id": "passport",
@@ -3023,7 +3371,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "au_drivers_license",
@@ -3042,13 +3392,13 @@
         "id": "au_medicare",
         "name": "Medicare Card",
         "category": "national_id",
-        "pattern": "^[2-6][0-9]{9,10}$",
-        "placeholder": "2123 45678 1",
+        "pattern": "^[2-6][0-9]{9}([1-9])?$",
+        "placeholder": "2123 45670 1",
         "minLength": 10,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "au_medicare",
         "requiresFrontAndBack": false,
-        "example": "2123456781",
+        "example": "2123456701",
         "issuer": "Services Australia"
       },
       {
@@ -3056,12 +3406,12 @@
         "name": "Tax File Number (TFN)",
         "category": "tax_id",
         "pattern": "^[0-9]{8,9}$",
-        "placeholder": "123 456 789",
+        "placeholder": "123 456 782",
         "minLength": 8,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "au_tfn",
         "requiresFrontAndBack": false,
-        "example": "123456789",
+        "example": "123456782",
         "issuer": "Australian Taxation Office (ATO)"
       },
       {
@@ -3084,9 +3434,14 @@
     "iso2": "CO",
     "iso3": "COL",
     "name": "Colombia",
+    "officialName": "Republic of Colombia",
     "dialCode": "+57",
+    "dialCodes": [
+      "+57"
+    ],
     "flag": "🇨🇴",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -3097,7 +3452,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "co_national_id",
@@ -3158,9 +3515,14 @@
     "iso2": "KM",
     "iso3": "COM",
     "name": "Comoros",
+    "officialName": "Union of the Comoros",
     "dialCode": "+269",
+    "dialCodes": [
+      "+269"
+    ],
     "flag": "🇰🇲",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -3171,7 +3533,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "km_national_id",
@@ -3219,9 +3583,14 @@
     "iso2": "CK",
     "iso3": "COK",
     "name": "Cook Islands",
+    "officialName": "Cook Islands",
     "dialCode": "+682",
+    "dialCodes": [
+      "+682"
+    ],
     "flag": "🇨🇰",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -3232,7 +3601,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ck_drivers_license",
@@ -3267,9 +3638,14 @@
     "iso2": "CR",
     "iso3": "CRI",
     "name": "Costa Rica",
+    "officialName": "Republic of Costa Rica",
     "dialCode": "+506",
+    "dialCodes": [
+      "+506"
+    ],
     "flag": "🇨🇷",
     "region": "Americas",
+    "subregion": "Central America",
     "documents": [
       {
         "id": "passport",
@@ -3280,7 +3656,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cr_national_id",
@@ -3328,9 +3706,14 @@
     "iso2": "HR",
     "iso3": "HRV",
     "name": "Croatia",
+    "officialName": "Republic of Croatia",
     "dialCode": "+385",
+    "dialCodes": [
+      "+385"
+    ],
     "flag": "🇭🇷",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -3341,7 +3724,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "hr_national_id",
@@ -3389,9 +3774,14 @@
     "iso2": "CU",
     "iso3": "CUB",
     "name": "Cuba",
+    "officialName": "Republic of Cuba",
     "dialCode": "+53",
+    "dialCodes": [
+      "+53"
+    ],
     "flag": "🇨🇺",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -3402,7 +3792,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cu_national_id",
@@ -3437,9 +3829,15 @@
     "iso2": "CW",
     "iso3": "CUW",
     "name": "Curaçao",
+    "officialName": "Country of Curaçao",
     "dialCode": "+599",
+    "dialCodes": [
+      "+599",
+      "+5999"
+    ],
     "flag": "🇨🇼",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -3450,7 +3848,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cw_national_id",
@@ -3498,9 +3898,14 @@
     "iso2": "CY",
     "iso3": "CYP",
     "name": "Cyprus",
+    "officialName": "Republic of Cyprus",
     "dialCode": "+357",
+    "dialCodes": [
+      "+357"
+    ],
     "flag": "🇨🇾",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -3511,7 +3916,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cy_national_id",
@@ -3572,9 +3979,14 @@
     "iso2": "CZ",
     "iso3": "CZE",
     "name": "Czechia",
+    "officialName": "Czech Republic",
     "dialCode": "+420",
+    "dialCodes": [
+      "+420"
+    ],
     "flag": "🇨🇿",
     "region": "Europe",
+    "subregion": "Central Europe",
     "documents": [
       {
         "id": "passport",
@@ -3585,7 +3997,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cz_national_id",
@@ -3633,9 +4047,14 @@
     "iso2": "DK",
     "iso3": "DNK",
     "name": "Denmark",
+    "officialName": "Kingdom of Denmark",
     "dialCode": "+45",
+    "dialCodes": [
+      "+45"
+    ],
     "flag": "🇩🇰",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -3646,7 +4065,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "dk_national_id",
@@ -3681,9 +4102,14 @@
     "iso2": "DJ",
     "iso3": "DJI",
     "name": "Djibouti",
+    "officialName": "Republic of Djibouti",
     "dialCode": "+253",
+    "dialCodes": [
+      "+253"
+    ],
     "flag": "🇩🇯",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -3694,7 +4120,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "dj_national_id",
@@ -3742,9 +4170,14 @@
     "iso2": "DM",
     "iso3": "DMA",
     "name": "Dominica",
+    "officialName": "Commonwealth of Dominica",
     "dialCode": "+1767",
+    "dialCodes": [
+      "+1767"
+    ],
     "flag": "🇩🇲",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -3755,7 +4188,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "dm_national_id",
@@ -3803,9 +4238,16 @@
     "iso2": "DO",
     "iso3": "DOM",
     "name": "Dominican Republic",
-    "dialCode": "+1",
+    "officialName": "Dominican Republic",
+    "dialCode": "+1809",
+    "dialCodes": [
+      "+1809",
+      "+1829",
+      "+1849"
+    ],
     "flag": "🇩🇴",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -3816,7 +4258,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "do_national_id",
@@ -3850,10 +4294,19 @@
     "id": 180,
     "iso2": "CD",
     "iso3": "COD",
+    "altCodes": [
+      "ZR",
+      "ZAR"
+    ],
     "name": "DR Congo",
+    "officialName": "Democratic Republic of the Congo",
     "dialCode": "+243",
+    "dialCodes": [
+      "+243"
+    ],
     "flag": "🇨🇩",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -3864,7 +4317,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cd_national_id",
@@ -3912,9 +4367,14 @@
     "iso2": "EC",
     "iso3": "ECU",
     "name": "Ecuador",
+    "officialName": "Republic of Ecuador",
     "dialCode": "+593",
+    "dialCodes": [
+      "+593"
+    ],
     "flag": "🇪🇨",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -3925,7 +4385,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ec_national_id",
@@ -3973,9 +4435,14 @@
     "iso2": "EG",
     "iso3": "EGY",
     "name": "Egypt",
+    "officialName": "Arab Republic of Egypt",
     "dialCode": "+20",
+    "dialCodes": [
+      "+20"
+    ],
     "flag": "🇪🇬",
     "region": "Africa",
+    "subregion": "Northern Africa",
     "documents": [
       {
         "id": "passport",
@@ -3986,7 +4453,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "eg_national_id",
@@ -4047,9 +4516,14 @@
     "iso2": "SV",
     "iso3": "SLV",
     "name": "El Salvador",
+    "officialName": "Republic of El Salvador",
     "dialCode": "+503",
+    "dialCodes": [
+      "+503"
+    ],
     "flag": "🇸🇻",
     "region": "Americas",
+    "subregion": "Central America",
     "documents": [
       {
         "id": "passport",
@@ -4060,7 +4534,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sv_national_id",
@@ -4108,9 +4584,14 @@
     "iso2": "GQ",
     "iso3": "GNQ",
     "name": "Equatorial Guinea",
+    "officialName": "Republic of Equatorial Guinea",
     "dialCode": "+240",
+    "dialCodes": [
+      "+240"
+    ],
     "flag": "🇬🇶",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -4121,7 +4602,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gq_national_id",
@@ -4169,9 +4652,14 @@
     "iso2": "ER",
     "iso3": "ERI",
     "name": "Eritrea",
+    "officialName": "State of Eritrea",
     "dialCode": "+291",
+    "dialCodes": [
+      "+291"
+    ],
     "flag": "🇪🇷",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -4182,7 +4670,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "er_national_id",
@@ -4230,9 +4720,14 @@
     "iso2": "EE",
     "iso3": "EST",
     "name": "Estonia",
+    "officialName": "Republic of Estonia",
     "dialCode": "+372",
+    "dialCodes": [
+      "+372"
+    ],
     "flag": "🇪🇪",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -4243,7 +4738,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ee_national_id",
@@ -4291,9 +4788,14 @@
     "iso2": "SZ",
     "iso3": "SWZ",
     "name": "Eswatini",
+    "officialName": "Kingdom of Eswatini",
     "dialCode": "+268",
+    "dialCodes": [
+      "+268"
+    ],
     "flag": "🇸🇿",
     "region": "Africa",
+    "subregion": "Southern Africa",
     "documents": [
       {
         "id": "passport",
@@ -4304,7 +4806,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sz_national_id",
@@ -4352,9 +4856,14 @@
     "iso2": "ET",
     "iso3": "ETH",
     "name": "Ethiopia",
+    "officialName": "Federal Democratic Republic of Ethiopia",
     "dialCode": "+251",
+    "dialCodes": [
+      "+251"
+    ],
     "flag": "🇪🇹",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -4365,7 +4874,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "et_national_id",
@@ -4426,9 +4937,14 @@
     "iso2": "FK",
     "iso3": "FLK",
     "name": "Falkland Islands",
+    "officialName": "Falkland Islands",
     "dialCode": "+500",
+    "dialCodes": [
+      "+500"
+    ],
     "flag": "🇫🇰",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -4439,7 +4955,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fk_dl",
@@ -4474,9 +4992,14 @@
     "iso2": "FO",
     "iso3": "FRO",
     "name": "Faroe Islands",
+    "officialName": "Faroe Islands",
     "dialCode": "+298",
+    "dialCodes": [
+      "+298"
+    ],
     "flag": "🇫🇴",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -4487,7 +5010,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fo_national_id",
@@ -4535,9 +5060,14 @@
     "iso2": "FJ",
     "iso3": "FJI",
     "name": "Fiji",
+    "officialName": "Republic of Fiji",
     "dialCode": "+679",
+    "dialCodes": [
+      "+679"
+    ],
     "flag": "🇫🇯",
     "region": "Oceania",
+    "subregion": "Melanesia",
     "documents": [
       {
         "id": "passport",
@@ -4548,7 +5078,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fj_national_id",
@@ -4608,10 +5140,18 @@
     "id": 246,
     "iso2": "FI",
     "iso3": "FIN",
+    "altCodes": [
+      "SF"
+    ],
     "name": "Finland",
+    "officialName": "Republic of Finland",
     "dialCode": "+358",
+    "dialCodes": [
+      "+358"
+    ],
     "flag": "🇫🇮",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -4622,7 +5162,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fi_national_id",
@@ -4669,10 +5211,18 @@
     "id": 250,
     "iso2": "FR",
     "iso3": "FRA",
+    "altCodes": [
+      "FX"
+    ],
     "name": "France",
+    "officialName": "French Republic",
     "dialCode": "+33",
+    "dialCodes": [
+      "+33"
+    ],
     "flag": "🇫🇷",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -4683,7 +5233,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -4757,9 +5309,14 @@
     "iso2": "GF",
     "iso3": "GUF",
     "name": "French Guiana",
+    "officialName": "Guiana",
     "dialCode": "+594",
+    "dialCodes": [
+      "+594"
+    ],
     "flag": "🇬🇫",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -4770,7 +5327,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -4844,9 +5403,14 @@
     "iso2": "PF",
     "iso3": "PYF",
     "name": "French Polynesia",
+    "officialName": "French Polynesia",
     "dialCode": "+689",
+    "dialCodes": [
+      "+689"
+    ],
     "flag": "🇵🇫",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -4857,7 +5421,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -4931,7 +5497,11 @@
     "iso2": "TF",
     "iso3": "ATF",
     "name": "French Southern and Antarctic Lands",
+    "officialName": "Territory of the French Southern and Antarctic Lands",
     "dialCode": "+262",
+    "dialCodes": [
+      "+262"
+    ],
     "flag": "🇹🇫",
     "region": "Antarctic",
     "documents": [
@@ -4944,7 +5514,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -5018,9 +5590,14 @@
     "iso2": "GA",
     "iso3": "GAB",
     "name": "Gabon",
+    "officialName": "Gabonese Republic",
     "dialCode": "+241",
+    "dialCodes": [
+      "+241"
+    ],
     "flag": "🇬🇦",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -5031,7 +5608,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ga_national_id",
@@ -5092,9 +5671,14 @@
     "iso2": "GM",
     "iso3": "GMB",
     "name": "Gambia",
+    "officialName": "Republic of the Gambia",
     "dialCode": "+220",
+    "dialCodes": [
+      "+220"
+    ],
     "flag": "🇬🇲",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -5105,7 +5689,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gm_national_id",
@@ -5153,9 +5739,14 @@
     "iso2": "GE",
     "iso3": "GEO",
     "name": "Georgia",
+    "officialName": "Georgia",
     "dialCode": "+995",
+    "dialCodes": [
+      "+995"
+    ],
     "flag": "🇬🇪",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -5166,7 +5757,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ge_national_id",
@@ -5227,9 +5820,14 @@
     "iso2": "DE",
     "iso3": "DEU",
     "name": "Germany",
+    "officialName": "Federal Republic of Germany",
     "dialCode": "+49",
+    "dialCodes": [
+      "+49"
+    ],
     "flag": "🇩🇪",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -5240,7 +5838,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "de_national_id",
@@ -5260,12 +5860,12 @@
         "name": "Tax Identification Number (Steuer-ID / IdNr)",
         "category": "tax_id",
         "pattern": "^[1-9][0-9]{10}$",
-        "placeholder": "12 345 678 903",
+        "placeholder": "11 234 567 890",
         "minLength": 11,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "de_steuer_id",
         "requiresFrontAndBack": false,
-        "example": "12345678903",
+        "example": "11234567890",
         "issuer": "Federal Central Tax Office (BZSt)"
       },
       {
@@ -5301,9 +5901,14 @@
     "iso2": "GH",
     "iso3": "GHA",
     "name": "Ghana",
+    "officialName": "Republic of Ghana",
     "dialCode": "+233",
+    "dialCodes": [
+      "+233"
+    ],
     "flag": "🇬🇭",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -5314,7 +5919,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gh_national_id",
@@ -5375,9 +5982,14 @@
     "iso2": "GI",
     "iso3": "GIB",
     "name": "Gibraltar",
+    "officialName": "Gibraltar",
     "dialCode": "+350",
+    "dialCodes": [
+      "+350"
+    ],
     "flag": "🇬🇮",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -5388,7 +6000,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gi_national_id",
@@ -5422,10 +6036,18 @@
     "id": 300,
     "iso2": "GR",
     "iso3": "GRC",
+    "altCodes": [
+      "EL"
+    ],
     "name": "Greece",
+    "officialName": "Hellenic Republic",
     "dialCode": "+30",
+    "dialCodes": [
+      "+30"
+    ],
     "flag": "🇬🇷",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -5436,7 +6058,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gr_national_id",
@@ -5456,12 +6080,12 @@
         "name": "Tax Identification Number (AFM - ΑΦΜ)",
         "category": "tax_id",
         "pattern": "^[0-9]{9}$",
-        "placeholder": "123456789",
+        "placeholder": "090000045",
         "minLength": 9,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "gr_afm",
         "requiresFrontAndBack": false,
-        "example": "123456789",
+        "example": "090000045",
         "issuer": "Independent Authority for Public Revenue (AADE)"
       },
       {
@@ -5497,9 +6121,14 @@
     "iso2": "GL",
     "iso3": "GRL",
     "name": "Greenland",
+    "officialName": "Greenland",
     "dialCode": "+299",
+    "dialCodes": [
+      "+299"
+    ],
     "flag": "🇬🇱",
     "region": "Americas",
+    "subregion": "North America",
     "documents": [
       {
         "id": "passport",
@@ -5510,7 +6139,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "dk_national_id",
@@ -5545,9 +6176,14 @@
     "iso2": "GD",
     "iso3": "GRD",
     "name": "Grenada",
+    "officialName": "Grenada",
     "dialCode": "+1473",
+    "dialCodes": [
+      "+1473"
+    ],
     "flag": "🇬🇩",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -5558,7 +6194,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gd_national_id",
@@ -5606,9 +6244,14 @@
     "iso2": "GP",
     "iso3": "GLP",
     "name": "Guadeloupe",
+    "officialName": "Guadeloupe",
     "dialCode": "+590",
+    "dialCodes": [
+      "+590"
+    ],
     "flag": "🇬🇵",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -5619,7 +6262,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -5693,9 +6338,14 @@
     "iso2": "GU",
     "iso3": "GUM",
     "name": "Guam",
+    "officialName": "Guam",
     "dialCode": "+1671",
+    "dialCodes": [
+      "+1671"
+    ],
     "flag": "🇬🇺",
     "region": "Oceania",
+    "subregion": "Micronesia",
     "documents": [
       {
         "id": "passport",
@@ -5706,7 +6356,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gu_drivers_license",
@@ -5793,9 +6445,14 @@
     "iso2": "GT",
     "iso3": "GTM",
     "name": "Guatemala",
+    "officialName": "Republic of Guatemala",
     "dialCode": "+502",
+    "dialCodes": [
+      "+502"
+    ],
     "flag": "🇬🇹",
     "region": "Americas",
+    "subregion": "Central America",
     "documents": [
       {
         "id": "passport",
@@ -5806,7 +6463,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gt_national_id",
@@ -5854,9 +6513,15 @@
     "iso2": "GG",
     "iso3": "GGY",
     "name": "Guernsey",
+    "officialName": "Bailiwick of Guernsey",
     "dialCode": "+44",
+    "dialCodes": [
+      "+44",
+      "+441481"
+    ],
     "flag": "🇬🇬",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -5867,7 +6532,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gg_national_id",
@@ -5902,9 +6569,14 @@
     "iso2": "GN",
     "iso3": "GIN",
     "name": "Guinea",
+    "officialName": "Republic of Guinea",
     "dialCode": "+224",
+    "dialCodes": [
+      "+224"
+    ],
     "flag": "🇬🇳",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -5915,7 +6587,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gn_national_id",
@@ -5963,9 +6637,14 @@
     "iso2": "GW",
     "iso3": "GNB",
     "name": "Guinea-Bissau",
+    "officialName": "Republic of Guinea-Bissau",
     "dialCode": "+245",
+    "dialCodes": [
+      "+245"
+    ],
     "flag": "🇬🇼",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -5976,7 +6655,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gw_national_id",
@@ -6024,9 +6705,14 @@
     "iso2": "GY",
     "iso3": "GUY",
     "name": "Guyana",
+    "officialName": "Co-operative Republic of Guyana",
     "dialCode": "+592",
+    "dialCodes": [
+      "+592"
+    ],
     "flag": "🇬🇾",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -6037,7 +6723,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gy_national_id",
@@ -6085,9 +6773,14 @@
     "iso2": "HT",
     "iso3": "HTI",
     "name": "Haiti",
+    "officialName": "Republic of Haiti",
     "dialCode": "+509",
+    "dialCodes": [
+      "+509"
+    ],
     "flag": "🇭🇹",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -6098,7 +6791,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ht_national_id",
@@ -6146,7 +6841,11 @@
     "iso2": "HM",
     "iso3": "HMD",
     "name": "Heard Island and McDonald Islands",
+    "officialName": "Heard Island and McDonald Islands",
     "dialCode": "+672",
+    "dialCodes": [
+      "+672"
+    ],
     "flag": "🇭🇲",
     "region": "Antarctic",
     "documents": [
@@ -6159,7 +6858,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "au_drivers_license",
@@ -6178,13 +6879,13 @@
         "id": "au_medicare",
         "name": "Medicare Card",
         "category": "national_id",
-        "pattern": "^[2-6][0-9]{9,10}$",
-        "placeholder": "2123 45678 1",
+        "pattern": "^[2-6][0-9]{9}([1-9])?$",
+        "placeholder": "2123 45670 1",
         "minLength": 10,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "au_medicare",
         "requiresFrontAndBack": false,
-        "example": "2123456781",
+        "example": "2123456701",
         "issuer": "Services Australia"
       },
       {
@@ -6192,12 +6893,12 @@
         "name": "Tax File Number (TFN)",
         "category": "tax_id",
         "pattern": "^[0-9]{8,9}$",
-        "placeholder": "123 456 789",
+        "placeholder": "123 456 782",
         "minLength": 8,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "au_tfn",
         "requiresFrontAndBack": false,
-        "example": "123456789",
+        "example": "123456782",
         "issuer": "Australian Taxation Office (ATO)"
       },
       {
@@ -6220,9 +6921,14 @@
     "iso2": "HN",
     "iso3": "HND",
     "name": "Honduras",
+    "officialName": "Republic of Honduras",
     "dialCode": "+504",
+    "dialCodes": [
+      "+504"
+    ],
     "flag": "🇭🇳",
     "region": "Americas",
+    "subregion": "Central America",
     "documents": [
       {
         "id": "passport",
@@ -6233,7 +6939,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "hn_national_id",
@@ -6281,9 +6989,14 @@
     "iso2": "HK",
     "iso3": "HKG",
     "name": "Hong Kong",
+    "officialName": "Hong Kong Special Administrative Region of the People's Republic of China",
     "dialCode": "+852",
+    "dialCodes": [
+      "+852"
+    ],
     "flag": "🇭🇰",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -6294,7 +7007,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "hk_national_id",
@@ -6329,9 +7044,14 @@
     "iso2": "HU",
     "iso3": "HUN",
     "name": "Hungary",
+    "officialName": "Hungary",
     "dialCode": "+36",
+    "dialCodes": [
+      "+36"
+    ],
     "flag": "🇭🇺",
     "region": "Europe",
+    "subregion": "Central Europe",
     "documents": [
       {
         "id": "passport",
@@ -6342,7 +7062,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "hu_national_id",
@@ -6362,12 +7084,12 @@
         "name": "Tax Identification Number (Adóazonosító jel)",
         "category": "tax_id",
         "pattern": "^8[0-9]{9}$",
-        "placeholder": "8123456789",
+        "placeholder": "8123456786",
         "minLength": 10,
         "maxLength": 10,
-        "checksum": "none",
+        "checksum": "hu_tax_id",
         "requiresFrontAndBack": false,
-        "example": "8123456789",
+        "example": "8123456786",
         "issuer": "National Tax and Customs Administration (NAV)"
       },
       {
@@ -6390,9 +7112,14 @@
     "iso2": "IS",
     "iso3": "ISL",
     "name": "Iceland",
+    "officialName": "Iceland",
     "dialCode": "+354",
+    "dialCodes": [
+      "+354"
+    ],
     "flag": "🇮🇸",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -6403,7 +7130,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "is_national_id",
@@ -6438,9 +7167,14 @@
     "iso2": "IN",
     "iso3": "IND",
     "name": "India",
+    "officialName": "Republic of India",
     "dialCode": "+91",
+    "dialCodes": [
+      "+91"
+    ],
     "flag": "🇮🇳",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -6451,27 +7185,23 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
-      },
-      {
-        "id": "in_pan",
-        "name": "PAN Card",
-        "category": "tax_id",
-        "pattern": "^[A-Z]{5}[0-9]{4}[A-Z]$",
-        "placeholder": "ABCDE1234F",
-        "minLength": 10,
-        "maxLength": 10,
-        "checksum": "none",
         "requiresFrontAndBack": false,
-        "example": "ABCDE1234F",
-        "issuer": "Income Tax Department"
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "in_national_uid",
-        "name": "National Identity Card (UID)",
+        "name": "Aadhaar Card (UID)",
+        "aliases": [
+          "in_aadhaar",
+          "aadhaar",
+          "aadhaar card",
+          "uid",
+          "national identity card (uid)"
+        ],
         "category": "national_id",
         "pattern": "^[2-9][0-9]{11}$",
-        "placeholder": "12-digit numeric ID",
+        "placeholder": "2345 6789 0124",
         "minLength": 12,
         "maxLength": 12,
         "checksum": "verhoeff",
@@ -6480,8 +7210,49 @@
         "issuer": "Unique Identification Authority of India (UIDAI)"
       },
       {
+        "id": "in_aadhaar_vid",
+        "name": "Aadhaar Virtual ID (VID)",
+        "aliases": [
+          "vid",
+          "aadhaar vid",
+          "virtual id"
+        ],
+        "category": "national_id",
+        "pattern": "^[2-9][0-9]{15}$",
+        "placeholder": "2345 6789 0123 4565",
+        "minLength": 16,
+        "maxLength": 16,
+        "checksum": "verhoeff",
+        "requiresFrontAndBack": false,
+        "example": "2345678901234565",
+        "issuer": "Unique Identification Authority of India (UIDAI)"
+      },
+      {
+        "id": "in_pan",
+        "name": "PAN Card (Permanent Account Number)",
+        "aliases": [
+          "pan",
+          "pan card",
+          "permanent account number"
+        ],
+        "category": "tax_id",
+        "pattern": "^[A-Z]{3}[ABCFGHLJPT][A-Z][0-9]{4}[A-Z]$",
+        "placeholder": "ABCPD1234F",
+        "minLength": 10,
+        "maxLength": 10,
+        "checksum": "none",
+        "requiresFrontAndBack": false,
+        "example": "ABCPD1234F",
+        "issuer": "Income Tax Department of India"
+      },
+      {
         "id": "in_voter",
         "name": "Voter ID (EPIC)",
+        "aliases": [
+          "epic",
+          "voter id",
+          "elector photo identity card"
+        ],
         "category": "national_id",
         "pattern": "^[A-Z]{3}[0-9]{7}$",
         "placeholder": "ABC1234567",
@@ -6494,9 +7265,13 @@
       },
       {
         "id": "in_dl",
-        "name": "Driving License",
+        "name": "Driving Licence (Sarathi)",
+        "aliases": [
+          "driving license",
+          "dl"
+        ],
         "category": "drivers_license",
-        "pattern": "^[A-Z]{2}[0-9]{2}[0-9A-Z]{11}$",
+        "pattern": "^[A-Z]{2}[0-9]{2}[0-9A-Z]{11,12}$",
         "placeholder": "WB0120200012345",
         "minLength": 15,
         "maxLength": 16,
@@ -6512,9 +7287,14 @@
     "iso2": "ID",
     "iso3": "IDN",
     "name": "Indonesia",
+    "officialName": "Republic of Indonesia",
     "dialCode": "+62",
+    "dialCodes": [
+      "+62"
+    ],
     "flag": "🇮🇩",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -6525,7 +7305,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "id_national_id",
@@ -6586,9 +7368,14 @@
     "iso2": "IR",
     "iso3": "IRN",
     "name": "Iran",
+    "officialName": "Islamic Republic of Iran",
     "dialCode": "+98",
+    "dialCodes": [
+      "+98"
+    ],
     "flag": "🇮🇷",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -6599,7 +7386,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ir_national_id",
@@ -6634,9 +7423,14 @@
     "iso2": "IQ",
     "iso3": "IRQ",
     "name": "Iraq",
+    "officialName": "Republic of Iraq",
     "dialCode": "+964",
+    "dialCodes": [
+      "+964"
+    ],
     "flag": "🇮🇶",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -6647,7 +7441,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "iq_national_id",
@@ -6682,9 +7478,14 @@
     "iso2": "IE",
     "iso3": "IRL",
     "name": "Ireland",
+    "officialName": "Republic of Ireland",
     "dialCode": "+353",
+    "dialCodes": [
+      "+353"
+    ],
     "flag": "🇮🇪",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -6695,7 +7496,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ie_national_id",
@@ -6743,9 +7546,15 @@
     "iso2": "IM",
     "iso3": "IMN",
     "name": "Isle of Man",
+    "officialName": "Isle of Man",
     "dialCode": "+44",
+    "dialCodes": [
+      "+44",
+      "+441624"
+    ],
     "flag": "🇮🇲",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -6756,7 +7565,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gb_nin",
@@ -6817,9 +7628,14 @@
     "iso2": "IL",
     "iso3": "ISR",
     "name": "Israel",
+    "officialName": "State of Israel",
     "dialCode": "+972",
+    "dialCodes": [
+      "+972"
+    ],
     "flag": "🇮🇱",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -6830,7 +7646,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "il_national_id",
@@ -6865,9 +7683,14 @@
     "iso2": "IT",
     "iso3": "ITA",
     "name": "Italy",
+    "officialName": "Italian Republic",
     "dialCode": "+39",
+    "dialCodes": [
+      "+39"
+    ],
     "flag": "🇮🇹",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -6878,7 +7701,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "it_national_id",
@@ -6939,9 +7764,14 @@
     "iso2": "CI",
     "iso3": "CIV",
     "name": "Ivory Coast",
+    "officialName": "Republic of Côte d'Ivoire",
     "dialCode": "+225",
+    "dialCodes": [
+      "+225"
+    ],
     "flag": "🇨🇮",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -6952,7 +7782,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ci_national_id",
@@ -7013,9 +7845,15 @@
     "iso2": "JM",
     "iso3": "JAM",
     "name": "Jamaica",
+    "officialName": "Jamaica",
     "dialCode": "+1876",
+    "dialCodes": [
+      "+1876",
+      "+1658"
+    ],
     "flag": "🇯🇲",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -7026,7 +7864,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "jm_national_id",
@@ -7074,9 +7914,14 @@
     "iso2": "JP",
     "iso3": "JPN",
     "name": "Japan",
+    "officialName": "Japan",
     "dialCode": "+81",
+    "dialCodes": [
+      "+81"
+    ],
     "flag": "🇯🇵",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -7087,7 +7932,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "jp_national_id",
@@ -7135,9 +7982,15 @@
     "iso2": "JE",
     "iso3": "JEY",
     "name": "Jersey",
+    "officialName": "Bailiwick of Jersey",
     "dialCode": "+44",
+    "dialCodes": [
+      "+44",
+      "+441534"
+    ],
     "flag": "🇯🇪",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -7148,7 +8001,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "je_national_id",
@@ -7196,9 +8051,14 @@
     "iso2": "JO",
     "iso3": "JOR",
     "name": "Jordan",
+    "officialName": "Hashemite Kingdom of Jordan",
     "dialCode": "+962",
+    "dialCodes": [
+      "+962"
+    ],
     "flag": "🇯🇴",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -7209,7 +8069,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "jo_national_id",
@@ -7257,9 +8119,17 @@
     "iso2": "KZ",
     "iso3": "KAZ",
     "name": "Kazakhstan",
+    "officialName": "Republic of Kazakhstan",
     "dialCode": "+7",
+    "dialCodes": [
+      "+7",
+      "+76",
+      "+77",
+      "+997"
+    ],
     "flag": "🇰🇿",
     "region": "Asia",
+    "subregion": "Central Asia",
     "documents": [
       {
         "id": "passport",
@@ -7270,7 +8140,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "kz_national_id",
@@ -7287,15 +8159,15 @@
       },
       {
         "id": "kz_tax_id",
-        "name": "Individual Identification Number (IIN / ИИН)",
+        "name": "Individual Identification Number (IIN / ЖСН)",
         "category": "tax_id",
         "pattern": "^[0-9]{12}$",
-        "placeholder": "900101300123",
+        "placeholder": "900101300126",
         "minLength": 12,
         "maxLength": 12,
-        "checksum": "none",
+        "checksum": "kz_iin",
         "requiresFrontAndBack": false,
-        "example": "900101300123",
+        "example": "900101300126",
         "issuer": "State Revenue Committee"
       },
       {
@@ -7331,9 +8203,14 @@
     "iso2": "KE",
     "iso3": "KEN",
     "name": "Kenya",
+    "officialName": "Republic of Kenya",
     "dialCode": "+254",
+    "dialCodes": [
+      "+254"
+    ],
     "flag": "🇰🇪",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -7344,7 +8221,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ke_national_id",
@@ -7405,9 +8284,14 @@
     "iso2": "KI",
     "iso3": "KIR",
     "name": "Kiribati",
+    "officialName": "Independent and Sovereign Republic of Kiribati",
     "dialCode": "+686",
+    "dialCodes": [
+      "+686"
+    ],
     "flag": "🇰🇮",
     "region": "Oceania",
+    "subregion": "Micronesia",
     "documents": [
       {
         "id": "passport",
@@ -7418,7 +8302,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ki_national_id",
@@ -7462,13 +8348,22 @@
     ]
   },
   {
-    "id": 0,
+    "id": 983,
     "iso2": "XK",
     "iso3": "UNK",
+    "altCodes": [
+      "RKS",
+      "KV"
+    ],
     "name": "Kosovo",
+    "officialName": "Republic of Kosovo",
     "dialCode": "+383",
+    "dialCodes": [
+      "+383"
+    ],
     "flag": "🇽🇰",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -7479,7 +8374,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "xk_national_id",
@@ -7527,9 +8424,14 @@
     "iso2": "KW",
     "iso3": "KWT",
     "name": "Kuwait",
+    "officialName": "State of Kuwait",
     "dialCode": "+965",
+    "dialCodes": [
+      "+965"
+    ],
     "flag": "🇰🇼",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -7540,7 +8442,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "kw_national_id",
@@ -7575,9 +8479,14 @@
     "iso2": "KG",
     "iso3": "KGZ",
     "name": "Kyrgyzstan",
+    "officialName": "Kyrgyz Republic",
     "dialCode": "+996",
+    "dialCodes": [
+      "+996"
+    ],
     "flag": "🇰🇬",
     "region": "Asia",
+    "subregion": "Central Asia",
     "documents": [
       {
         "id": "passport",
@@ -7588,7 +8497,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "kg_national_id",
@@ -7636,9 +8547,14 @@
     "iso2": "LA",
     "iso3": "LAO",
     "name": "Laos",
+    "officialName": "Lao People's Democratic Republic",
     "dialCode": "+856",
+    "dialCodes": [
+      "+856"
+    ],
     "flag": "🇱🇦",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -7649,7 +8565,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "la_national_id",
@@ -7697,9 +8615,14 @@
     "iso2": "LV",
     "iso3": "LVA",
     "name": "Latvia",
+    "officialName": "Republic of Latvia",
     "dialCode": "+371",
+    "dialCodes": [
+      "+371"
+    ],
     "flag": "🇱🇻",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -7710,7 +8633,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "lv_national_id",
@@ -7758,9 +8683,14 @@
     "iso2": "LB",
     "iso3": "LBN",
     "name": "Lebanon",
+    "officialName": "Lebanese Republic",
     "dialCode": "+961",
+    "dialCodes": [
+      "+961"
+    ],
     "flag": "🇱🇧",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -7771,7 +8701,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "lb_national_id",
@@ -7819,9 +8751,14 @@
     "iso2": "LS",
     "iso3": "LSO",
     "name": "Lesotho",
+    "officialName": "Kingdom of Lesotho",
     "dialCode": "+266",
+    "dialCodes": [
+      "+266"
+    ],
     "flag": "🇱🇸",
     "region": "Africa",
+    "subregion": "Southern Africa",
     "documents": [
       {
         "id": "passport",
@@ -7832,7 +8769,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ls_national_id",
@@ -7880,9 +8819,14 @@
     "iso2": "LR",
     "iso3": "LBR",
     "name": "Liberia",
+    "officialName": "Republic of Liberia",
     "dialCode": "+231",
+    "dialCodes": [
+      "+231"
+    ],
     "flag": "🇱🇷",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -7893,7 +8837,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "lr_national_id",
@@ -7941,9 +8887,14 @@
     "iso2": "LY",
     "iso3": "LBY",
     "name": "Libya",
+    "officialName": "State of Libya",
     "dialCode": "+218",
+    "dialCodes": [
+      "+218"
+    ],
     "flag": "🇱🇾",
     "region": "Africa",
+    "subregion": "Northern Africa",
     "documents": [
       {
         "id": "passport",
@@ -7954,7 +8905,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ly_national_id",
@@ -8002,9 +8955,14 @@
     "iso2": "LI",
     "iso3": "LIE",
     "name": "Liechtenstein",
+    "officialName": "Principality of Liechtenstein",
     "dialCode": "+423",
+    "dialCodes": [
+      "+423"
+    ],
     "flag": "🇱🇮",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -8015,7 +8973,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "li_national_id",
@@ -8063,9 +9023,14 @@
     "iso2": "LT",
     "iso3": "LTU",
     "name": "Lithuania",
+    "officialName": "Republic of Lithuania",
     "dialCode": "+370",
+    "dialCodes": [
+      "+370"
+    ],
     "flag": "🇱🇹",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -8076,7 +9041,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "lt_national_id",
@@ -8124,9 +9091,14 @@
     "iso2": "LU",
     "iso3": "LUX",
     "name": "Luxembourg",
+    "officialName": "Grand Duchy of Luxembourg",
     "dialCode": "+352",
+    "dialCodes": [
+      "+352"
+    ],
     "flag": "🇱🇺",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -8137,7 +9109,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "lu_national_id",
@@ -8185,9 +9159,14 @@
     "iso2": "MO",
     "iso3": "MAC",
     "name": "Macau",
+    "officialName": "Macao Special Administrative Region of the People's Republic of China",
     "dialCode": "+853",
+    "dialCodes": [
+      "+853"
+    ],
     "flag": "🇲🇴",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -8198,7 +9177,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mo_national_id",
@@ -8233,9 +9214,14 @@
     "iso2": "MG",
     "iso3": "MDG",
     "name": "Madagascar",
+    "officialName": "Republic of Madagascar",
     "dialCode": "+261",
+    "dialCodes": [
+      "+261"
+    ],
     "flag": "🇲🇬",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -8246,7 +9232,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mg_national_id",
@@ -8307,9 +9295,14 @@
     "iso2": "MW",
     "iso3": "MWI",
     "name": "Malawi",
+    "officialName": "Republic of Malawi",
     "dialCode": "+265",
+    "dialCodes": [
+      "+265"
+    ],
     "flag": "🇲🇼",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -8320,11 +9313,13 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mw_national_id",
-        "name": "National Identity Card",
+        "name": "Malawi National Identity Card (Chiphaso cha Nzika)",
         "category": "national_id",
         "pattern": "^[A-Z0-9]{8}$",
         "placeholder": "AB12CD34",
@@ -8368,9 +9363,14 @@
     "iso2": "MY",
     "iso3": "MYS",
     "name": "Malaysia",
+    "officialName": "Malaysia",
     "dialCode": "+60",
+    "dialCodes": [
+      "+60"
+    ],
     "flag": "🇲🇾",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -8381,7 +9381,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "my_national_id",
@@ -8442,9 +9444,14 @@
     "iso2": "MV",
     "iso3": "MDV",
     "name": "Maldives",
+    "officialName": "Republic of the Maldives",
     "dialCode": "+960",
+    "dialCodes": [
+      "+960"
+    ],
     "flag": "🇲🇻",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -8455,11 +9462,13 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mv_national_id",
-        "name": "National Identity Card",
+        "name": "Maldivian National Identity Card (Dhivehi Rayyithunge Kaadu)",
         "category": "national_id",
         "pattern": "^A[0-9]{6}$",
         "placeholder": "A123456",
@@ -8503,9 +9512,14 @@
     "iso2": "ML",
     "iso3": "MLI",
     "name": "Mali",
+    "officialName": "Republic of Mali",
     "dialCode": "+223",
+    "dialCodes": [
+      "+223"
+    ],
     "flag": "🇲🇱",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -8516,7 +9530,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ml_national_id",
@@ -8564,9 +9580,14 @@
     "iso2": "MT",
     "iso3": "MLT",
     "name": "Malta",
+    "officialName": "Republic of Malta",
     "dialCode": "+356",
+    "dialCodes": [
+      "+356"
+    ],
     "flag": "🇲🇹",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -8577,7 +9598,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mt_national_id",
@@ -8625,9 +9648,14 @@
     "iso2": "MH",
     "iso3": "MHL",
     "name": "Marshall Islands",
+    "officialName": "Republic of the Marshall Islands",
     "dialCode": "+692",
+    "dialCodes": [
+      "+692"
+    ],
     "flag": "🇲🇭",
     "region": "Oceania",
+    "subregion": "Micronesia",
     "documents": [
       {
         "id": "passport",
@@ -8638,7 +9666,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mh_national_id",
@@ -8673,9 +9703,14 @@
     "iso2": "MQ",
     "iso3": "MTQ",
     "name": "Martinique",
+    "officialName": "Martinique",
     "dialCode": "+596",
+    "dialCodes": [
+      "+596"
+    ],
     "flag": "🇲🇶",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -8686,7 +9721,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -8760,9 +9797,14 @@
     "iso2": "MR",
     "iso3": "MRT",
     "name": "Mauritania",
+    "officialName": "Islamic Republic of Mauritania",
     "dialCode": "+222",
+    "dialCodes": [
+      "+222"
+    ],
     "flag": "🇲🇷",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -8773,7 +9815,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mr_national_id",
@@ -8834,9 +9878,14 @@
     "iso2": "MU",
     "iso3": "MUS",
     "name": "Mauritius",
+    "officialName": "Republic of Mauritius",
     "dialCode": "+230",
+    "dialCodes": [
+      "+230"
+    ],
     "flag": "🇲🇺",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -8847,7 +9896,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mu_national_id",
@@ -8908,9 +9959,14 @@
     "iso2": "YT",
     "iso3": "MYT",
     "name": "Mayotte",
+    "officialName": "Department of Mayotte",
     "dialCode": "+262",
+    "dialCodes": [
+      "+262"
+    ],
     "flag": "🇾🇹",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -8921,7 +9977,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -8995,9 +10053,14 @@
     "iso2": "MX",
     "iso3": "MEX",
     "name": "Mexico",
+    "officialName": "United Mexican States",
     "dialCode": "+52",
+    "dialCodes": [
+      "+52"
+    ],
     "flag": "🇲🇽",
     "region": "Americas",
+    "subregion": "North America",
     "documents": [
       {
         "id": "passport",
@@ -9008,7 +10071,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mx_national_id",
@@ -9082,9 +10147,14 @@
     "iso2": "FM",
     "iso3": "FSM",
     "name": "Micronesia",
+    "officialName": "Federated States of Micronesia",
     "dialCode": "+691",
+    "dialCodes": [
+      "+691"
+    ],
     "flag": "🇫🇲",
     "region": "Oceania",
+    "subregion": "Micronesia",
     "documents": [
       {
         "id": "passport",
@@ -9095,7 +10165,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fm_national_id",
@@ -9143,9 +10215,14 @@
     "iso2": "MD",
     "iso3": "MDA",
     "name": "Moldova",
+    "officialName": "Republic of Moldova",
     "dialCode": "+373",
+    "dialCodes": [
+      "+373"
+    ],
     "flag": "🇲🇩",
     "region": "Europe",
+    "subregion": "Eastern Europe",
     "documents": [
       {
         "id": "passport",
@@ -9156,7 +10233,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "md_national_id",
@@ -9204,9 +10283,14 @@
     "iso2": "MC",
     "iso3": "MCO",
     "name": "Monaco",
+    "officialName": "Principality of Monaco",
     "dialCode": "+377",
+    "dialCodes": [
+      "+377"
+    ],
     "flag": "🇲🇨",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -9217,7 +10301,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mc_national_id",
@@ -9265,9 +10351,14 @@
     "iso2": "MN",
     "iso3": "MNG",
     "name": "Mongolia",
+    "officialName": "Mongolia",
     "dialCode": "+976",
+    "dialCodes": [
+      "+976"
+    ],
     "flag": "🇲🇳",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -9278,7 +10369,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mn_national_id",
@@ -9326,9 +10419,14 @@
     "iso2": "ME",
     "iso3": "MNE",
     "name": "Montenegro",
+    "officialName": "Montenegro",
     "dialCode": "+382",
+    "dialCodes": [
+      "+382"
+    ],
     "flag": "🇲🇪",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -9339,7 +10437,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "me_national_id",
@@ -9387,9 +10487,14 @@
     "iso2": "MS",
     "iso3": "MSR",
     "name": "Montserrat",
+    "officialName": "Montserrat",
     "dialCode": "+1664",
+    "dialCodes": [
+      "+1664"
+    ],
     "flag": "🇲🇸",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -9400,7 +10505,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ms_dl",
@@ -9435,9 +10542,14 @@
     "iso2": "MA",
     "iso3": "MAR",
     "name": "Morocco",
+    "officialName": "Kingdom of Morocco",
     "dialCode": "+212",
+    "dialCodes": [
+      "+212"
+    ],
     "flag": "🇲🇦",
     "region": "Africa",
+    "subregion": "Northern Africa",
     "documents": [
       {
         "id": "passport",
@@ -9448,7 +10560,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ma_national_id",
@@ -9509,9 +10623,14 @@
     "iso2": "MZ",
     "iso3": "MOZ",
     "name": "Mozambique",
+    "officialName": "Republic of Mozambique",
     "dialCode": "+258",
+    "dialCodes": [
+      "+258"
+    ],
     "flag": "🇲🇿",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -9522,7 +10641,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mz_national_id",
@@ -9582,10 +10703,19 @@
     "id": 104,
     "iso2": "MM",
     "iso3": "MMR",
+    "altCodes": [
+      "BU",
+      "BUR"
+    ],
     "name": "Myanmar",
+    "officialName": "Republic of the Union of Myanmar",
     "dialCode": "+95",
+    "dialCodes": [
+      "+95"
+    ],
     "flag": "🇲🇲",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -9596,7 +10726,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mm_national_id",
@@ -9644,9 +10776,14 @@
     "iso2": "NA",
     "iso3": "NAM",
     "name": "Namibia",
+    "officialName": "Republic of Namibia",
     "dialCode": "+264",
+    "dialCodes": [
+      "+264"
+    ],
     "flag": "🇳🇦",
     "region": "Africa",
+    "subregion": "Southern Africa",
     "documents": [
       {
         "id": "passport",
@@ -9657,11 +10794,13 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "na_national_id",
-        "name": "National Identity Card",
+        "name": "Namibian National Identity Card (ID)",
         "category": "national_id",
         "pattern": "^[0-9]{11}$",
         "placeholder": "90010100123",
@@ -9718,9 +10857,14 @@
     "iso2": "NR",
     "iso3": "NRU",
     "name": "Nauru",
+    "officialName": "Republic of Nauru",
     "dialCode": "+674",
+    "dialCodes": [
+      "+674"
+    ],
     "flag": "🇳🇷",
     "region": "Oceania",
+    "subregion": "Micronesia",
     "documents": [
       {
         "id": "passport",
@@ -9731,7 +10875,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "nr_tin",
@@ -9766,9 +10912,14 @@
     "iso2": "NP",
     "iso3": "NPL",
     "name": "Nepal",
+    "officialName": "Federal Democratic Republic of Nepal",
     "dialCode": "+977",
+    "dialCodes": [
+      "+977"
+    ],
     "flag": "🇳🇵",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -9779,7 +10930,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "np_national_id",
@@ -9827,9 +10980,14 @@
     "iso2": "NL",
     "iso3": "NLD",
     "name": "Netherlands",
+    "officialName": "Kingdom of the Netherlands",
     "dialCode": "+31",
+    "dialCodes": [
+      "+31"
+    ],
     "flag": "🇳🇱",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -9840,7 +10998,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "nl_national_id",
@@ -9901,9 +11061,14 @@
     "iso2": "NC",
     "iso3": "NCL",
     "name": "New Caledonia",
+    "officialName": "New Caledonia",
     "dialCode": "+687",
+    "dialCodes": [
+      "+687"
+    ],
     "flag": "🇳🇨",
     "region": "Oceania",
+    "subregion": "Melanesia",
     "documents": [
       {
         "id": "passport",
@@ -9914,7 +11079,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -9988,9 +11155,14 @@
     "iso2": "NZ",
     "iso3": "NZL",
     "name": "New Zealand",
+    "officialName": "New Zealand",
     "dialCode": "+64",
+    "dialCodes": [
+      "+64"
+    ],
     "flag": "🇳🇿",
     "region": "Oceania",
+    "subregion": "Australia and New Zealand",
     "documents": [
       {
         "id": "passport",
@@ -10001,7 +11173,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "nz_drivers_license",
@@ -10021,12 +11195,12 @@
         "name": "IRD Number",
         "category": "tax_id",
         "pattern": "^[0-9]{8,9}$",
-        "placeholder": "123-456-789",
+        "placeholder": "49-091-850",
         "minLength": 8,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "nz_ird",
         "requiresFrontAndBack": false,
-        "example": "123456789",
+        "example": "49091850",
         "issuer": "Inland Revenue (Te Tari Taake)"
       },
       {
@@ -10049,9 +11223,14 @@
     "iso2": "NI",
     "iso3": "NIC",
     "name": "Nicaragua",
+    "officialName": "Republic of Nicaragua",
     "dialCode": "+505",
+    "dialCodes": [
+      "+505"
+    ],
     "flag": "🇳🇮",
     "region": "Americas",
+    "subregion": "Central America",
     "documents": [
       {
         "id": "passport",
@@ -10062,7 +11241,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ni_national_id",
@@ -10110,9 +11291,14 @@
     "iso2": "NE",
     "iso3": "NER",
     "name": "Niger",
+    "officialName": "Republic of Niger",
     "dialCode": "+227",
+    "dialCodes": [
+      "+227"
+    ],
     "flag": "🇳🇪",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -10123,7 +11309,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ne_national_id",
@@ -10171,9 +11359,14 @@
     "iso2": "NG",
     "iso3": "NGA",
     "name": "Nigeria",
+    "officialName": "Federal Republic of Nigeria",
     "dialCode": "+234",
+    "dialCodes": [
+      "+234"
+    ],
     "flag": "🇳🇬",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -10184,7 +11377,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ng_national_id",
@@ -10258,9 +11453,14 @@
     "iso2": "NU",
     "iso3": "NIU",
     "name": "Niue",
+    "officialName": "Niue",
     "dialCode": "+683",
+    "dialCodes": [
+      "+683"
+    ],
     "flag": "🇳🇺",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -10271,7 +11471,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "nu_drivers_license",
@@ -10306,9 +11508,15 @@
     "iso2": "NF",
     "iso3": "NFK",
     "name": "Norfolk Island",
+    "officialName": "Territory of Norfolk Island",
     "dialCode": "+672",
+    "dialCodes": [
+      "+672",
+      "+6723"
+    ],
     "flag": "🇳🇫",
     "region": "Oceania",
+    "subregion": "Australia and New Zealand",
     "documents": [
       {
         "id": "passport",
@@ -10319,7 +11527,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "au_drivers_license",
@@ -10338,13 +11548,13 @@
         "id": "au_medicare",
         "name": "Medicare Card",
         "category": "national_id",
-        "pattern": "^[2-6][0-9]{9,10}$",
-        "placeholder": "2123 45678 1",
+        "pattern": "^[2-6][0-9]{9}([1-9])?$",
+        "placeholder": "2123 45670 1",
         "minLength": 10,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "au_medicare",
         "requiresFrontAndBack": false,
-        "example": "2123456781",
+        "example": "2123456701",
         "issuer": "Services Australia"
       },
       {
@@ -10352,12 +11562,12 @@
         "name": "Tax File Number (TFN)",
         "category": "tax_id",
         "pattern": "^[0-9]{8,9}$",
-        "placeholder": "123 456 789",
+        "placeholder": "123 456 782",
         "minLength": 8,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "au_tfn",
         "requiresFrontAndBack": false,
-        "example": "123456789",
+        "example": "123456782",
         "issuer": "Australian Taxation Office (ATO)"
       },
       {
@@ -10380,9 +11590,14 @@
     "iso2": "KP",
     "iso3": "PRK",
     "name": "North Korea",
+    "officialName": "Democratic People's Republic of Korea",
     "dialCode": "+850",
+    "dialCodes": [
+      "+850"
+    ],
     "flag": "🇰🇵",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -10393,7 +11608,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "kp_national_id",
@@ -10407,6 +11624,19 @@
         "requiresFrontAndBack": true,
         "example": "PY1234567",
         "issuer": "Ministry of Social Security"
+      },
+      {
+        "id": "kp_drivers_license",
+        "name": "Driver's License (운전면허증)",
+        "category": "drivers_license",
+        "pattern": "^[A-Z0-9]{6,12}$",
+        "placeholder": "DL1234567",
+        "minLength": 6,
+        "maxLength": 12,
+        "checksum": "none",
+        "requiresFrontAndBack": true,
+        "example": "DL1234567",
+        "issuer": "Traffic Security Department"
       }
     ]
   },
@@ -10415,9 +11645,14 @@
     "iso2": "MK",
     "iso3": "MKD",
     "name": "North Macedonia",
+    "officialName": "Republic of North Macedonia",
     "dialCode": "+389",
+    "dialCodes": [
+      "+389"
+    ],
     "flag": "🇲🇰",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -10428,7 +11663,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mk_national_id",
@@ -10476,9 +11713,14 @@
     "iso2": "MP",
     "iso3": "MNP",
     "name": "Northern Mariana Islands",
+    "officialName": "Commonwealth of the Northern Mariana Islands",
     "dialCode": "+1670",
+    "dialCodes": [
+      "+1670"
+    ],
     "flag": "🇲🇵",
     "region": "Oceania",
+    "subregion": "Micronesia",
     "documents": [
       {
         "id": "passport",
@@ -10489,7 +11731,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "mp_drivers_license",
@@ -10576,9 +11820,14 @@
     "iso2": "NO",
     "iso3": "NOR",
     "name": "Norway",
+    "officialName": "Kingdom of Norway",
     "dialCode": "+47",
+    "dialCodes": [
+      "+47"
+    ],
     "flag": "🇳🇴",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -10589,7 +11838,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "no_national_id",
@@ -10637,9 +11888,14 @@
     "iso2": "OM",
     "iso3": "OMN",
     "name": "Oman",
+    "officialName": "Sultanate of Oman",
     "dialCode": "+968",
+    "dialCodes": [
+      "+968"
+    ],
     "flag": "🇴🇲",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -10650,7 +11906,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "om_national_id",
@@ -10698,9 +11956,14 @@
     "iso2": "PK",
     "iso3": "PAK",
     "name": "Pakistan",
+    "officialName": "Islamic Republic of Pakistan",
     "dialCode": "+92",
+    "dialCodes": [
+      "+92"
+    ],
     "flag": "🇵🇰",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -10711,7 +11974,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pk_national_id",
@@ -10759,9 +12024,14 @@
     "iso2": "PW",
     "iso3": "PLW",
     "name": "Palau",
+    "officialName": "Republic of Palau",
     "dialCode": "+680",
+    "dialCodes": [
+      "+680"
+    ],
     "flag": "🇵🇼",
     "region": "Oceania",
+    "subregion": "Micronesia",
     "documents": [
       {
         "id": "passport",
@@ -10772,7 +12042,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pw_national_id",
@@ -10820,9 +12092,15 @@
     "iso2": "PS",
     "iso3": "PSE",
     "name": "Palestine",
+    "officialName": "State of Palestine",
     "dialCode": "+970",
+    "dialCodes": [
+      "+970",
+      "+972"
+    ],
     "flag": "🇵🇸",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -10833,7 +12111,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ps_national_id",
@@ -10868,9 +12148,14 @@
     "iso2": "PA",
     "iso3": "PAN",
     "name": "Panama",
+    "officialName": "Republic of Panama",
     "dialCode": "+507",
+    "dialCodes": [
+      "+507"
+    ],
     "flag": "🇵🇦",
     "region": "Americas",
+    "subregion": "Central America",
     "documents": [
       {
         "id": "passport",
@@ -10881,7 +12166,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pa_national_id",
@@ -10929,9 +12216,14 @@
     "iso2": "PG",
     "iso3": "PNG",
     "name": "Papua New Guinea",
+    "officialName": "Independent State of Papua New Guinea",
     "dialCode": "+675",
+    "dialCodes": [
+      "+675"
+    ],
     "flag": "🇵🇬",
     "region": "Oceania",
+    "subregion": "Melanesia",
     "documents": [
       {
         "id": "passport",
@@ -10942,7 +12234,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pg_national_id",
@@ -10990,9 +12284,14 @@
     "iso2": "PY",
     "iso3": "PRY",
     "name": "Paraguay",
+    "officialName": "Republic of Paraguay",
     "dialCode": "+595",
+    "dialCodes": [
+      "+595"
+    ],
     "flag": "🇵🇾",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -11003,7 +12302,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "py_national_id",
@@ -11051,9 +12352,14 @@
     "iso2": "PE",
     "iso3": "PER",
     "name": "Peru",
+    "officialName": "Republic of Peru",
     "dialCode": "+51",
+    "dialCodes": [
+      "+51"
+    ],
     "flag": "🇵🇪",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -11064,7 +12370,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pe_national_id",
@@ -11125,9 +12433,14 @@
     "iso2": "PH",
     "iso3": "PHL",
     "name": "Philippines",
+    "officialName": "Republic of the Philippines",
     "dialCode": "+63",
+    "dialCodes": [
+      "+63"
+    ],
     "flag": "🇵🇭",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -11138,7 +12451,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ph_national_id",
@@ -11199,9 +12514,14 @@
     "iso2": "PN",
     "iso3": "PCN",
     "name": "Pitcairn Islands",
+    "officialName": "Pitcairn Group of Islands",
     "dialCode": "+64",
+    "dialCodes": [
+      "+64"
+    ],
     "flag": "🇵🇳",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -11212,7 +12532,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pn_drivers_license",
@@ -11234,9 +12556,14 @@
     "iso2": "PL",
     "iso3": "POL",
     "name": "Poland",
+    "officialName": "Republic of Poland",
     "dialCode": "+48",
+    "dialCodes": [
+      "+48"
+    ],
     "flag": "🇵🇱",
     "region": "Europe",
+    "subregion": "Central Europe",
     "documents": [
       {
         "id": "passport",
@@ -11247,7 +12574,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pl_national_id",
@@ -11267,12 +12596,12 @@
         "name": "Polish Identity Card (Dowód osobisty)",
         "category": "national_id",
         "pattern": "^[A-Z]{3}[0-9]{6}$",
-        "placeholder": "ABC123456",
+        "placeholder": "ABA300000",
         "minLength": 9,
         "maxLength": 9,
-        "checksum": "none",
+        "checksum": "pl_dowod",
         "requiresFrontAndBack": true,
-        "example": "ABC123456",
+        "example": "ABA300000",
         "issuer": "Ministry of the Interior and Administration"
       },
       {
@@ -11283,7 +12612,7 @@
         "placeholder": "123-456-32-18",
         "minLength": 10,
         "maxLength": 10,
-        "checksum": "none",
+        "checksum": "pl_nip",
         "requiresFrontAndBack": false,
         "example": "1234563218",
         "issuer": "National Revenue Administration (KAS)"
@@ -11308,9 +12637,14 @@
     "iso2": "PT",
     "iso3": "PRT",
     "name": "Portugal",
+    "officialName": "Portuguese Republic",
     "dialCode": "+351",
+    "dialCodes": [
+      "+351"
+    ],
     "flag": "🇵🇹",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -11321,7 +12655,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "pt_national_id",
@@ -11382,9 +12718,15 @@
     "iso2": "PR",
     "iso3": "PRI",
     "name": "Puerto Rico",
-    "dialCode": "+1",
+    "officialName": "Commonwealth of Puerto Rico",
+    "dialCode": "+1787",
+    "dialCodes": [
+      "+1787",
+      "+1939"
+    ],
     "flag": "🇵🇷",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -11395,7 +12737,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "us_ssn",
@@ -11469,9 +12813,14 @@
     "iso2": "QA",
     "iso3": "QAT",
     "name": "Qatar",
+    "officialName": "State of Qatar",
     "dialCode": "+974",
+    "dialCodes": [
+      "+974"
+    ],
     "flag": "🇶🇦",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -11482,7 +12831,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "qa_national_id",
@@ -11517,9 +12868,14 @@
     "iso2": "CG",
     "iso3": "COG",
     "name": "Republic of the Congo",
+    "officialName": "Republic of the Congo",
     "dialCode": "+242",
+    "dialCodes": [
+      "+242"
+    ],
     "flag": "🇨🇬",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -11530,7 +12886,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "cg_national_id",
@@ -11578,9 +12936,14 @@
     "iso2": "RE",
     "iso3": "REU",
     "name": "Réunion",
+    "officialName": "Réunion Island",
     "dialCode": "+262",
+    "dialCodes": [
+      "+262"
+    ],
     "flag": "🇷🇪",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -11591,7 +12954,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -11664,10 +13029,18 @@
     "id": 642,
     "iso2": "RO",
     "iso3": "ROU",
+    "altCodes": [
+      "ROM"
+    ],
     "name": "Romania",
+    "officialName": "Romania",
     "dialCode": "+40",
+    "dialCodes": [
+      "+40"
+    ],
     "flag": "🇷🇴",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -11678,7 +13051,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ro_national_id",
@@ -11726,9 +13101,14 @@
     "iso2": "RU",
     "iso3": "RUS",
     "name": "Russia",
+    "officialName": "Russian Federation",
     "dialCode": "+7",
+    "dialCodes": [
+      "+7"
+    ],
     "flag": "🇷🇺",
     "region": "Europe",
+    "subregion": "Eastern Europe",
     "documents": [
       {
         "id": "passport",
@@ -11739,7 +13119,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ru_national_id",
@@ -11759,12 +13141,12 @@
         "name": "Taxpayer Identification Number (INN - ИНН)",
         "category": "tax_id",
         "pattern": "^[0-9]{12}$",
-        "placeholder": "771234567890",
+        "placeholder": "500100732259",
         "minLength": 12,
         "maxLength": 12,
-        "checksum": "none",
+        "checksum": "ru_inn",
         "requiresFrontAndBack": false,
-        "example": "771234567890",
+        "example": "500100732259",
         "issuer": "Federal Tax Service (FNS)"
       },
       {
@@ -11772,12 +13154,12 @@
         "name": "Individual Insurance Account Number (SNILS - СНИЛС)",
         "category": "tax_id",
         "pattern": "^[0-9]{11}$",
-        "placeholder": "123-456-789 01",
+        "placeholder": "112-233-445 95",
         "minLength": 11,
         "maxLength": 11,
-        "checksum": "none",
+        "checksum": "ru_snils",
         "requiresFrontAndBack": false,
-        "example": "12345678901",
+        "example": "11223344595",
         "issuer": "Social Fund of Russia"
       },
       {
@@ -11800,9 +13182,14 @@
     "iso2": "RW",
     "iso3": "RWA",
     "name": "Rwanda",
+    "officialName": "Republic of Rwanda",
     "dialCode": "+250",
+    "dialCodes": [
+      "+250"
+    ],
     "flag": "🇷🇼",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -11813,7 +13200,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "rw_national_id",
@@ -11874,9 +13263,14 @@
     "iso2": "BL",
     "iso3": "BLM",
     "name": "Saint Barthélemy",
+    "officialName": "Collectivity of Saint Barthélemy",
     "dialCode": "+590",
+    "dialCodes": [
+      "+590"
+    ],
     "flag": "🇧🇱",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -11887,7 +13281,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -11960,10 +13356,20 @@
     "id": 654,
     "iso2": "SH",
     "iso3": "SHN",
+    "altCodes": [
+      "AC",
+      "TA"
+    ],
     "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "officialName": "Saint Helena, Ascension and Tristan da Cunha",
     "dialCode": "+290",
+    "dialCodes": [
+      "+290",
+      "+247"
+    ],
     "flag": "🇸🇭",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -11974,7 +13380,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sh_drivers_license",
@@ -12009,9 +13417,14 @@
     "iso2": "KN",
     "iso3": "KNA",
     "name": "Saint Kitts and Nevis",
+    "officialName": "Federation of Saint Christopher and Nevis",
     "dialCode": "+1869",
+    "dialCodes": [
+      "+1869"
+    ],
     "flag": "🇰🇳",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -12022,7 +13435,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "kn_national_id",
@@ -12070,9 +13485,14 @@
     "iso2": "LC",
     "iso3": "LCA",
     "name": "Saint Lucia",
+    "officialName": "Saint Lucia",
     "dialCode": "+1758",
+    "dialCodes": [
+      "+1758"
+    ],
     "flag": "🇱🇨",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -12083,7 +13503,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "lc_national_id",
@@ -12131,9 +13553,14 @@
     "iso2": "MF",
     "iso3": "MAF",
     "name": "Saint Martin",
+    "officialName": "Saint Martin",
     "dialCode": "+590",
+    "dialCodes": [
+      "+590"
+    ],
     "flag": "🇲🇫",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -12144,7 +13571,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -12218,9 +13647,14 @@
     "iso2": "PM",
     "iso3": "SPM",
     "name": "Saint Pierre and Miquelon",
+    "officialName": "Saint Pierre and Miquelon",
     "dialCode": "+508",
+    "dialCodes": [
+      "+508"
+    ],
     "flag": "🇵🇲",
     "region": "Americas",
+    "subregion": "North America",
     "documents": [
       {
         "id": "passport",
@@ -12231,7 +13665,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -12305,9 +13741,14 @@
     "iso2": "VC",
     "iso3": "VCT",
     "name": "Saint Vincent and the Grenadines",
+    "officialName": "Saint Vincent and the Grenadines",
     "dialCode": "+1784",
+    "dialCodes": [
+      "+1784"
+    ],
     "flag": "🇻🇨",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -12318,7 +13759,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "vc_national_id",
@@ -12366,9 +13809,14 @@
     "iso2": "WS",
     "iso3": "WSM",
     "name": "Samoa",
+    "officialName": "Independent State of Samoa",
     "dialCode": "+685",
+    "dialCodes": [
+      "+685"
+    ],
     "flag": "🇼🇸",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -12379,7 +13827,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ws_national_id",
@@ -12427,9 +13877,14 @@
     "iso2": "SM",
     "iso3": "SMR",
     "name": "San Marino",
+    "officialName": "Most Serene Republic of San Marino",
     "dialCode": "+378",
+    "dialCodes": [
+      "+378"
+    ],
     "flag": "🇸🇲",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -12440,7 +13895,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sm_national_id",
@@ -12488,9 +13945,14 @@
     "iso2": "ST",
     "iso3": "STP",
     "name": "São Tomé and Príncipe",
+    "officialName": "Democratic Republic of São Tomé and Príncipe",
     "dialCode": "+239",
+    "dialCodes": [
+      "+239"
+    ],
     "flag": "🇸🇹",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -12501,7 +13963,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "st_national_id",
@@ -12549,9 +14013,14 @@
     "iso2": "SA",
     "iso3": "SAU",
     "name": "Saudi Arabia",
+    "officialName": "Kingdom of Saudi Arabia",
     "dialCode": "+966",
+    "dialCodes": [
+      "+966"
+    ],
     "flag": "🇸🇦",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -12562,7 +14031,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sa_national_id",
@@ -12610,9 +14081,14 @@
     "iso2": "SN",
     "iso3": "SEN",
     "name": "Senegal",
+    "officialName": "Republic of Senegal",
     "dialCode": "+221",
+    "dialCodes": [
+      "+221"
+    ],
     "flag": "🇸🇳",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -12623,7 +14099,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sn_national_id",
@@ -12684,9 +14162,14 @@
     "iso2": "RS",
     "iso3": "SRB",
     "name": "Serbia",
+    "officialName": "Republic of Serbia",
     "dialCode": "+381",
+    "dialCodes": [
+      "+381"
+    ],
     "flag": "🇷🇸",
     "region": "Europe",
+    "subregion": "Southeast Europe",
     "documents": [
       {
         "id": "passport",
@@ -12697,7 +14180,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "rs_national_id",
@@ -12745,9 +14230,14 @@
     "iso2": "SC",
     "iso3": "SYC",
     "name": "Seychelles",
+    "officialName": "Republic of Seychelles",
     "dialCode": "+248",
+    "dialCodes": [
+      "+248"
+    ],
     "flag": "🇸🇨",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -12758,7 +14248,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sc_national_id",
@@ -12806,9 +14298,14 @@
     "iso2": "SL",
     "iso3": "SLE",
     "name": "Sierra Leone",
+    "officialName": "Republic of Sierra Leone",
     "dialCode": "+232",
+    "dialCodes": [
+      "+232"
+    ],
     "flag": "🇸🇱",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -12819,7 +14316,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sl_national_id",
@@ -12867,9 +14366,14 @@
     "iso2": "SG",
     "iso3": "SGP",
     "name": "Singapore",
+    "officialName": "Republic of Singapore",
     "dialCode": "+65",
+    "dialCodes": [
+      "+65"
+    ],
     "flag": "🇸🇬",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -12880,7 +14384,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sg_nric",
@@ -12915,9 +14421,14 @@
     "iso2": "SX",
     "iso3": "SXM",
     "name": "Sint Maarten",
+    "officialName": "Sint Maarten",
     "dialCode": "+1721",
+    "dialCodes": [
+      "+1721"
+    ],
     "flag": "🇸🇽",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -12928,7 +14439,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sx_national_id",
@@ -12976,9 +14489,14 @@
     "iso2": "SK",
     "iso3": "SVK",
     "name": "Slovakia",
+    "officialName": "Slovak Republic",
     "dialCode": "+421",
+    "dialCodes": [
+      "+421"
+    ],
     "flag": "🇸🇰",
     "region": "Europe",
+    "subregion": "Central Europe",
     "documents": [
       {
         "id": "passport",
@@ -12989,7 +14507,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sk_national_id",
@@ -13050,9 +14570,14 @@
     "iso2": "SI",
     "iso3": "SVN",
     "name": "Slovenia",
+    "officialName": "Republic of Slovenia",
     "dialCode": "+386",
+    "dialCodes": [
+      "+386"
+    ],
     "flag": "🇸🇮",
     "region": "Europe",
+    "subregion": "Central Europe",
     "documents": [
       {
         "id": "passport",
@@ -13063,7 +14588,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "si_national_id",
@@ -13124,9 +14651,14 @@
     "iso2": "SB",
     "iso3": "SLB",
     "name": "Solomon Islands",
+    "officialName": "Solomon Islands",
     "dialCode": "+677",
+    "dialCodes": [
+      "+677"
+    ],
     "flag": "🇸🇧",
     "region": "Oceania",
+    "subregion": "Melanesia",
     "documents": [
       {
         "id": "passport",
@@ -13137,7 +14669,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sb_national_id",
@@ -13185,9 +14719,14 @@
     "iso2": "SO",
     "iso3": "SOM",
     "name": "Somalia",
+    "officialName": "Federal Republic of Somalia",
     "dialCode": "+252",
+    "dialCodes": [
+      "+252"
+    ],
     "flag": "🇸🇴",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -13198,7 +14737,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "so_national_id",
@@ -13246,9 +14787,14 @@
     "iso2": "ZA",
     "iso3": "ZAF",
     "name": "South Africa",
+    "officialName": "Republic of South Africa",
     "dialCode": "+27",
+    "dialCodes": [
+      "+27"
+    ],
     "flag": "🇿🇦",
     "region": "Africa",
+    "subregion": "Southern Africa",
     "documents": [
       {
         "id": "passport",
@@ -13259,7 +14805,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "za_national_id",
@@ -13320,7 +14868,11 @@
     "iso2": "GS",
     "iso3": "SGS",
     "name": "South Georgia",
+    "officialName": "South Georgia and the South Sandwich Islands",
     "dialCode": "+500",
+    "dialCodes": [
+      "+500"
+    ],
     "flag": "🇬🇸",
     "region": "Antarctic",
     "documents": [
@@ -13333,7 +14885,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       }
     ]
   },
@@ -13342,9 +14896,14 @@
     "iso2": "KR",
     "iso3": "KOR",
     "name": "South Korea",
+    "officialName": "Republic of Korea",
     "dialCode": "+82",
+    "dialCodes": [
+      "+82"
+    ],
     "flag": "🇰🇷",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -13355,7 +14914,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "kr_national_id",
@@ -13403,9 +14964,14 @@
     "iso2": "SS",
     "iso3": "SSD",
     "name": "South Sudan",
+    "officialName": "Republic of South Sudan",
     "dialCode": "+211",
+    "dialCodes": [
+      "+211"
+    ],
     "flag": "🇸🇸",
     "region": "Africa",
+    "subregion": "Middle Africa",
     "documents": [
       {
         "id": "passport",
@@ -13416,7 +14982,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ss_national_id",
@@ -13463,10 +15031,19 @@
     "id": 724,
     "iso2": "ES",
     "iso3": "ESP",
+    "altCodes": [
+      "IC",
+      "EA"
+    ],
     "name": "Spain",
+    "officialName": "Kingdom of Spain",
     "dialCode": "+34",
+    "dialCodes": [
+      "+34"
+    ],
     "flag": "🇪🇸",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -13477,7 +15054,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "es_national_id",
@@ -13525,9 +15104,14 @@
     "iso2": "LK",
     "iso3": "LKA",
     "name": "Sri Lanka",
+    "officialName": "Democratic Socialist Republic of Sri Lanka",
     "dialCode": "+94",
+    "dialCodes": [
+      "+94"
+    ],
     "flag": "🇱🇰",
     "region": "Asia",
+    "subregion": "Southern Asia",
     "documents": [
       {
         "id": "passport",
@@ -13538,7 +15122,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "lk_national_id",
@@ -13586,9 +15172,14 @@
     "iso2": "SD",
     "iso3": "SDN",
     "name": "Sudan",
+    "officialName": "Republic of the Sudan",
     "dialCode": "+249",
+    "dialCodes": [
+      "+249"
+    ],
     "flag": "🇸🇩",
     "region": "Africa",
+    "subregion": "Northern Africa",
     "documents": [
       {
         "id": "passport",
@@ -13599,7 +15190,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sd_national_id",
@@ -13647,9 +15240,14 @@
     "iso2": "SR",
     "iso3": "SUR",
     "name": "Suriname",
+    "officialName": "Republic of Suriname",
     "dialCode": "+597",
+    "dialCodes": [
+      "+597"
+    ],
     "flag": "🇸🇷",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -13660,7 +15258,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sr_national_id",
@@ -13708,9 +15308,15 @@
     "iso2": "SJ",
     "iso3": "SJM",
     "name": "Svalbard and Jan Mayen",
+    "officialName": "Svalbard og Jan Mayen",
     "dialCode": "+47",
+    "dialCodes": [
+      "+47",
+      "+4779"
+    ],
     "flag": "🇸🇯",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -13721,7 +15327,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "no_national_id",
@@ -13769,9 +15377,14 @@
     "iso2": "SE",
     "iso3": "SWE",
     "name": "Sweden",
+    "officialName": "Kingdom of Sweden",
     "dialCode": "+46",
+    "dialCodes": [
+      "+46"
+    ],
     "flag": "🇸🇪",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -13782,7 +15395,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "se_national_id",
@@ -13830,9 +15445,14 @@
     "iso2": "CH",
     "iso3": "CHE",
     "name": "Switzerland",
+    "officialName": "Swiss Confederation",
     "dialCode": "+41",
+    "dialCodes": [
+      "+41"
+    ],
     "flag": "🇨🇭",
     "region": "Europe",
+    "subregion": "Western Europe",
     "documents": [
       {
         "id": "passport",
@@ -13843,7 +15463,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ch_national_id",
@@ -13904,9 +15526,14 @@
     "iso2": "SY",
     "iso3": "SYR",
     "name": "Syria",
+    "officialName": "Syrian Arab Republic",
     "dialCode": "+963",
+    "dialCodes": [
+      "+963"
+    ],
     "flag": "🇸🇾",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -13917,7 +15544,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "sy_national_id",
@@ -13952,9 +15581,14 @@
     "iso2": "TW",
     "iso3": "TWN",
     "name": "Taiwan",
+    "officialName": "Republic of China (Taiwan)",
     "dialCode": "+886",
+    "dialCodes": [
+      "+886"
+    ],
     "flag": "🇹🇼",
     "region": "Asia",
+    "subregion": "Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -13965,7 +15599,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tw_national_id",
@@ -14013,9 +15649,14 @@
     "iso2": "TJ",
     "iso3": "TJK",
     "name": "Tajikistan",
+    "officialName": "Republic of Tajikistan",
     "dialCode": "+992",
+    "dialCodes": [
+      "+992"
+    ],
     "flag": "🇹🇯",
     "region": "Asia",
+    "subregion": "Central Asia",
     "documents": [
       {
         "id": "passport",
@@ -14026,7 +15667,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tj_national_id",
@@ -14074,9 +15717,14 @@
     "iso2": "TZ",
     "iso3": "TZA",
     "name": "Tanzania",
+    "officialName": "United Republic of Tanzania",
     "dialCode": "+255",
+    "dialCodes": [
+      "+255"
+    ],
     "flag": "🇹🇿",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -14087,7 +15735,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tz_national_id",
@@ -14148,9 +15798,14 @@
     "iso2": "TH",
     "iso3": "THA",
     "name": "Thailand",
+    "officialName": "Kingdom of Thailand",
     "dialCode": "+66",
+    "dialCodes": [
+      "+66"
+    ],
     "flag": "🇹🇭",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -14161,7 +15816,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "th_national_id",
@@ -14208,10 +15865,19 @@
     "id": 626,
     "iso2": "TL",
     "iso3": "TLS",
+    "altCodes": [
+      "TP",
+      "TMP"
+    ],
     "name": "Timor-Leste",
+    "officialName": "Democratic Republic of Timor-Leste",
     "dialCode": "+670",
+    "dialCodes": [
+      "+670"
+    ],
     "flag": "🇹🇱",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -14222,7 +15888,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tl_national_id",
@@ -14270,9 +15938,14 @@
     "iso2": "TG",
     "iso3": "TGO",
     "name": "Togo",
+    "officialName": "Togolese Republic",
     "dialCode": "+228",
+    "dialCodes": [
+      "+228"
+    ],
     "flag": "🇹🇬",
     "region": "Africa",
+    "subregion": "Western Africa",
     "documents": [
       {
         "id": "passport",
@@ -14283,7 +15956,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tg_national_id",
@@ -14331,9 +16006,14 @@
     "iso2": "TK",
     "iso3": "TKL",
     "name": "Tokelau",
+    "officialName": "Tokelau",
     "dialCode": "+690",
+    "dialCodes": [
+      "+690"
+    ],
     "flag": "🇹🇰",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -14344,7 +16024,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tk_drivers_license",
@@ -14366,9 +16048,14 @@
     "iso2": "TO",
     "iso3": "TON",
     "name": "Tonga",
+    "officialName": "Kingdom of Tonga",
     "dialCode": "+676",
+    "dialCodes": [
+      "+676"
+    ],
     "flag": "🇹🇴",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -14379,7 +16066,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "to_national_id",
@@ -14427,9 +16116,14 @@
     "iso2": "TT",
     "iso3": "TTO",
     "name": "Trinidad and Tobago",
+    "officialName": "Republic of Trinidad and Tobago",
     "dialCode": "+1868",
+    "dialCodes": [
+      "+1868"
+    ],
     "flag": "🇹🇹",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -14440,7 +16134,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tt_national_id",
@@ -14488,9 +16184,14 @@
     "iso2": "TN",
     "iso3": "TUN",
     "name": "Tunisia",
+    "officialName": "Tunisian Republic",
     "dialCode": "+216",
+    "dialCodes": [
+      "+216"
+    ],
     "flag": "🇹🇳",
     "region": "Africa",
+    "subregion": "Northern Africa",
     "documents": [
       {
         "id": "passport",
@@ -14501,7 +16202,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tn_national_id",
@@ -14562,9 +16265,14 @@
     "iso2": "TR",
     "iso3": "TUR",
     "name": "Türkiye",
+    "officialName": "Republic of Türkiye",
     "dialCode": "+90",
+    "dialCodes": [
+      "+90"
+    ],
     "flag": "🇹🇷",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -14575,7 +16283,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tr_national_id",
@@ -14636,9 +16346,14 @@
     "iso2": "TM",
     "iso3": "TKM",
     "name": "Turkmenistan",
+    "officialName": "Turkmenistan",
     "dialCode": "+993",
+    "dialCodes": [
+      "+993"
+    ],
     "flag": "🇹🇲",
     "region": "Asia",
+    "subregion": "Central Asia",
     "documents": [
       {
         "id": "passport",
@@ -14649,7 +16364,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tm_national_id",
@@ -14697,9 +16414,14 @@
     "iso2": "TC",
     "iso3": "TCA",
     "name": "Turks and Caicos Islands",
+    "officialName": "Turks and Caicos Islands",
     "dialCode": "+1649",
+    "dialCodes": [
+      "+1649"
+    ],
     "flag": "🇹🇨",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -14710,7 +16432,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tc_national_id",
@@ -14745,9 +16469,14 @@
     "iso2": "TV",
     "iso3": "TUV",
     "name": "Tuvalu",
+    "officialName": "Tuvalu",
     "dialCode": "+688",
+    "dialCodes": [
+      "+688"
+    ],
     "flag": "🇹🇻",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -14758,7 +16487,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "tv_drivers_license",
@@ -14793,9 +16524,14 @@
     "iso2": "UG",
     "iso3": "UGA",
     "name": "Uganda",
+    "officialName": "Republic of Uganda",
     "dialCode": "+256",
+    "dialCodes": [
+      "+256"
+    ],
     "flag": "🇺🇬",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -14806,7 +16542,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ug_national_id",
@@ -14854,9 +16592,14 @@
     "iso2": "UA",
     "iso3": "UKR",
     "name": "Ukraine",
+    "officialName": "Ukraine",
     "dialCode": "+380",
+    "dialCodes": [
+      "+380"
+    ],
     "flag": "🇺🇦",
     "region": "Europe",
+    "subregion": "Eastern Europe",
     "documents": [
       {
         "id": "passport",
@@ -14867,7 +16610,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ua_national_id",
@@ -14887,12 +16632,12 @@
         "name": "Taxpayer Identification Number (RNOKPP / IPN - РНОКПП)",
         "category": "tax_id",
         "pattern": "^[0-9]{10}$",
-        "placeholder": "3123456789",
+        "placeholder": "1234567899",
         "minLength": 10,
         "maxLength": 10,
-        "checksum": "none",
+        "checksum": "ua_rnokpp",
         "requiresFrontAndBack": false,
-        "example": "3123456789",
+        "example": "1234567899",
         "issuer": "State Tax Service of Ukraine"
       },
       {
@@ -14915,9 +16660,14 @@
     "iso2": "AE",
     "iso3": "ARE",
     "name": "United Arab Emirates",
+    "officialName": "United Arab Emirates",
     "dialCode": "+971",
+    "dialCodes": [
+      "+971"
+    ],
     "flag": "🇦🇪",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -14928,7 +16678,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ae_emirates_id",
@@ -14975,10 +16727,18 @@
     "id": 826,
     "iso2": "GB",
     "iso3": "GBR",
+    "altCodes": [
+      "UK"
+    ],
     "name": "United Kingdom",
+    "officialName": "United Kingdom of Great Britain and Northern Ireland",
     "dialCode": "+44",
+    "dialCodes": [
+      "+44"
+    ],
     "flag": "🇬🇧",
     "region": "Europe",
+    "subregion": "Northern Europe",
     "documents": [
       {
         "id": "passport",
@@ -14989,7 +16749,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "gb_nin",
@@ -15050,9 +16812,14 @@
     "iso2": "US",
     "iso3": "USA",
     "name": "United States",
+    "officialName": "United States of America",
     "dialCode": "+1",
+    "dialCodes": [
+      "+1"
+    ],
     "flag": "🇺🇸",
     "region": "Americas",
+    "subregion": "North America",
     "documents": [
       {
         "id": "passport",
@@ -15063,7 +16830,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "us_ssn",
@@ -15137,9 +16906,14 @@
     "iso2": "UM",
     "iso3": "UMI",
     "name": "United States Minor Outlying Islands",
+    "officialName": "United States Minor Outlying Islands",
     "dialCode": "+1",
+    "dialCodes": [
+      "+1"
+    ],
     "flag": "🇺🇲",
     "region": "Americas",
+    "subregion": "North America",
     "documents": [
       {
         "id": "passport",
@@ -15150,7 +16924,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "us_ssn",
@@ -15224,9 +17000,14 @@
     "iso2": "VI",
     "iso3": "VIR",
     "name": "United States Virgin Islands",
+    "officialName": "Virgin Islands of the United States",
     "dialCode": "+1340",
+    "dialCodes": [
+      "+1340"
+    ],
     "flag": "🇻🇮",
     "region": "Americas",
+    "subregion": "Caribbean",
     "documents": [
       {
         "id": "passport",
@@ -15237,7 +17018,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "us_ssn",
@@ -15311,9 +17094,14 @@
     "iso2": "UY",
     "iso3": "URY",
     "name": "Uruguay",
+    "officialName": "Oriental Republic of Uruguay",
     "dialCode": "+598",
+    "dialCodes": [
+      "+598"
+    ],
     "flag": "🇺🇾",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -15324,7 +17112,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "uy_national_id",
@@ -15372,9 +17162,14 @@
     "iso2": "UZ",
     "iso3": "UZB",
     "name": "Uzbekistan",
+    "officialName": "Republic of Uzbekistan",
     "dialCode": "+998",
+    "dialCodes": [
+      "+998"
+    ],
     "flag": "🇺🇿",
     "region": "Asia",
+    "subregion": "Central Asia",
     "documents": [
       {
         "id": "passport",
@@ -15385,7 +17180,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "uz_national_id",
@@ -15433,9 +17230,14 @@
     "iso2": "VU",
     "iso3": "VUT",
     "name": "Vanuatu",
+    "officialName": "Republic of Vanuatu",
     "dialCode": "+678",
+    "dialCodes": [
+      "+678"
+    ],
     "flag": "🇻🇺",
     "region": "Oceania",
+    "subregion": "Melanesia",
     "documents": [
       {
         "id": "passport",
@@ -15446,7 +17248,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "vu_national_id",
@@ -15494,9 +17298,16 @@
     "iso2": "VA",
     "iso3": "VAT",
     "name": "Vatican City",
+    "officialName": "Vatican City State",
     "dialCode": "+39",
+    "dialCodes": [
+      "+39",
+      "+3906698",
+      "+379"
+    ],
     "flag": "🇻🇦",
     "region": "Europe",
+    "subregion": "Southern Europe",
     "documents": [
       {
         "id": "passport",
@@ -15507,7 +17318,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "va_national_id",
@@ -15521,6 +17334,19 @@
         "requiresFrontAndBack": true,
         "example": "VA12345",
         "issuer": "Governorate of Vatican City State"
+      },
+      {
+        "id": "va_dl",
+        "name": "Vatican Driving Licence (Patente di Guida Vaticana)",
+        "category": "drivers_license",
+        "pattern": "^SCV[0-9]{3,7}$",
+        "placeholder": "SCV12345",
+        "minLength": 6,
+        "maxLength": 10,
+        "checksum": "none",
+        "requiresFrontAndBack": true,
+        "example": "SCV12345",
+        "issuer": "Governorate of Vatican City State"
       }
     ]
   },
@@ -15529,9 +17355,14 @@
     "iso2": "VE",
     "iso3": "VEN",
     "name": "Venezuela",
+    "officialName": "Bolivarian Republic of Venezuela",
     "dialCode": "+58",
+    "dialCodes": [
+      "+58"
+    ],
     "flag": "🇻🇪",
     "region": "Americas",
+    "subregion": "South America",
     "documents": [
       {
         "id": "passport",
@@ -15542,7 +17373,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ve_national_id",
@@ -15590,9 +17423,14 @@
     "iso2": "VN",
     "iso3": "VNM",
     "name": "Vietnam",
+    "officialName": "Socialist Republic of Vietnam",
     "dialCode": "+84",
+    "dialCodes": [
+      "+84"
+    ],
     "flag": "🇻🇳",
     "region": "Asia",
+    "subregion": "South-Eastern Asia",
     "documents": [
       {
         "id": "passport",
@@ -15603,7 +17441,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "vn_national_id",
@@ -15664,9 +17504,14 @@
     "iso2": "WF",
     "iso3": "WLF",
     "name": "Wallis and Futuna",
+    "officialName": "Territory of the Wallis and Futuna Islands",
     "dialCode": "+681",
+    "dialCodes": [
+      "+681"
+    ],
     "flag": "🇼🇫",
     "region": "Oceania",
+    "subregion": "Polynesia",
     "documents": [
       {
         "id": "passport",
@@ -15677,7 +17522,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "fr_national_id",
@@ -15751,9 +17598,16 @@
     "iso2": "EH",
     "iso3": "ESH",
     "name": "Western Sahara",
+    "officialName": "Sahrawi Arab Democratic Republic",
     "dialCode": "+212",
+    "dialCodes": [
+      "+212",
+      "+2125288",
+      "+2125289"
+    ],
     "flag": "🇪🇭",
     "region": "Africa",
+    "subregion": "Northern Africa",
     "documents": [
       {
         "id": "passport",
@@ -15764,7 +17618,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ma_national_id",
@@ -15825,9 +17681,14 @@
     "iso2": "YE",
     "iso3": "YEM",
     "name": "Yemen",
+    "officialName": "Republic of Yemen",
     "dialCode": "+967",
+    "dialCodes": [
+      "+967"
+    ],
     "flag": "🇾🇪",
     "region": "Asia",
+    "subregion": "Western Asia",
     "documents": [
       {
         "id": "passport",
@@ -15838,7 +17699,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "ye_national_id",
@@ -15873,9 +17736,14 @@
     "iso2": "ZM",
     "iso3": "ZMB",
     "name": "Zambia",
+    "officialName": "Republic of Zambia",
     "dialCode": "+260",
+    "dialCodes": [
+      "+260"
+    ],
     "flag": "🇿🇲",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -15886,7 +17754,9 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "zm_national_id",
@@ -15934,9 +17804,14 @@
     "iso2": "ZW",
     "iso3": "ZWE",
     "name": "Zimbabwe",
+    "officialName": "Republic of Zimbabwe",
     "dialCode": "+263",
+    "dialCodes": [
+      "+263"
+    ],
     "flag": "🇿🇼",
     "region": "Africa",
+    "subregion": "Eastern Africa",
     "documents": [
       {
         "id": "passport",
@@ -15947,11 +17822,13 @@
         "minLength": 6,
         "maxLength": 9,
         "checksum": "icao_mrz",
-        "requiresFrontAndBack": false
+        "requiresFrontAndBack": false,
+        "example": "N1234567",
+        "issuer": "National Passport Issuing Authority (ICAO Doc 9303)"
       },
       {
         "id": "zw_national_id",
-        "name": "National Identity Card",
+        "name": "Zimbabwe National Registration Card (Metal / Polycarbonate ID)",
         "category": "national_id",
         "pattern": "^[0-9]{2}[0-9]{6,7}[A-Z][0-9]{2}$",
         "placeholder": "63-1234567-A-63",

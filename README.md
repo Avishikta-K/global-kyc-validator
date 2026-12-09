@@ -6,7 +6,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6.svg?style=flat-square)](https://www.typescriptlang.org/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg?style=flat-square)](./package.json)
 
-**Zero-dependency, offline KYC document validation library covering all 250 ISO 3166-1 countries and territories** with country-specific identity document rules, anchored regex patterns, **33 official checksum algorithms**, issuing authorities, and verified synthetic examples.
+**Zero-dependency, offline KYC document validation library covering all 250 ISO 3166-1 countries and territories** with country-specific identity document rules, multi-country / dual codes, anchored regex patterns, **46 official checksum algorithms**, issuing authorities, and verified synthetic examples.
 
 Built for **Node.js, TypeScript, Next.js, React, and React Native (Hermes-safe)**.
 
@@ -16,8 +16,9 @@ Built for **Node.js, TypeScript, Next.js, React, and React Native (Hermes-safe)*
 
 ## Highlights
 
-- **Complete Global Coverage** — All **250 ISO 3166-1 countries & territories** with **1,057 document rules** (807 country-specific documents + universal passport for every country).
-- **33 Official Checksum Algorithms** — Real mathematical check-digit verification (Luhn, Verhoeff, Brazilian CPF, Spanish DNI/NIE, Italian Codice Fiscale, Polish PESEL, Dutch BSN, French NIR, German/Swiss AHV, China Resident ID, Japan My Number, Singapore NRIC/FIN, Turkish TCKN, Mexican CURP, Chilean RUT, and more).
+- **Complete Global Coverage** — All **250 ISO 3166-1 countries & territories** (all 249 assigned ISO codes + `XK` Kosovo) with **1,060 document rules** (810 country-specific documents + universal passport for every country).
+- **Multi-Calling Codes & Dual Country Codes** — Every profile includes `dialCode`, `dialCodes: string[]` (all calling codes for multi-code nations like Dominican Republic `+1809/+1829/+1849`, Puerto Rico `+1787/+1939`, Jamaica `+1876/+1658`, Saint Helena/Ascension `+290/+247`, Vatican City `+39/+379`, Palestine `+970/+972`, Kazakhstan `+7/+76/+77/+997`), and `altCodes` (`UK` → `GB`, `EL` → `GR`, `RKS` → `XK`, `FX` → `FR`, `IC`/`EA` → `ES`, `AC`/`TA` → `SH`).
+- **46 Official Checksum Algorithms** — Real mathematical check-digit verification across **91 country-specific rules** (Aadhaar Verhoeff 12-digit & 16-digit VID, Luhn, Brazilian CPF & CNH, Spanish DNI/NIE, Italian Codice Fiscale, Polish PESEL/NIP/Dowód, German Steuer-ID, Dutch BSN, French NIR, Swiss AHV, Greek AFM, Hungarian Tax ID, Russian INN & SNILS, Ukrainian RNOKPP, Kazakhstan IIN, Australian TFN & Medicare, New Zealand IRD, China Resident ID, Japan My Number, Singapore NRIC/FIN, Turkish TCKN, Mexican CURP, Chilean RUT, and more).
 - **100% Local & Privacy-First** — Zero runtime dependencies, zero API calls, zero PII ever leaves your device or server.
 - **Cross-Platform Safe** — Dual **ESM + CJS** builds with full TypeScript `.d.ts` declarations. Every regex is verified to avoid lookbehinds and named capture groups for full **React Native / Hermes** compatibility.
 - **Smart Input Normalization** — Automatically strips spaces and common separators (`-`, `.`, `/`, `(`, `)`) and uppercases input before validating.
@@ -108,12 +109,14 @@ console.log(bad);
 
 | Metric | Count |
 | --- | --- |
-| ISO 3166-1 Countries & Territories | **250** |
-| Total KYC Document Rules | **1,057** |
-| Country-Specific Document Rules | **807** |
+| ISO 3166-1 Countries & Territories | **250** (249 ISO + `XK`) |
+| Total KYC Document Rules | **1,060** |
+| Country-Specific Document Rules | **810** |
 | Universal Passport Rules | **250** |
-| Checksum-Verified Rules | **69** |
-| Built-in Checksum Algorithms | **33** |
+| Checksum-Verified Country Rules | **91** |
+| Built-in Checksum Algorithms | **46** |
+| Countries with 2+ Calling Codes (`dialCodes`) | **18** |
+| Countries with Dual Alpha Codes (`altCodes`) | **12** |
 | Runtime Dependencies | **0** |
 
 ### Regional Coverage Breakdown
@@ -146,7 +149,10 @@ Every rule is categorized into one of five standard KYC categories:
 Returns all 250 countries sorted alphabetically by common English name.
 
 #### `getCountryByCode(codeOrName: string): CountryKycProfile | undefined`
-Case-insensitive lookup by **ISO2** (`"US"`), **ISO3** (`"USA"`), **ISO numeric ID** (`"840"`), or **country name** (`"United States"`).
+Case-insensitive lookup by **ISO2** (`"IN"`), **ISO3** (`"IND"`), **dual/alternate code** (`"UK"`, `"EL"`, `"RKS"`), **ISO numeric ID** (`"356"`), **common or official country name** (`"India"`, `"Republic of India"`), or **international calling code** (`"+91"`, `"+1809"`).
+
+#### `getCountriesByDialCode(dialCode: string): CountryKycProfile[]`
+Returns all countries/territories sharing a calling code (e.g. `"+1"`, `"+7"`, `"+44"`, `"+972"`).
 
 #### `getKycDocumentsForCountry(countryCode: string): KycDocumentRule[]`
 Returns the array of configured `KycDocumentRule` entries for the given country (or `[]` if not found).

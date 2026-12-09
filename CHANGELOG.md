@@ -5,6 +5,14 @@ All notable changes to `global-kyc-validator` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-09
+
+### Added
+- **India Aadhaar & Legal Format Upgrades**: Explicit `Aadhaar Card (UID)` naming + aliases (`in_aadhaar`, `aadhaar`, `aadhaar card`, `uid`), 16-digit `Aadhaar Virtual ID (VID)` (`in_aadhaar_vid`, Verhoeff), and strict Income Tax Act 4th-character entity-status validation (`[ABCFGHLJPT]`) on `in_pan`.
+- **Multi-Calling Codes (`dialCodes: string[]`) & `getCountriesByDialCode()`**: Full support for countries and territories with multiple calling codes (`DO` `+1809/+1829/+1849`, `PR` `+1787/+1939`, `JM` `+1876/+1658`, `SH` `+290/+247`, `VA` `+39/+3906698/+379`, `PS` `+970/+972`, `KZ` `+7/+76/+77/+997`, `BQ` `+599/+5997/+5993/+5994`, and Crown/external territories), plus dedicated NANP `+1xxx` area codes.
+- **Dual / Alternate Country Codes (`altCodes?: string[]`)**: Lookup and validation support for ISO 3166-1 exceptionally-reserved, EU VIES, and transitional codes (`UK` → `GB`, `EL` → `GR`, `RKS`/`KV` → `XK`, `FX` → `FR`, `IC`/`EA` → `ES`, `AC`/`TA` → `SH`, `DG` → `IO`, `ROM` → `RO`, `ZR`/`ZAR` → `CD`, `TP`/`TMP` → `TL`, `BU`/`BUR` → `MM`, `SF` → `FI`), plus `officialName` and `subregion` metadata.
+- **13 Additional Official Checksum Algorithms (46 total across 91 country rules)**: `au_tfn`, `au_medicare`, `nz_ird`, `br_cnh`, `de_steuer_id`, `pl_dowod`, `pl_nip`, `gr_afm`, `hu_tax_id`, `ru_inn`, `ru_snils`, `ua_rnokpp`, `kz_iin`, plus full Singapore `M`-series FIN checksum verification.
+
 ## [1.1.0] - 2026-12-08
 
 ### Added
@@ -22,3 +30,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Initial release with 250 ISO countries, universal passport validation, and initial rules for `IN`, `AE`, `US`, `GB`, `BD`, `SG`, and `BR`.
+
